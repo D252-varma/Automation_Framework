@@ -1,0 +1,47 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Hold Tickets Success Response",
+    "description": "Schema for a successful response after holding tickets.",
+    "type": "object",
+    "properties": {
+        "holdId": {
+            "type": "string",
+            "description": "Unique identifier for the temporary ticket hold.",
+            "format": "uuid"
+        },
+        "eventId": {
+            "type": "string",
+            "description": "Unique identifier of the event."
+        },
+        "quantity": {
+            "type": "integer",
+            "description": "Number of tickets held.",
+            "minimum": 1
+        },
+        "unitPrice": {
+            "type": "number",
+            "description": "Price per individual ticket.",
+            "format": "float",
+            "minimum": 0
+        },
+        "totalHoldPrice": {
+            "type": "number",
+            "description": "Total price for all held tickets.",
+            "format": "float",
+            "minimum": 0
+        },
+        "expiresAt": {
+            "type": "string",
+            "description": "Timestamp indicating when the ticket hold expires (ISO 8601 format).",
+            "format": "date-time"
+        }
+    },
+    "required": [
+        "holdId",
+        "eventId",
+        "quantity",
+        "unitPrice",
+        "totalHoldPrice",
+        "expiresAt"
+    ]
+}

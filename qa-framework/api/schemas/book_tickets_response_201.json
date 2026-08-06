@@ -1,0 +1,78 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Book Tickets Success Response",
+    "description": "Schema for a successful ticket reservation hold response (HTTP 201 Created).",
+    "type": "object",
+    "properties": {
+        "reservation_id": {
+            "type": "string",
+            "format": "uuid",
+            "description": "A unique identifier for the created ticket reservation."
+        },
+        "event_details": {
+            "type": "object",
+            "description": "Details about the event.",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "The name of the event."
+                },
+                "date": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "The date and time of the event (ISO 8601 format)."
+                },
+                "location": {
+                    "type": "string",
+                    "description": "The venue or location of the event."
+                }
+            },
+            "required": [
+                "name",
+                "date"
+            ]
+        },
+        "ticket_details": {
+            "type": "object",
+            "description": "Details about the reserved tickets.",
+            "properties": {
+                "quantity": {
+                    "type": "integer",
+                    "description": "The number of tickets reserved."
+                },
+                "unit_price": {
+                    "type": "number",
+                    "format": "float",
+                    "description": "The price of a single ticket (e.g., 120.50)."
+                },
+                "total_cost": {
+                    "type": "number",
+                    "format": "float",
+                    "description": "The total cost for the reserved tickets (e.g., 361.50)."
+                }
+            },
+            "required": [
+                "quantity",
+                "unit_price",
+                "total_cost"
+            ]
+        },
+        "hold_expiry_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp indicating when the ticket hold will expire (ISO 8601 format)."
+        },
+        "hold_duration_seconds": {
+            "type": "integer",
+            "description": "The total duration of the hold in seconds (fixed at 600 for 10 minutes).",
+            "const": 600
+        }
+    },
+    "required": [
+        "reservation_id",
+        "event_details",
+        "ticket_details",
+        "hold_expiry_at",
+        "hold_duration_seconds"
+    ]
+}

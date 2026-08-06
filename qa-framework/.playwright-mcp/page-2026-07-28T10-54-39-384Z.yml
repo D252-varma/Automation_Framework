@@ -1,0 +1,636 @@
+- main [ref=e3]:
+  - navigation "Main Navigation" [ref=e6]:
+    - generic [ref=e7]:
+      - link "Home" [ref=e9] [cursor=pointer]:
+        - /url: https://www.eventbrite.com/
+        - generic "Eventbrite" [ref=e10]
+      - navigation "Main Navigation" [ref=e19]:
+        - generic [ref=e21] [cursor=pointer]:
+          - generic [ref=e32]:
+            - generic: Search events
+            - searchbox "Search events" [ref=e33]
+          - generic [ref=e34]:
+            - separator [ref=e36]
+            - generic [ref=e51]:
+              - generic: autocomplete
+              - combobox "autocomplete" [ref=e52]: Your Location
+              - text: xxxxxxxxxxxxx
+          - button [ref=e55]:
+            - img "search button" [ref=e56]
+      - list [ref=e60]:
+        - listitem [ref=e61]:
+          - link "Updates" [ref=e62] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/product-updates
+        - listitem [ref=e64]:
+          - link "Find Events" [ref=e65] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/d/local/events/
+        - listitem [ref=e67]:
+          - link "Create Events" [ref=e68] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/organizer/overview/
+        - listitem [ref=e70]:
+          - generic [ref=e71] [cursor=pointer]: Help Center
+        - listitem [ref=e78]:
+          - link "Find my tickets" [ref=e79] [cursor=pointer]:
+            - /url: /signin/signup?referrer=%2Fmytickets
+        - listitem [ref=e81]:
+          - link "Sign in" [ref=e82] [cursor=pointer]:
+            - /url: /signin/
+  - list [ref=e85]:
+    - listitem [ref=e86]:
+      - link [ref=e87] [cursor=pointer]:
+        - /url: /d/local/music--events--this-week/
+        - img "Music Events" [ref=e89]
+  - generic [ref=e90]:
+    - generic [ref=e92]:
+      - link [ref=e93] [cursor=pointer]:
+        - /url: /b/local/music
+        - paragraph [ref=e99]: Music
+      - link [ref=e100] [cursor=pointer]:
+        - /url: /b/local/nightlife
+        - paragraph [ref=e105]: Nightlife
+      - link [ref=e106] [cursor=pointer]:
+        - /url: /b/local/arts
+        - paragraph [ref=e113]: Performing & Visual Arts
+      - link [ref=e114] [cursor=pointer]:
+        - /url: /b/local/holiday
+        - paragraph [ref=e119]: Holidays
+      - link [ref=e120] [cursor=pointer]:
+        - /url: /b/local/home-and-lifestyle/dating
+        - paragraph [ref=e125]: Dating
+      - link [ref=e126] [cursor=pointer]:
+        - /url: /b/local/hobbies
+        - paragraph [ref=e131]: Hobbies
+      - link [ref=e132] [cursor=pointer]:
+        - /url: /b/local/business
+        - paragraph [ref=e138]: Business
+      - link [ref=e139] [cursor=pointer]:
+        - /url: /b/local/food-and-drink
+        - paragraph [ref=e145]: Food & Drink
+    - separator [ref=e146]
+    - generic [ref=e148]:
+      - heading "Browsing events in" [level=1] [ref=e149]
+      - generic [ref=e161]:
+        - generic: autocomplete
+        - combobox "autocomplete" [ref=e162]: Pune
+        - text: xxxx
+    - separator [ref=e163]
+    - tablist "Browse tabs" [ref=e166]:
+      - tab "All" [selected] [ref=e167]
+      - tab "For you" [ref=e168]
+      - tab "Today" [ref=e169]
+      - tab "This weekend" [ref=e170]
+  - generic [ref=e217]:
+    - generic [ref=e219]:
+      - generic [ref=e220]:
+        - heading "Top destinations in United States" [level=2] [ref=e223]
+        - generic [ref=e224]:
+          - button "Scroll carousel left" [disabled]
+          - button "Scroll carousel right" [ref=e226] [cursor=pointer]
+      - generic [ref=e231]:
+        - link [ref=e234] [cursor=pointer]:
+          - /url: /d/ny--new-york/events/
+          - img "An image of New York super imposed with the text \"New York\"" [ref=e236]
+          - paragraph [ref=e238]: New York
+        - link [ref=e242] [cursor=pointer]:
+          - /url: /d/ca--san-francisco/events/
+          - img "An image of San Francisco super imposed with the text \"San Francisco\"" [ref=e244]
+          - paragraph [ref=e246]: San Francisco
+        - link [ref=e250] [cursor=pointer]:
+          - /url: /d/ca--los-angeles/events/
+          - img "An image of Los Angeles super imposed with the text \"Los Angeles\"" [ref=e252]
+          - paragraph [ref=e254]: Los Angeles
+        - link [ref=e258] [cursor=pointer]:
+          - /url: /d/il--chicago/events/
+          - img "An image of Chicago super imposed with the text \"Chicago\"" [ref=e260]
+          - paragraph [ref=e262]: Chicago
+        - link [ref=e266] [cursor=pointer]:
+          - /url: /d/dc--washington/events/
+          - img "An image of Washington, D.C. super imposed with the text \"Washington, D.C.\"" [ref=e268]
+          - paragraph [ref=e270]: Washington, D.C.
+        - link [ref=e274] [cursor=pointer]:
+          - /url: /d/ga--atlanta/events/
+          - img "An image of Atlanta super imposed with the text \"Atlanta\"" [ref=e276]
+          - paragraph [ref=e278]: Atlanta
+        - link [ref=e282] [cursor=pointer]:
+          - /url: /d/tx--houston/events/
+          - img "An image of Houston super imposed with the text \"Houston\"" [ref=e284]
+          - paragraph [ref=e286]: Houston
+        - link [ref=e290] [cursor=pointer]:
+          - /url: /d/ma--boston/events/
+          - img "An image of Boston super imposed with the text \"Boston\"" [ref=e292]
+          - paragraph [ref=e294]: Boston
+        - link [ref=e298] [cursor=pointer]:
+          - /url: /d/tx--dallas/events/
+          - img "An image of Dallas super imposed with the text \"Dallas\"" [ref=e300]
+          - paragraph [ref=e302]: Dallas
+        - link [ref=e306] [cursor=pointer]:
+          - /url: /d/tx--austin/events/
+          - img "An image of Austin super imposed with the text \"Austin\"" [ref=e308]
+          - paragraph [ref=e310]: Austin
+        - link [ref=e314] [cursor=pointer]:
+          - /url: /d/fl--miami/events/
+          - img "An image of Miami super imposed with the text \"Miami\"" [ref=e316]
+          - paragraph [ref=e318]: Miami
+        - link [ref=e322] [cursor=pointer]:
+          - /url: /d/ca--san-diego/events/
+          - img "An image of San Diego super imposed with the text \"San Diego\"" [ref=e324]
+          - paragraph [ref=e326]: San Diego
+        - link [ref=e330] [cursor=pointer]:
+          - /url: /d/nv--las-vegas/events/
+          - img "An image of Las Vegas super imposed with the text \"Las Vegas\"" [ref=e332]
+          - paragraph [ref=e334]: Las Vegas
+        - link [ref=e338] [cursor=pointer]:
+          - /url: /d/fl--orlando/events/
+          - img "An image of Orlando super imposed with the text \"Orlando\"" [ref=e340]
+          - paragraph [ref=e342]: Orlando
+        - link [ref=e346] [cursor=pointer]:
+          - /url: /d/wa--seattle/events/
+          - img "An image of Seattle super imposed with the text \"Seattle\"" [ref=e348]
+          - paragraph [ref=e350]: Seattle
+        - link [ref=e354] [cursor=pointer]:
+          - /url: /d/pa--philadelphia/events/
+          - img "An image of Philadelphia super imposed with the text \"Philadelphia\"" [ref=e356]
+          - paragraph [ref=e358]: Philadelphia
+        - link [ref=e362] [cursor=pointer]:
+          - /url: /d/co--denver/events/
+          - img "An image of Denver super imposed with the text \"Denver\"" [ref=e364]
+          - paragraph [ref=e366]: Denver
+        - link [ref=e370] [cursor=pointer]:
+          - /url: /d/tn--nashville/events/
+          - img "An image of Nashville super imposed with the text \"Nashville\"" [ref=e372]
+          - paragraph [ref=e374]: Nashville
+        - link [ref=e378] [cursor=pointer]:
+          - /url: /d/la--new-orleans/events/
+          - img "An image of New Orleans super imposed with the text \"New Orleans\"" [ref=e380]
+          - paragraph [ref=e382]: New Orleans
+        - link [ref=e386] [cursor=pointer]:
+          - /url: /d/nc--charlotte/events/
+          - img "An image of Charlotte super imposed with the text \"Charlotte\"" [ref=e388]
+          - paragraph [ref=e390]: Charlotte
+        - link [ref=e394] [cursor=pointer]:
+          - /url: /d/or--portland/events/
+          - img "An image of Portland super imposed with the text \"Portland\"" [ref=e396]
+          - paragraph [ref=e398]: Portland
+        - link [ref=e402] [cursor=pointer]:
+          - /url: /d/fl--tampa/events/
+          - img "An image of Tampa super imposed with the text \"Tampa\"" [ref=e404]
+          - paragraph [ref=e406]: Tampa
+        - link [ref=e410] [cursor=pointer]:
+          - /url: /d/in--indianapolis/events/
+          - img "An image of Indianapolis super imposed with the text \"Indianapolis\"" [ref=e412]
+          - paragraph [ref=e414]: Indianapolis
+        - link [ref=e418] [cursor=pointer]:
+          - /url: /d/md--baltimore/events/
+          - img "An image of Baltimore super imposed with the text \"Baltimore\"" [ref=e420]
+          - paragraph [ref=e422]: Baltimore
+        - link [ref=e426] [cursor=pointer]:
+          - /url: /d/ca--sacramento/events/
+          - img "An image of Sacramento super imposed with the text \"Sacramento\"" [ref=e428]
+          - paragraph [ref=e430]: Sacramento
+        - link [ref=e434] [cursor=pointer]:
+          - /url: /d/oh--columbus/events/
+          - img "An image of Columbus super imposed with the text \"Columbus\"" [ref=e436]
+          - paragraph [ref=e438]: Columbus
+        - link [ref=e442] [cursor=pointer]:
+          - /url: /d/mn--minneapolis/events/
+          - img "An image of Minneapolis super imposed with the text \"Minneapolis\"" [ref=e444]
+          - paragraph [ref=e446]: Minneapolis
+        - link [ref=e450] [cursor=pointer]:
+          - /url: /d/ca--oakland/events/
+          - img "An image of Oakland super imposed with the text \"Oakland\"" [ref=e452]
+          - paragraph [ref=e454]: Oakland
+        - link [ref=e458] [cursor=pointer]:
+          - /url: /d/mi--detroit/events/
+          - img "An image of Detroit super imposed with the text \"Detroit\"" [ref=e460]
+          - paragraph [ref=e462]: Detroit
+        - link [ref=e466] [cursor=pointer]:
+          - /url: /d/tx--san-antonio/events/
+          - img "An image of San Antonio super imposed with the text \"San Antonio\"" [ref=e468]
+          - paragraph [ref=e470]: San Antonio
+    - generic [ref=e472]:
+      - heading "Popular cities" [level=2] [ref=e473]
+      - generic [ref=e474]:
+        - generic [ref=e475]:
+          - generic [ref=e477] [cursor=pointer]:
+            - link "Things to do in Abilene" [ref=e478]:
+              - /url: /ttd/tx--abilene/
+            - link "Explore Things to do in Abilene" [ref=e479]:
+              - /url: /ttd/tx--abilene/
+          - generic [ref=e483] [cursor=pointer]:
+            - link "Things to do in Phoenix" [ref=e484]:
+              - /url: /ttd/az--phoenix/
+            - link "Explore Things to do in Phoenix" [ref=e485]:
+              - /url: /ttd/az--phoenix/
+          - generic [ref=e489] [cursor=pointer]:
+            - link "Things to do in Albuquerque" [ref=e490]:
+              - /url: /ttd/nm--albuquerque/
+            - link "Explore Things to do in Albuquerque" [ref=e491]:
+              - /url: /ttd/nm--albuquerque/
+          - generic [ref=e495] [cursor=pointer]:
+            - link "Things to do in Anaheim" [ref=e496]:
+              - /url: /ttd/ca--anaheim/
+            - link "Explore Things to do in Anaheim" [ref=e497]:
+              - /url: /ttd/ca--anaheim/
+        - generic [ref=e500]:
+          - generic [ref=e502] [cursor=pointer]:
+            - link "Things to do in Raleigh" [ref=e503]:
+              - /url: /ttd/nc--raleigh/
+            - link "Explore Things to do in Raleigh" [ref=e504]:
+              - /url: /ttd/nc--raleigh/
+          - generic [ref=e508] [cursor=pointer]:
+            - link "Things to do in Wichita" [ref=e509]:
+              - /url: /ttd/ks--wichita/
+            - link "Explore Things to do in Wichita" [ref=e510]:
+              - /url: /ttd/ks--wichita/
+    - generic [ref=e513]:
+      - heading "Explore by State" [level=2] [ref=e514]
+      - generic [ref=e515]:
+        - list [ref=e516]:
+          - listitem [ref=e517]:
+            - link "Alabama" [ref=e518] [cursor=pointer]:
+              - /url: /d/united-states--alabama/events/
+          - listitem [ref=e521]:
+            - link "Arizona" [ref=e522] [cursor=pointer]:
+              - /url: /d/united-states--arizona/events/
+          - listitem [ref=e525]:
+            - link "California" [ref=e526] [cursor=pointer]:
+              - /url: /d/united-states--california/events/
+          - listitem [ref=e529]:
+            - link "Connecticut" [ref=e530] [cursor=pointer]:
+              - /url: /d/united-states--connecticut/events/
+          - listitem [ref=e533]:
+            - link "District of Columbia" [ref=e534] [cursor=pointer]:
+              - /url: /d/united-states--district-of-columbia/events/
+          - listitem [ref=e537]:
+            - link "Georgia" [ref=e538] [cursor=pointer]:
+              - /url: /d/united-states--georgia/events/
+          - listitem [ref=e541]:
+            - link "Idaho" [ref=e542] [cursor=pointer]:
+              - /url: /d/united-states--idaho/events/
+          - listitem [ref=e545]:
+            - link "Indiana" [ref=e546] [cursor=pointer]:
+              - /url: /d/united-states--indiana/events/
+          - listitem [ref=e549]:
+            - link "Kansas" [ref=e550] [cursor=pointer]:
+              - /url: /d/united-states--kansas/events/
+          - listitem [ref=e553]:
+            - link "Louisiana" [ref=e554] [cursor=pointer]:
+              - /url: /d/united-states--louisiana/events/
+          - listitem [ref=e557]:
+            - link "Maryland" [ref=e558] [cursor=pointer]:
+              - /url: /d/united-states--maryland/events/
+          - listitem [ref=e561]:
+            - link "Michigan" [ref=e562] [cursor=pointer]:
+              - /url: /d/united-states--michigan/events/
+          - listitem [ref=e565]:
+            - link "Mississippi" [ref=e566] [cursor=pointer]:
+              - /url: /d/united-states--mississippi/events/
+          - listitem [ref=e569]:
+            - link "Montana" [ref=e570] [cursor=pointer]:
+              - /url: /d/united-states--montana/events/
+          - listitem [ref=e573]:
+            - link "Nevada" [ref=e574] [cursor=pointer]:
+              - /url: /d/united-states--nevada/events/
+          - listitem [ref=e577]:
+            - link "New Jersey" [ref=e578] [cursor=pointer]:
+              - /url: /d/united-states--new-jersey/events/
+          - listitem [ref=e581]:
+            - link "New York" [ref=e582] [cursor=pointer]:
+              - /url: /d/united-states--new-york/events/
+          - listitem [ref=e585]:
+            - link "North Dakota" [ref=e586] [cursor=pointer]:
+              - /url: /d/united-states--north-dakota/events/
+          - listitem [ref=e589]:
+            - link "Oklahoma" [ref=e590] [cursor=pointer]:
+              - /url: /d/united-states--oklahoma/events/
+          - listitem [ref=e593]:
+            - link "Pennsylvania" [ref=e594] [cursor=pointer]:
+              - /url: /d/united-states--pennsylvania/events/
+          - listitem [ref=e597]:
+            - link "South Carolina" [ref=e598] [cursor=pointer]:
+              - /url: /d/united-states--south-carolina/events/
+          - listitem [ref=e601]:
+            - link "Tennessee" [ref=e602] [cursor=pointer]:
+              - /url: /d/united-states--tennessee/events/
+          - listitem [ref=e605]:
+            - link "Utah" [ref=e606] [cursor=pointer]:
+              - /url: /d/united-states--utah/events/
+          - listitem [ref=e609]:
+            - link "Virginia" [ref=e610] [cursor=pointer]:
+              - /url: /d/united-states--virginia/events/
+          - listitem [ref=e613]:
+            - link "West Virginia" [ref=e614] [cursor=pointer]:
+              - /url: /d/united-states--west-virginia/events/
+          - listitem [ref=e617]:
+            - link "Wyoming" [ref=e618] [cursor=pointer]:
+              - /url: /d/united-states--wyoming/events/
+        - list [ref=e621]:
+          - listitem [ref=e622]:
+            - link "Alaska" [ref=e623] [cursor=pointer]:
+              - /url: /d/united-states--alaska/events/
+          - listitem [ref=e626]:
+            - link "Arkansas" [ref=e627] [cursor=pointer]:
+              - /url: /d/united-states--arkansas/events/
+          - listitem [ref=e630]:
+            - link "Colorado" [ref=e631] [cursor=pointer]:
+              - /url: /d/united-states--colorado/events/
+          - listitem [ref=e634]:
+            - link "Delaware" [ref=e635] [cursor=pointer]:
+              - /url: /d/united-states--delaware/events/
+          - listitem [ref=e638]:
+            - link "Florida" [ref=e639] [cursor=pointer]:
+              - /url: /d/united-states--florida/events/
+          - listitem [ref=e642]:
+            - link "Hawaii" [ref=e643] [cursor=pointer]:
+              - /url: /d/united-states--hawaii/events/
+          - listitem [ref=e646]:
+            - link "Illinois" [ref=e647] [cursor=pointer]:
+              - /url: /d/united-states--illinois/events/
+          - listitem [ref=e650]:
+            - link "Iowa" [ref=e651] [cursor=pointer]:
+              - /url: /d/united-states--iowa/events/
+          - listitem [ref=e654]:
+            - link "Kentucky" [ref=e655] [cursor=pointer]:
+              - /url: /d/united-states--kentucky/events/
+          - listitem [ref=e658]:
+            - link "Maine" [ref=e659] [cursor=pointer]:
+              - /url: /d/united-states--maine/events/
+          - listitem [ref=e662]:
+            - link "Massachusetts" [ref=e663] [cursor=pointer]:
+              - /url: /d/united-states--massachusetts/events/
+          - listitem [ref=e666]:
+            - link "Minnesota" [ref=e667] [cursor=pointer]:
+              - /url: /d/united-states--minnesota/events/
+          - listitem [ref=e670]:
+            - link "Missouri" [ref=e671] [cursor=pointer]:
+              - /url: /d/united-states--missouri/events/
+          - listitem [ref=e674]:
+            - link "Nebraska" [ref=e675] [cursor=pointer]:
+              - /url: /d/united-states--nebraska/events/
+          - listitem [ref=e678]:
+            - link "New Hampshire" [ref=e679] [cursor=pointer]:
+              - /url: /d/united-states--new-hampshire/events/
+          - listitem [ref=e682]:
+            - link "New Mexico" [ref=e683] [cursor=pointer]:
+              - /url: /d/united-states--new-mexico/events/
+          - listitem [ref=e686]:
+            - link "North Carolina" [ref=e687] [cursor=pointer]:
+              - /url: /d/united-states--north-carolina/events/
+          - listitem [ref=e690]:
+            - link "Ohio" [ref=e691] [cursor=pointer]:
+              - /url: /d/united-states--ohio/events/
+          - listitem [ref=e694]:
+            - link "Oregon" [ref=e695] [cursor=pointer]:
+              - /url: /d/united-states--oregon/events/
+          - listitem [ref=e698]:
+            - link "Rhode Island" [ref=e699] [cursor=pointer]:
+              - /url: /d/united-states--rhode-island/events/
+          - listitem [ref=e702]:
+            - link "South Dakota" [ref=e703] [cursor=pointer]:
+              - /url: /d/united-states--south-dakota/events/
+          - listitem [ref=e706]:
+            - link "Texas" [ref=e707] [cursor=pointer]:
+              - /url: /d/united-states--texas/events/
+          - listitem [ref=e710]:
+            - link "Vermont" [ref=e711] [cursor=pointer]:
+              - /url: /d/united-states--vermont/events/
+          - listitem [ref=e714]:
+            - link "Washington" [ref=e715] [cursor=pointer]:
+              - /url: /d/united-states--washington/events/
+          - listitem [ref=e718]:
+            - link "Wisconsin" [ref=e719] [cursor=pointer]:
+              - /url: /d/united-states--wisconsin/events/
+  - generic "Eventbrite footer" [ref=e723]:
+    - heading "Site Navigation" [level=2]
+    - generic [ref=e724]:
+      - generic [ref=e725]:
+        - paragraph [ref=e726]: Use Eventbrite
+        - list [ref=e727]:
+          - listitem [ref=e728]:
+            - link "Create Events" [ref=e729] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/overview/
+          - listitem [ref=e730]:
+            - link "Pricing" [ref=e731] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+          - listitem [ref=e732]:
+            - link "Event Marketing Platform" [ref=e733] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+          - listitem [ref=e734]:
+            - link "Eventbrite Mobile Ticket App" [ref=e735] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/eventbrite-app/
+          - listitem [ref=e736]:
+            - link "Eventbrite Check-In App" [ref=e737] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+          - listitem [ref=e738]:
+            - link "Eventbrite App Marketplace" [ref=e739] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/apps/
+          - listitem [ref=e740]:
+            - link "Event Registration Software" [ref=e741] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/registration-online/
+          - listitem [ref=e742]:
+            - link "Community Guidelines" [ref=e743] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/community-guidelines/
+          - listitem [ref=e744]:
+            - link "FAQs" [ref=e745] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+          - listitem [ref=e746]:
+            - link "Sitemap" [ref=e747] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/sitemap/
+      - generic [ref=e748]:
+        - paragraph [ref=e749]: Plan Events
+        - list [ref=e750]:
+          - listitem [ref=e751]:
+            - link "Sell Tickets Online" [ref=e752] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+          - listitem [ref=e753]:
+            - link "Performing Arts Ticketing Software" [ref=e754] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+          - listitem [ref=e755]:
+            - link "Sell Concert Tickets Online" [ref=e756] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+          - listitem [ref=e757]:
+            - link "Event Payment System" [ref=e758] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-payment/
+          - listitem [ref=e759]:
+            - link "Solutions for Professional Services" [ref=e760] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+          - listitem [ref=e761]:
+            - link "Event Management Software" [ref=e762] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+          - listitem [ref=e763]:
+            - link "Halloween Party Planning" [ref=e764] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+          - listitem [ref=e765]:
+            - link "Virtual Events Platform" [ref=e766] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+          - listitem [ref=e767]:
+            - link "QR Codes for Event Check-In" [ref=e768] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+          - listitem [ref=e769]:
+            - link "Post your event online" [ref=e770] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/post-events/
+      - generic [ref=e771]:
+        - paragraph [ref=e772]: Find Events
+        - list [ref=e773]:
+          - listitem [ref=e774]:
+            - link "New Orleans Food & Drink Events" [ref=e775] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+          - listitem [ref=e776]:
+            - link "San Francisco Holiday Events" [ref=e777] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+          - listitem [ref=e778]:
+            - link "Tulum Music Events" [ref=e779] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+          - listitem [ref=e780]:
+            - link "Denver Hobby Events" [ref=e781] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+          - listitem [ref=e782]:
+            - link "Atlanta Pop Music Events" [ref=e783] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+          - listitem [ref=e784]:
+            - link "New York Events" [ref=e785] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/ny--new-york/events/
+          - listitem [ref=e786]:
+            - link "Chicago Events" [ref=e787] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/il--chicago/events/
+          - listitem [ref=e788]:
+            - link "Events in Dallas Today" [ref=e789] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+          - listitem [ref=e790]:
+            - link "Los Angeles Events" [ref=e791] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+          - listitem [ref=e792]:
+            - link "Washington Events" [ref=e793] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/dc--washington/events/
+      - generic [ref=e794]:
+        - paragraph [ref=e795]: Connect With Us
+        - list [ref=e796]:
+          - listitem [ref=e797]:
+            - link "Contact Support" [ref=e798] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/contact-us/
+          - listitem [ref=e799]:
+            - link "Contact Sales" [ref=e800] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/contact-sales/
+          - listitem [ref=e801]:
+            - link "X" [ref=e802] [cursor=pointer]:
+              - /url: https://www.x.com/eventbritehelp
+          - listitem [ref=e803]:
+            - link "Facebook" [ref=e804] [cursor=pointer]:
+              - /url: https://www.facebook.com/Eventbrite
+          - listitem [ref=e805]:
+            - link "LinkedIn" [ref=e806] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/eventbrite
+          - listitem [ref=e807]:
+            - link "Instagram" [ref=e808] [cursor=pointer]:
+              - /url: https://www.instagram.com/eventbrite
+          - listitem [ref=e809]:
+            - link "TikTok" [ref=e810] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@eventbrite
+    - generic [ref=e811]:
+      - generic [ref=e812]: © 2026 Eventbrite
+      - list [ref=e814]:
+        - listitem [ref=e815]:
+          - link "How It Works" [ref=e816] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/how-it-works
+          - text: ●
+        - listitem [ref=e817]:
+          - link "Pricing" [ref=e818] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/organizer/pricing/
+          - text: ●
+        - listitem [ref=e819]:
+          - link "Contact Support" [ref=e820] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/help/en-us/contact-us/
+          - text: ●
+        - listitem [ref=e821]:
+          - link "About" [ref=e822] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/about/
+          - text: ●
+        - listitem [ref=e823]:
+          - link "Blog" [ref=e824] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/
+          - text: ●
+        - listitem [ref=e825]:
+          - link "Help" [ref=e826] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/help/en-us/
+          - text: ●
+        - listitem [ref=e827]:
+          - link "Careers" [ref=e828] [cursor=pointer]:
+            - /url: https://www.eventbritecareers.com/
+          - text: ●
+        - listitem [ref=e829]:
+          - link "Press" [ref=e830] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/press/
+          - text: ●
+        - listitem [ref=e831]:
+          - link "Impact" [ref=e832] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/l/impact/
+          - text: ●
+        - listitem [ref=e833]:
+          - link "Security" [ref=e834] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/security/
+          - text: ●
+        - listitem [ref=e835]:
+          - link "Developers" [ref=e836] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/platform/
+          - text: ●
+        - listitem [ref=e837]:
+          - link "Status" [ref=e838] [cursor=pointer]:
+            - /url: https://www.eventbritestatus.com/
+          - text: ●
+        - listitem [ref=e839]:
+          - link "Terms" [ref=e840] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/l/legalterms/
+          - text: ●
+        - listitem [ref=e841]:
+          - link "Privacy" [ref=e842] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/
+          - text: ●
+        - listitem [ref=e843]:
+          - link "Accessibility" [ref=e844] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/l/accessibility/
+          - text: ●
+        - listitem [ref=e845]:
+          - link "Cookies" [ref=e846] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/help/en-us/articles/666792/eventbrite-cookie-policy/
+          - text: ●
+        - listitem [ref=e847]:
+          - link "Manage Cookie Preferences" [ref=e848] [cursor=pointer]:
+            - /url: "#"
+          - text: ●
+        - listitem [ref=e849]:
+          - link "Do Not Sell or Share My Personal Information" [ref=e850] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e857]:
+        - generic: Locale
+        - generic [ref=e858]:
+          - generic [ref=e859]: United States
+          - combobox "Locale" [ref=e865] [cursor=pointer]:
+            - option "Argentina"
+            - option "Australia"
+            - option "België"
+            - option "Belgique"
+            - option "Brasil"
+            - option "Canada (EN)"
+            - option "Canada (FR)"
+            - option "Chile"
+            - option "Colombia"
+            - option "Denmark"
+            - option "Deutschland"
+            - option "España"
+            - option "Finland"
+            - option "France"
+            - option "Hong Kong"
+            - option "Ireland"
+            - option "Italia"
+            - option "México"
+            - option "Nederland"
+            - option "New Zealand"
+            - option "Österreich"
+            - option "Perú"
+            - option "Portugal"
+            - option "Schweiz"
+            - option "Singapore"
+            - option "Suisse"
+            - option "Sverige"
+            - option "United Kingdom"
+            - option "United States" [selected]

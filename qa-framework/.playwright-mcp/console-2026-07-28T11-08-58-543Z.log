@@ -1,0 +1,4 @@
+[    3404ms] [LOG] Regime detected is gdpr, loading transcend via core @ https://www.eventbrite.com/organizer/features/event-marketing-platform/:268
+[    3487ms] ReferenceError: jQuery is not defined
+    at https://cdn.evbstatic.com/s3-build/prod/30243666922-rc2026-07-27_22.04-py27-1007995/django/js/production/landing.js:1:1115
+[    5700ms] [LOG] Sync done: Show banner @ https://www.eventbrite.com/organizer/features/event-marketing-platform/:276

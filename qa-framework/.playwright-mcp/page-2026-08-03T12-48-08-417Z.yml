@@ -1,0 +1,871 @@
+- generic [ref=e1]:
+  - main [ref=e3]:
+    - navigation "Main Navigation" [ref=e6]:
+      - generic [ref=e7]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/
+          - generic "Eventbrite" [ref=e10]
+        - navigation "Main Navigation" [ref=e19]:
+          - generic [ref=e21] [cursor=pointer]:
+            - generic [ref=e32]:
+              - generic: Search events
+              - searchbox "Search events" [ref=e33]
+            - generic [ref=e34]:
+              - separator [ref=e36]
+              - generic [ref=e51]:
+                - generic: autocomplete
+                - combobox "autocomplete" [ref=e52]: Chennai
+                - text: xxxxxxx
+            - button [ref=e55]:
+              - img "search button" [ref=e56]
+        - list [ref=e60]:
+          - listitem [ref=e61]:
+            - link "Updates" [ref=e62] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/product-updates
+          - listitem [ref=e64]:
+            - link "Find Events" [ref=e65] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/local/events/
+          - listitem [ref=e67]:
+            - link "Create Events" [ref=e68] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/overview/
+          - listitem [ref=e70]:
+            - generic [ref=e71] [cursor=pointer]: Help Center
+          - listitem [ref=e78]:
+            - link "Find my tickets" [ref=e79] [cursor=pointer]:
+              - /url: /signin/signup?referrer=%2Fmytickets
+          - listitem [ref=e81]:
+            - link "Sign in" [ref=e82] [cursor=pointer]:
+              - /url: /signin/
+    - list [ref=e85]:
+      - listitem [ref=e86]:
+        - link [ref=e87] [cursor=pointer]:
+          - /url: /d/local/music--events--this-week/
+          - img "Music Events" [ref=e89]
+    - generic [ref=e90]:
+      - generic [ref=e92]:
+        - link [ref=e93] [cursor=pointer]:
+          - /url: /b/local/music
+          - paragraph [ref=e99]: Music
+        - link [ref=e100] [cursor=pointer]:
+          - /url: /b/local/nightlife
+          - paragraph [ref=e105]: Nightlife
+        - link [ref=e106] [cursor=pointer]:
+          - /url: /b/local/arts
+          - paragraph [ref=e113]: Performing & Visual Arts
+        - link [ref=e114] [cursor=pointer]:
+          - /url: /b/local/holiday
+          - paragraph [ref=e119]: Holidays
+        - link [ref=e120] [cursor=pointer]:
+          - /url: /b/local/home-and-lifestyle/dating
+          - paragraph [ref=e125]: Dating
+        - link [ref=e126] [cursor=pointer]:
+          - /url: /b/local/hobbies
+          - paragraph [ref=e131]: Hobbies
+        - link [ref=e132] [cursor=pointer]:
+          - /url: /b/local/business
+          - paragraph [ref=e138]: Business
+        - link [ref=e139] [cursor=pointer]:
+          - /url: /b/local/food-and-drink
+          - paragraph [ref=e145]: Food & Drink
+      - separator [ref=e146]
+      - generic [ref=e148]:
+        - heading "Browsing events in" [level=1] [ref=e149]
+        - generic [ref=e161]:
+          - generic: autocomplete
+          - combobox "autocomplete" [ref=e162]: Chennai
+          - text: xxxxxxx
+      - separator [ref=e163]
+      - generic [ref=e164]:
+        - tablist "Browse tabs" [ref=e166]:
+          - tab "All" [selected] [ref=e167]
+          - tab "For you" [ref=e168]
+          - tab "Today" [ref=e169]
+          - tab "This weekend" [ref=e170]
+        - generic [ref=e174]:
+          - heading "Events in Chennai" [level=2] [ref=e176]
+          - generic [ref=e177]:
+            - generic [ref=e180]:
+              - 'link "View {eventName}" [ref=e181] [cursor=pointer]':
+                - /url: https://www.eventbrite.co.uk/e/agentic-ai-for-finance-certification-tickets-1992777747888
+                - img "Agentic AI for Finance Certification primary image" [ref=e183]
+              - generic [ref=e185]:
+                - 'link "View {eventName}" [ref=e186] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/agentic-ai-for-finance-certification-tickets-1992777747888
+                  - heading "Agentic AI for Finance Certification" [level=3] [ref=e187]
+                - paragraph [ref=e188]: Sat, Aug 29 • 6:00 PM GMT+5:30
+                - paragraph [ref=e190]: From $908.84
+                - paragraph [ref=e192]: Promoted
+                - region [ref=e201]:
+                  - button [ref=e203] [cursor=pointer]
+                  - button [ref=e208] [cursor=pointer]
+            - generic [ref=e215]:
+              - 'link "View {eventName}" [ref=e216] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359
+                - img "Women in Tech Chennai - OutGeekWomen primary image" [ref=e218]
+              - generic [ref=e220]:
+                - 'link "View {eventName}" [ref=e221] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359
+                  - heading "Women in Tech Chennai - OutGeekWomen" [level=3] [ref=e222]
+                - paragraph [ref=e223]: Thu, Nov 19 • 6:00 PM
+                - paragraph [ref=e224]: Chennai
+                - paragraph [ref=e226]: From $0.00
+                - region [ref=e227]:
+                  - button [ref=e229] [cursor=pointer]
+                  - button [ref=e234] [cursor=pointer]
+            - generic [ref=e241]:
+              - 'link "View {eventName}" [ref=e242] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815
+                - img "Chennai Writers Networking & Knowledge Sharing Community primary image" [ref=e244]
+              - generic [ref=e246]:
+                - 'link "View {eventName}" [ref=e247] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815
+                  - heading "Chennai Writers Networking & Knowledge Sharing Community" [level=3] [ref=e248]
+                - paragraph [ref=e249]: Sat, Aug 15 • 10:00 AM
+                - paragraph [ref=e250]: Texonsolutions
+                - paragraph [ref=e252]: Free
+                - region [ref=e253]:
+                  - button [ref=e255] [cursor=pointer]
+                  - button [ref=e260] [cursor=pointer]
+            - generic [ref=e267]:
+              - 'link "View {eventName}" [ref=e268] [cursor=pointer]':
+                - /url: https://www.eventbrite.co.uk/e/the-adhd-action-gap-stop-procrastinating-start-doing-tickets-1995948536803
+                - img "The ADHD Action Gap - Stop Procrastinating & Start Doing! primary image" [ref=e270]
+              - generic [ref=e272]:
+                - complementary [ref=e273]:
+                  - paragraph [ref=e275]: Sales end soon
+                - 'link "View {eventName}" [ref=e276] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/the-adhd-action-gap-stop-procrastinating-start-doing-tickets-1995948536803
+                  - heading "The ADHD Action Gap - Stop Procrastinating & Start Doing!" [level=3] [ref=e277]
+                - paragraph [ref=e278]: Wednesday • 11:30 PM GMT+5:30
+                - paragraph [ref=e280]: Free
+                - paragraph [ref=e282]: Promoted
+                - region [ref=e291]:
+                  - button [ref=e293] [cursor=pointer]
+                  - button [ref=e298] [cursor=pointer]
+            - generic [ref=e305]:
+              - 'link "View {eventName}" [ref=e306] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395
+                - img "Cosmetics Ingredients Expo 2026 primary image" [ref=e308]
+              - generic [ref=e310]:
+                - complementary [ref=e311]:
+                  - paragraph [ref=e313]: Sales end soon
+                - 'link "View {eventName}" [ref=e314] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395
+                  - heading "Cosmetics Ingredients Expo 2026" [level=3] [ref=e315]
+                - paragraph [ref=e316]: Friday • 10:00 AM
+                - paragraph [ref=e317]: Chennai Trade Centre - Nandambakkam
+                - paragraph [ref=e319]: Free
+                - region [ref=e320]:
+                  - button [ref=e322] [cursor=pointer]
+                  - button [ref=e327] [cursor=pointer]
+            - generic [ref=e334]:
+              - 'link "View {eventName}" [ref=e335] [cursor=pointer]':
+                - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757
+                - img "Student Pre-departure Meet - Network and Connect - UK, Germany & more... primary image" [ref=e337]
+              - generic [ref=e339]:
+                - 'link "View {eventName}" [ref=e340] [cursor=pointer]':
+                  - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757
+                  - heading "Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [level=3] [ref=e341]
+                - paragraph [ref=e342]: Thu, Aug 13 • 2:30 PM
+                - paragraph [ref=e343]: D2R Study Abroad
+                - paragraph [ref=e345]: Free
+                - region [ref=e346]:
+                  - button [ref=e348] [cursor=pointer]
+                  - button [ref=e353] [cursor=pointer]
+            - generic [ref=e360]:
+              - 'link "View {eventName}" [ref=e361] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/august-9th-registration-1995059533771
+                - img "August 9th primary image" [ref=e363]
+              - generic [ref=e365]:
+                - 'link "View {eventName}" [ref=e366] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/august-9th-registration-1995059533771
+                  - heading "August 9th" [level=3] [ref=e367]
+                - paragraph [ref=e368]: Sunday • 8:00 AM
+                - paragraph [ref=e369]: ACA
+                - paragraph [ref=e371]: Free
+                - region [ref=e372]:
+                  - button [ref=e374] [cursor=pointer]
+                  - button [ref=e379] [cursor=pointer]
+            - generic [ref=e386]:
+              - 'link "View {eventName}" [ref=e387] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330
+                - img "Property Expo 2026 primary image" [ref=e389]
+              - generic [ref=e391]:
+                - 'link "View {eventName}" [ref=e392] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330
+                  - heading "Property Expo 2026" [level=3] [ref=e393]
+                - paragraph [ref=e394]: Fri, Aug 21 • 10:30 AM
+                - paragraph [ref=e395]: Chennai Trade Centre
+                - paragraph [ref=e397]: Free
+                - region [ref=e398]:
+                  - button [ref=e400] [cursor=pointer]
+                  - button [ref=e405] [cursor=pointer]
+            - generic [ref=e412]:
+              - 'link "View {eventName}" [ref=e413] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/leadership-reset-reconnect-to-resilience-purpose-progress-1-hour-tickets-1992039771581
+                - 'img "Leadership Reset: reconnect to Resilience, Purpose, & Progress- 1 hour primary image" [ref=e415]'
+              - generic [ref=e417]:
+                - 'link "View {eventName}" [ref=e418] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/leadership-reset-reconnect-to-resilience-purpose-progress-1-hour-tickets-1992039771581
+                  - 'heading "Leadership Reset: reconnect to Resilience, Purpose, & Progress- 1 hour" [level=3] [ref=e419]'
+                - paragraph [ref=e421]: From $0.00
+                - paragraph [ref=e423]: Promoted
+                - region [ref=e432]:
+                  - button [ref=e434] [cursor=pointer]
+                  - button [ref=e439] [cursor=pointer]
+            - generic [ref=e446]:
+              - 'link "View {eventName}" [ref=e447] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/abi-expo-2026-architecture-building-interior-tickets-1990950524614
+                - img "ABI EXPO 2026 – Architecture | Building | Interior primary image" [ref=e449]
+              - generic [ref=e451]:
+                - 'link "View {eventName}" [ref=e452] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/abi-expo-2026-architecture-building-interior-tickets-1990950524614
+                  - heading "ABI EXPO 2026 – Architecture | Building | Interior" [level=3] [ref=e453]
+                - paragraph [ref=e454]: Fri, Aug 21 • 10:30 AM
+                - paragraph [ref=e455]: Chennai Trade Centre,
+                - paragraph [ref=e457]: Free
+                - region [ref=e458]:
+                  - button [ref=e460] [cursor=pointer]
+                  - button [ref=e465] [cursor=pointer]
+            - generic [ref=e472]:
+              - 'link "View {eventName}" [ref=e473] [cursor=pointer]':
+                - /url: https://www.eventbrite.fr/e/talent-meet-internship-fair-independence-day-edition-tickets-1995614259972
+                - 'img "Talent Meet: Internship Fair - Independence Day Edition primary image" [ref=e475]'
+              - generic [ref=e477]:
+                - 'link "View {eventName}" [ref=e478] [cursor=pointer]':
+                  - /url: https://www.eventbrite.fr/e/talent-meet-internship-fair-independence-day-edition-tickets-1995614259972
+                  - 'heading "Talent Meet: Internship Fair - Independence Day Edition" [level=3] [ref=e479]'
+                - paragraph [ref=e480]: Sat, Aug 15 • 9:00 AM
+                - paragraph [ref=e481]: Bloom Hub | Guindy
+                - paragraph [ref=e483]: Free
+                - region [ref=e484]:
+                  - button [ref=e486] [cursor=pointer]
+                  - button [ref=e491] [cursor=pointer]
+            - generic [ref=e498]:
+              - 'link "View {eventName}" [ref=e499] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/scientific-meditation-workshop-chennai-tickets-1993755463261
+                - img "Scientific Meditation Workshop @ Chennai primary image" [ref=e501]
+              - generic [ref=e503]:
+                - 'link "View {eventName}" [ref=e504] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/scientific-meditation-workshop-chennai-tickets-1993755463261
+                  - heading "Scientific Meditation Workshop @ Chennai" [level=3] [ref=e505]
+                - paragraph [ref=e506]: Sat, Aug 22 • 2:45 PM
+                - paragraph [ref=e507]: The Pride Hotel, Chennai
+                - paragraph [ref=e509]: From $16.09
+                - region [ref=e510]:
+                  - button [ref=e512] [cursor=pointer]
+                  - button [ref=e517] [cursor=pointer]
+            - generic [ref=e524]:
+              - 'link "View {eventName}" [ref=e525] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056
+                - img "Chennai Dental Show 2026 primary image" [ref=e527]
+              - generic [ref=e529]:
+                - complementary [ref=e530]:
+                  - paragraph [ref=e532]: Just added
+                - 'link "View {eventName}" [ref=e533] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056
+                  - heading "Chennai Dental Show 2026" [level=3] [ref=e534]
+                - paragraph [ref=e535]: Sat, Aug 15 • 8:30 AM
+                - paragraph [ref=e536]: Chennai Trade Centre - Nandambakkam
+                - paragraph [ref=e538]: Free
+                - region [ref=e539]:
+                  - button [ref=e541] [cursor=pointer]
+                  - button [ref=e546] [cursor=pointer]
+            - generic [ref=e553]:
+              - 'link "View {eventName}" [ref=e554] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/pop-up-culture-7th-edition-tickets-1996324777148
+                - 'img "POP UP CULTURE: 7TH EDITION primary image" [ref=e556]'
+              - generic [ref=e558]:
+                - complementary [ref=e559]:
+                  - paragraph [ref=e561]: Just added
+                - 'link "View {eventName}" [ref=e562] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/pop-up-culture-7th-edition-tickets-1996324777148
+                  - 'heading "POP UP CULTURE: 7TH EDITION" [level=3] [ref=e563]'
+                - paragraph [ref=e564]: Sat, Aug 15 • 12:00 PM
+                - paragraph [ref=e565]: My Bungalow
+                - paragraph [ref=e567]: Free
+                - region [ref=e568]:
+                  - button [ref=e570] [cursor=pointer]
+                  - button [ref=e575] [cursor=pointer]
+            - generic [ref=e582]:
+              - 'link "View {eventName}" [ref=e583] [cursor=pointer]':
+                - /url: https://www.eventbrite.com/e/5th-national-offline-abacus-championship-2026-chennai-tickets-1995915642415
+                - img "5th National Offline Abacus Championship 2026 – Chennai primary image" [ref=e585]
+              - generic [ref=e587]:
+                - 'link "View {eventName}" [ref=e588] [cursor=pointer]':
+                  - /url: https://www.eventbrite.com/e/5th-national-offline-abacus-championship-2026-chennai-tickets-1995915642415
+                  - heading "5th National Offline Abacus Championship 2026 – Chennai" [level=3] [ref=e589]
+                - paragraph [ref=e590]: Sun, Aug 23 • 10:00 AM
+                - paragraph [ref=e591]: Vels Global School, Nerkundram, Chennai
+                - paragraph [ref=e593]: Free
+                - region [ref=e594]:
+                  - button [ref=e596] [cursor=pointer]
+                  - button [ref=e601] [cursor=pointer]
+            - generic [ref=e608]:
+              - 'link "View {eventName}" [ref=e609] [cursor=pointer]':
+                - /url: https://www.eventbrite.co.uk/e/peoples-emergency-briefing-tickets-1994423841398
+                - img "People's Emergency Briefing primary image" [ref=e611]
+              - generic [ref=e613]:
+                - 'link "View {eventName}" [ref=e614] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/peoples-emergency-briefing-tickets-1994423841398
+                  - heading "People's Emergency Briefing" [level=3] [ref=e615]
+                - paragraph [ref=e616]: Wed, Sep 30 • 7:00 PM
+                - paragraph [ref=e617]: St Lukes Church
+                - paragraph [ref=e619]: Free
+                - region [ref=e620]:
+                  - button [ref=e622] [cursor=pointer]
+                  - button [ref=e627] [cursor=pointer]
+    - generic [ref=e633]:
+      - generic [ref=e635]:
+        - generic [ref=e636]:
+          - heading "Top destinations in United States" [level=2] [ref=e639]
+          - generic [ref=e640]:
+            - button "Scroll carousel left" [ref=e641] [cursor=pointer]
+            - button "Scroll carousel right" [ref=e646] [cursor=pointer]
+        - generic [ref=e651]:
+          - link [ref=e654] [cursor=pointer]:
+            - /url: /d/ny--new-york/events/
+            - img "An image of New York super imposed with the text \"New York\"" [ref=e656]
+            - paragraph [ref=e658]: New York
+          - link [ref=e662] [cursor=pointer]:
+            - /url: /d/ca--san-francisco/events/
+            - img "An image of San Francisco super imposed with the text \"San Francisco\"" [ref=e664]
+            - paragraph [ref=e666]: San Francisco
+          - link [ref=e670] [cursor=pointer]:
+            - /url: /d/ca--los-angeles/events/
+            - img "An image of Los Angeles super imposed with the text \"Los Angeles\"" [ref=e672]
+            - paragraph [ref=e674]: Los Angeles
+          - link [ref=e678] [cursor=pointer]:
+            - /url: /d/il--chicago/events/
+            - img "An image of Chicago super imposed with the text \"Chicago\"" [ref=e680]
+            - paragraph [ref=e682]: Chicago
+          - link [ref=e686] [cursor=pointer]:
+            - /url: /d/dc--washington/events/
+            - img "An image of Washington, D.C. super imposed with the text \"Washington, D.C.\"" [ref=e688]
+            - paragraph [ref=e690]: Washington, D.C.
+          - link [ref=e694] [cursor=pointer]:
+            - /url: /d/ga--atlanta/events/
+            - img "An image of Atlanta super imposed with the text \"Atlanta\"" [ref=e696]
+            - paragraph [ref=e698]: Atlanta
+          - link [ref=e702] [cursor=pointer]:
+            - /url: /d/tx--houston/events/
+            - img "An image of Houston super imposed with the text \"Houston\"" [ref=e704]
+            - paragraph [ref=e706]: Houston
+          - link [ref=e710] [cursor=pointer]:
+            - /url: /d/ma--boston/events/
+            - img "An image of Boston super imposed with the text \"Boston\"" [ref=e712]
+            - paragraph [ref=e714]: Boston
+          - link [ref=e718] [cursor=pointer]:
+            - /url: /d/tx--dallas/events/
+            - img "An image of Dallas super imposed with the text \"Dallas\"" [ref=e720]
+            - paragraph [ref=e722]: Dallas
+          - link [ref=e726] [cursor=pointer]:
+            - /url: /d/tx--austin/events/
+            - img "An image of Austin super imposed with the text \"Austin\"" [ref=e728]
+            - paragraph [ref=e730]: Austin
+          - link [ref=e734] [cursor=pointer]:
+            - /url: /d/fl--miami/events/
+            - img "An image of Miami super imposed with the text \"Miami\"" [ref=e736]
+            - paragraph [ref=e738]: Miami
+          - link [ref=e742] [cursor=pointer]:
+            - /url: /d/ca--san-diego/events/
+            - img "An image of San Diego super imposed with the text \"San Diego\"" [ref=e744]
+            - paragraph [ref=e746]: San Diego
+          - link [ref=e750] [cursor=pointer]:
+            - /url: /d/nv--las-vegas/events/
+            - img "An image of Las Vegas super imposed with the text \"Las Vegas\"" [ref=e752]
+            - paragraph [ref=e754]: Las Vegas
+          - link [ref=e758] [cursor=pointer]:
+            - /url: /d/fl--orlando/events/
+            - img "An image of Orlando super imposed with the text \"Orlando\"" [ref=e760]
+            - paragraph [ref=e762]: Orlando
+          - link [ref=e766] [cursor=pointer]:
+            - /url: /d/wa--seattle/events/
+            - img "An image of Seattle super imposed with the text \"Seattle\"" [ref=e768]
+            - paragraph [ref=e770]: Seattle
+          - link [ref=e774] [cursor=pointer]:
+            - /url: /d/pa--philadelphia/events/
+            - img "An image of Philadelphia super imposed with the text \"Philadelphia\"" [ref=e776]
+            - paragraph [ref=e778]: Philadelphia
+          - link [ref=e782] [cursor=pointer]:
+            - /url: /d/co--denver/events/
+            - img "An image of Denver super imposed with the text \"Denver\"" [ref=e784]
+            - paragraph [ref=e786]: Denver
+          - link [ref=e790] [cursor=pointer]:
+            - /url: /d/tn--nashville/events/
+            - img "An image of Nashville super imposed with the text \"Nashville\"" [ref=e792]
+            - paragraph [ref=e794]: Nashville
+          - link [ref=e798] [cursor=pointer]:
+            - /url: /d/la--new-orleans/events/
+            - img "An image of New Orleans super imposed with the text \"New Orleans\"" [ref=e800]
+            - paragraph [ref=e802]: New Orleans
+          - link [ref=e806] [cursor=pointer]:
+            - /url: /d/nc--charlotte/events/
+            - img "An image of Charlotte super imposed with the text \"Charlotte\"" [ref=e808]
+            - paragraph [ref=e810]: Charlotte
+          - link [ref=e814] [cursor=pointer]:
+            - /url: /d/or--portland/events/
+            - img "An image of Portland super imposed with the text \"Portland\"" [ref=e816]
+            - paragraph [ref=e818]: Portland
+          - link [ref=e822] [cursor=pointer]:
+            - /url: /d/fl--tampa/events/
+            - img "An image of Tampa super imposed with the text \"Tampa\"" [ref=e824]
+            - paragraph [ref=e826]: Tampa
+          - link [ref=e830] [cursor=pointer]:
+            - /url: /d/in--indianapolis/events/
+            - img "An image of Indianapolis super imposed with the text \"Indianapolis\"" [ref=e832]
+            - paragraph [ref=e834]: Indianapolis
+          - link [ref=e838] [cursor=pointer]:
+            - /url: /d/md--baltimore/events/
+            - img "An image of Baltimore super imposed with the text \"Baltimore\"" [ref=e840]
+            - paragraph [ref=e842]: Baltimore
+          - link [ref=e846] [cursor=pointer]:
+            - /url: /d/ca--sacramento/events/
+            - img "An image of Sacramento super imposed with the text \"Sacramento\"" [ref=e848]
+            - paragraph [ref=e850]: Sacramento
+          - link [ref=e854] [cursor=pointer]:
+            - /url: /d/oh--columbus/events/
+            - img "An image of Columbus super imposed with the text \"Columbus\"" [ref=e856]
+            - paragraph [ref=e858]: Columbus
+          - link [ref=e862] [cursor=pointer]:
+            - /url: /d/mn--minneapolis/events/
+            - img "An image of Minneapolis super imposed with the text \"Minneapolis\"" [ref=e864]
+            - paragraph [ref=e866]: Minneapolis
+          - link [ref=e870] [cursor=pointer]:
+            - /url: /d/ca--oakland/events/
+            - img "An image of Oakland super imposed with the text \"Oakland\"" [ref=e872]
+            - paragraph [ref=e874]: Oakland
+          - link [ref=e878] [cursor=pointer]:
+            - /url: /d/mi--detroit/events/
+            - img "An image of Detroit super imposed with the text \"Detroit\"" [ref=e880]
+            - paragraph [ref=e882]: Detroit
+          - link [ref=e886] [cursor=pointer]:
+            - /url: /d/tx--san-antonio/events/
+            - img "An image of San Antonio super imposed with the text \"San Antonio\"" [ref=e888]
+            - paragraph [ref=e890]: San Antonio
+      - generic [ref=e892]:
+        - heading "Popular cities" [level=2] [ref=e893]
+        - generic [ref=e895]:
+          - generic [ref=e897] [cursor=pointer]:
+            - link "Things to do in Abilene" [ref=e898]:
+              - /url: /ttd/tx--abilene/
+            - link "Explore Things to do in Abilene" [ref=e899]:
+              - /url: /ttd/tx--abilene/
+          - generic [ref=e903] [cursor=pointer]:
+            - link "Things to do in Phoenix" [ref=e904]:
+              - /url: /ttd/az--phoenix/
+            - link "Explore Things to do in Phoenix" [ref=e905]:
+              - /url: /ttd/az--phoenix/
+          - generic [ref=e909] [cursor=pointer]:
+            - link "Things to do in Albuquerque" [ref=e910]:
+              - /url: /ttd/nm--albuquerque/
+            - link "Explore Things to do in Albuquerque" [ref=e911]:
+              - /url: /ttd/nm--albuquerque/
+          - generic [ref=e915] [cursor=pointer]:
+            - link "Things to do in Anaheim" [ref=e916]:
+              - /url: /ttd/ca--anaheim/
+            - link "Explore Things to do in Anaheim" [ref=e917]:
+              - /url: /ttd/ca--anaheim/
+          - generic [ref=e921] [cursor=pointer]:
+            - link "Things to do in Raleigh" [ref=e922]:
+              - /url: /ttd/nc--raleigh/
+            - link "Explore Things to do in Raleigh" [ref=e923]:
+              - /url: /ttd/nc--raleigh/
+          - generic [ref=e927] [cursor=pointer]:
+            - link "Things to do in Wichita" [ref=e928]:
+              - /url: /ttd/ks--wichita/
+            - link "Explore Things to do in Wichita" [ref=e929]:
+              - /url: /ttd/ks--wichita/
+      - generic [ref=e932]:
+        - heading "Explore by State" [level=2] [ref=e933]
+        - generic [ref=e934]:
+          - list [ref=e935]:
+            - listitem [ref=e936]:
+              - link "Alabama" [ref=e937] [cursor=pointer]:
+                - /url: /d/united-states--alabama/events/
+            - listitem [ref=e940]:
+              - link "Arizona" [ref=e941] [cursor=pointer]:
+                - /url: /d/united-states--arizona/events/
+            - listitem [ref=e944]:
+              - link "California" [ref=e945] [cursor=pointer]:
+                - /url: /d/united-states--california/events/
+            - listitem [ref=e948]:
+              - link "Connecticut" [ref=e949] [cursor=pointer]:
+                - /url: /d/united-states--connecticut/events/
+            - listitem [ref=e952]:
+              - link "District of Columbia" [ref=e953] [cursor=pointer]:
+                - /url: /d/united-states--district-of-columbia/events/
+            - listitem [ref=e956]:
+              - link "Georgia" [ref=e957] [cursor=pointer]:
+                - /url: /d/united-states--georgia/events/
+            - listitem [ref=e960]:
+              - link "Idaho" [ref=e961] [cursor=pointer]:
+                - /url: /d/united-states--idaho/events/
+            - listitem [ref=e964]:
+              - link "Indiana" [ref=e965] [cursor=pointer]:
+                - /url: /d/united-states--indiana/events/
+            - listitem [ref=e968]:
+              - link "Kansas" [ref=e969] [cursor=pointer]:
+                - /url: /d/united-states--kansas/events/
+            - listitem [ref=e972]:
+              - link "Louisiana" [ref=e973] [cursor=pointer]:
+                - /url: /d/united-states--louisiana/events/
+            - listitem [ref=e976]:
+              - link "Maryland" [ref=e977] [cursor=pointer]:
+                - /url: /d/united-states--maryland/events/
+            - listitem [ref=e980]:
+              - link "Michigan" [ref=e981] [cursor=pointer]:
+                - /url: /d/united-states--michigan/events/
+            - listitem [ref=e984]:
+              - link "Mississippi" [ref=e985] [cursor=pointer]:
+                - /url: /d/united-states--mississippi/events/
+            - listitem [ref=e988]:
+              - link "Montana" [ref=e989] [cursor=pointer]:
+                - /url: /d/united-states--montana/events/
+            - listitem [ref=e992]:
+              - link "Nevada" [ref=e993] [cursor=pointer]:
+                - /url: /d/united-states--nevada/events/
+            - listitem [ref=e996]:
+              - link "New Jersey" [ref=e997] [cursor=pointer]:
+                - /url: /d/united-states--new-jersey/events/
+            - listitem [ref=e1000]:
+              - link "New York" [ref=e1001] [cursor=pointer]:
+                - /url: /d/united-states--new-york/events/
+            - listitem [ref=e1004]:
+              - link "North Dakota" [ref=e1005] [cursor=pointer]:
+                - /url: /d/united-states--north-dakota/events/
+            - listitem [ref=e1008]:
+              - link "Oklahoma" [ref=e1009] [cursor=pointer]:
+                - /url: /d/united-states--oklahoma/events/
+            - listitem [ref=e1012]:
+              - link "Pennsylvania" [ref=e1013] [cursor=pointer]:
+                - /url: /d/united-states--pennsylvania/events/
+            - listitem [ref=e1016]:
+              - link "South Carolina" [ref=e1017] [cursor=pointer]:
+                - /url: /d/united-states--south-carolina/events/
+            - listitem [ref=e1020]:
+              - link "Tennessee" [ref=e1021] [cursor=pointer]:
+                - /url: /d/united-states--tennessee/events/
+            - listitem [ref=e1024]:
+              - link "Utah" [ref=e1025] [cursor=pointer]:
+                - /url: /d/united-states--utah/events/
+            - listitem [ref=e1028]:
+              - link "Virginia" [ref=e1029] [cursor=pointer]:
+                - /url: /d/united-states--virginia/events/
+            - listitem [ref=e1032]:
+              - link "West Virginia" [ref=e1033] [cursor=pointer]:
+                - /url: /d/united-states--west-virginia/events/
+            - listitem [ref=e1036]:
+              - link "Wyoming" [ref=e1037] [cursor=pointer]:
+                - /url: /d/united-states--wyoming/events/
+          - list [ref=e1040]:
+            - listitem [ref=e1041]:
+              - link "Alaska" [ref=e1042] [cursor=pointer]:
+                - /url: /d/united-states--alaska/events/
+            - listitem [ref=e1045]:
+              - link "Arkansas" [ref=e1046] [cursor=pointer]:
+                - /url: /d/united-states--arkansas/events/
+            - listitem [ref=e1049]:
+              - link "Colorado" [ref=e1050] [cursor=pointer]:
+                - /url: /d/united-states--colorado/events/
+            - listitem [ref=e1053]:
+              - link "Delaware" [ref=e1054] [cursor=pointer]:
+                - /url: /d/united-states--delaware/events/
+            - listitem [ref=e1057]:
+              - link "Florida" [ref=e1058] [cursor=pointer]:
+                - /url: /d/united-states--florida/events/
+            - listitem [ref=e1061]:
+              - link "Hawaii" [ref=e1062] [cursor=pointer]:
+                - /url: /d/united-states--hawaii/events/
+            - listitem [ref=e1065]:
+              - link "Illinois" [ref=e1066] [cursor=pointer]:
+                - /url: /d/united-states--illinois/events/
+            - listitem [ref=e1069]:
+              - link "Iowa" [ref=e1070] [cursor=pointer]:
+                - /url: /d/united-states--iowa/events/
+            - listitem [ref=e1073]:
+              - link "Kentucky" [ref=e1074] [cursor=pointer]:
+                - /url: /d/united-states--kentucky/events/
+            - listitem [ref=e1077]:
+              - link "Maine" [ref=e1078] [cursor=pointer]:
+                - /url: /d/united-states--maine/events/
+            - listitem [ref=e1081]:
+              - link "Massachusetts" [ref=e1082] [cursor=pointer]:
+                - /url: /d/united-states--massachusetts/events/
+            - listitem [ref=e1085]:
+              - link "Minnesota" [ref=e1086] [cursor=pointer]:
+                - /url: /d/united-states--minnesota/events/
+            - listitem [ref=e1089]:
+              - link "Missouri" [ref=e1090] [cursor=pointer]:
+                - /url: /d/united-states--missouri/events/
+            - listitem [ref=e1093]:
+              - link "Nebraska" [ref=e1094] [cursor=pointer]:
+                - /url: /d/united-states--nebraska/events/
+            - listitem [ref=e1097]:
+              - link "New Hampshire" [ref=e1098] [cursor=pointer]:
+                - /url: /d/united-states--new-hampshire/events/
+            - listitem [ref=e1101]:
+              - link "New Mexico" [ref=e1102] [cursor=pointer]:
+                - /url: /d/united-states--new-mexico/events/
+            - listitem [ref=e1105]:
+              - link "North Carolina" [ref=e1106] [cursor=pointer]:
+                - /url: /d/united-states--north-carolina/events/
+            - listitem [ref=e1109]:
+              - link "Ohio" [ref=e1110] [cursor=pointer]:
+                - /url: /d/united-states--ohio/events/
+            - listitem [ref=e1113]:
+              - link "Oregon" [ref=e1114] [cursor=pointer]:
+                - /url: /d/united-states--oregon/events/
+            - listitem [ref=e1117]:
+              - link "Rhode Island" [ref=e1118] [cursor=pointer]:
+                - /url: /d/united-states--rhode-island/events/
+            - listitem [ref=e1121]:
+              - link "South Dakota" [ref=e1122] [cursor=pointer]:
+                - /url: /d/united-states--south-dakota/events/
+            - listitem [ref=e1125]:
+              - link "Texas" [ref=e1126] [cursor=pointer]:
+                - /url: /d/united-states--texas/events/
+            - listitem [ref=e1129]:
+              - link "Vermont" [ref=e1130] [cursor=pointer]:
+                - /url: /d/united-states--vermont/events/
+            - listitem [ref=e1133]:
+              - link "Washington" [ref=e1134] [cursor=pointer]:
+                - /url: /d/united-states--washington/events/
+            - listitem [ref=e1137]:
+              - link "Wisconsin" [ref=e1138] [cursor=pointer]:
+                - /url: /d/united-states--wisconsin/events/
+    - generic "Eventbrite footer" [ref=e1142]:
+      - heading "Site Navigation" [level=2]
+      - generic [ref=e1143]:
+        - generic [ref=e1144]:
+          - paragraph [ref=e1145]: Use Eventbrite
+          - list [ref=e1146]:
+            - listitem [ref=e1147]:
+              - link "Create Events" [ref=e1148] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=e1149]:
+              - link "Pricing" [ref=e1150] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/pricing/
+            - listitem [ref=e1151]:
+              - link "Event Marketing Platform" [ref=e1152] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+            - listitem [ref=e1153]:
+              - link "Eventbrite Mobile Ticket App" [ref=e1154] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/eventbrite-app/
+            - listitem [ref=e1155]:
+              - link "Eventbrite Check-In App" [ref=e1156] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+            - listitem [ref=e1157]:
+              - link "Eventbrite App Marketplace" [ref=e1158] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/apps/
+            - listitem [ref=e1159]:
+              - link "Event Registration Software" [ref=e1160] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/registration-online/
+            - listitem [ref=e1161]:
+              - link "Community Guidelines" [ref=e1162] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/community-guidelines/
+            - listitem [ref=e1163]:
+              - link "FAQs" [ref=e1164] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+            - listitem [ref=e1165]:
+              - link "Sitemap" [ref=e1166] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/sitemap/
+        - generic [ref=e1167]:
+          - paragraph [ref=e1168]: Plan Events
+          - list [ref=e1169]:
+            - listitem [ref=e1170]:
+              - link "Sell Tickets Online" [ref=e1171] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+            - listitem [ref=e1172]:
+              - link "Performing Arts Ticketing Software" [ref=e1173] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+            - listitem [ref=e1174]:
+              - link "Sell Concert Tickets Online" [ref=e1175] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+            - listitem [ref=e1176]:
+              - link "Event Payment System" [ref=e1177] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-payment/
+            - listitem [ref=e1178]:
+              - link "Solutions for Professional Services" [ref=e1179] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+            - listitem [ref=e1180]:
+              - link "Event Management Software" [ref=e1181] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+            - listitem [ref=e1182]:
+              - link "Halloween Party Planning" [ref=e1183] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+            - listitem [ref=e1184]:
+              - link "Virtual Events Platform" [ref=e1185] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+            - listitem [ref=e1186]:
+              - link "QR Codes for Event Check-In" [ref=e1187] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+            - listitem [ref=e1188]:
+              - link "Post your event online" [ref=e1189] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/post-events/
+        - generic [ref=e1190]:
+          - paragraph [ref=e1191]: Find Events
+          - list [ref=e1192]:
+            - listitem [ref=e1193]:
+              - link "New Orleans Food & Drink Events" [ref=e1194] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+            - listitem [ref=e1195]:
+              - link "San Francisco Holiday Events" [ref=e1196] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+            - listitem [ref=e1197]:
+              - link "Tulum Music Events" [ref=e1198] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+            - listitem [ref=e1199]:
+              - link "Denver Hobby Events" [ref=e1200] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+            - listitem [ref=e1201]:
+              - link "Atlanta Pop Music Events" [ref=e1202] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+            - listitem [ref=e1203]:
+              - link "New York Events" [ref=e1204] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ny--new-york/events/
+            - listitem [ref=e1205]:
+              - link "Chicago Events" [ref=e1206] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/il--chicago/events/
+            - listitem [ref=e1207]:
+              - link "Events in Dallas Today" [ref=e1208] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+            - listitem [ref=e1209]:
+              - link "Los Angeles Events" [ref=e1210] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+            - listitem [ref=e1211]:
+              - link "Washington Events" [ref=e1212] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/dc--washington/events/
+        - generic [ref=e1213]:
+          - paragraph [ref=e1214]: Connect With Us
+          - list [ref=e1215]:
+            - listitem [ref=e1216]:
+              - link "Contact Support" [ref=e1217] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/help/en-us/contact-us/
+            - listitem [ref=e1218]:
+              - link "Contact Sales" [ref=e1219] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=e1220]:
+              - link "X" [ref=e1221] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+            - listitem [ref=e1222]:
+              - link "Facebook" [ref=e1223] [cursor=pointer]:
+                - /url: https://www.facebook.com/Eventbrite
+            - listitem [ref=e1224]:
+              - link "LinkedIn" [ref=e1225] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+            - listitem [ref=e1226]:
+              - link "Instagram" [ref=e1227] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+            - listitem [ref=e1228]:
+              - link "TikTok" [ref=e1229] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+      - generic [ref=e1230]:
+        - generic [ref=e1231]: © 2026 Eventbrite
+        - list [ref=e1233]:
+          - listitem [ref=e1234]:
+            - link "How It Works" [ref=e1235] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/how-it-works
+            - text: ●
+          - listitem [ref=e1236]:
+            - link "Pricing" [ref=e1237] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+            - text: ●
+          - listitem [ref=e1238]:
+            - link "Contact Support" [ref=e1239] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/contact-us/
+            - text: ●
+          - listitem [ref=e1240]:
+            - link "About" [ref=e1241] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/about/
+            - text: ●
+          - listitem [ref=e1242]:
+            - link "Blog" [ref=e1243] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/
+            - text: ●
+          - listitem [ref=e1244]:
+            - link "Help" [ref=e1245] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/
+            - text: ●
+          - listitem [ref=e1246]:
+            - link "Careers" [ref=e1247] [cursor=pointer]:
+              - /url: https://www.eventbritecareers.com/
+            - text: ●
+          - listitem [ref=e1248]:
+            - link "Press" [ref=e1249] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/press/
+            - text: ●
+          - listitem [ref=e1250]:
+            - link "Impact" [ref=e1251] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/impact/
+            - text: ●
+          - listitem [ref=e1252]:
+            - link "Security" [ref=e1253] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/security/
+            - text: ●
+          - listitem [ref=e1254]:
+            - link "Developers" [ref=e1255] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/platform/
+            - text: ●
+          - listitem [ref=e1256]:
+            - link "Status" [ref=e1257] [cursor=pointer]:
+              - /url: https://www.eventbritestatus.com/
+            - text: ●
+          - listitem [ref=e1258]:
+            - link "Terms" [ref=e1259] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/legalterms/
+            - text: ●
+          - listitem [ref=e1260]:
+            - link "Privacy" [ref=e1261] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/
+            - text: ●
+          - listitem [ref=e1262]:
+            - link "Accessibility" [ref=e1263] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/accessibility/
+            - text: ●
+          - listitem [ref=e1264]:
+            - link "Cookies" [ref=e1265] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/666792/eventbrite-cookie-policy/
+            - text: ●
+          - listitem [ref=e1266]:
+            - link "Manage Cookie Preferences" [ref=e1267] [cursor=pointer]:
+              - /url: "#"
+            - text: ●
+          - listitem [ref=e1268]:
+            - link "Do Not Sell or Share My Personal Information" [ref=e1269] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e1276]:
+          - generic: Locale
+          - generic [ref=e1277]:
+            - generic [ref=e1278]: United States
+            - combobox "Locale" [ref=e1284] [cursor=pointer]:
+              - option "Argentina"
+              - option "Australia"
+              - option "België"
+              - option "Belgique"
+              - option "Brasil"
+              - option "Canada (EN)"
+              - option "Canada (FR)"
+              - option "Chile"
+              - option "Colombia"
+              - option "Denmark"
+              - option "Deutschland"
+              - option "España"
+              - option "Finland"
+              - option "France"
+              - option "Hong Kong"
+              - option "Ireland"
+              - option "Italia"
+              - option "México"
+              - option "Nederland"
+              - option "New Zealand"
+              - option "Österreich"
+              - option "Perú"
+              - option "Portugal"
+              - option "Schweiz"
+              - option "Singapore"
+              - option "Suisse"
+              - option "Sverige"
+              - option "United Kingdom"
+              - option "United States" [selected]
+  - alert [ref=e1285]

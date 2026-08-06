@@ -1,0 +1,34 @@
+{
+    "type": "object",
+    "title": "ReserveResponse",
+    "description": "Schema for successful ticket reservation response.",
+    "required": [
+        "hold_id",
+        "expires_at",
+        "total_price",
+        "quantity"
+    ],
+    "properties": {
+        "hold_id": {
+            "type": "string",
+            "pattern": "^HLD-[A-Z0-9]{4}-[A-Z0-9]{4}$",
+            "description": "Unique identifier for the created ticket hold."
+        },
+        "expires_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp indicating when the hold will expire (ISO 8601 format).\n      "
+        },
+        "total_price": {
+            "type": "number",
+            "format": "float",
+            "minimum": 0,
+            "description": "Total price for the reserved tickets."
+        },
+        "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Number of tickets held."
+        }
+    }
+}

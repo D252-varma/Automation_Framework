@@ -1,0 +1,23 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Convert Hold to Booking Request",
+    "description": "Schema for converting a temporary ticket hold into a final booking.",
+    "type": "object",
+    "properties": {
+        "holdId": {
+            "type": "string",
+            "description": "The unique identifier of the temporary ticket hold.",
+            "format": "uuid"
+        },
+        "paymentDetails": {
+            "type": "object",
+            "description": "Payment information to complete the booking. (Details intentionally omitted in requirements).",
+            "properties": {},
+            "additionalProperties": true
+        }
+    },
+    "required": [
+        "holdId",
+        "paymentDetails"
+    ]
+}

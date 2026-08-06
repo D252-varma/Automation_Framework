@@ -1,0 +1,17 @@
+display_name: Demo
+domain: demo.storefront.org
+base_urls:
+  qa: https://demo.storefront.org
+  uat: https://uat.demo.storefront.org
+  prod: https://demo.storefront.org
+credentials:
+  primary_email_key: demo_store_email
+  primary_password_key: demo_store_password
+modules:
+  auth: /login
+  home: /
+  search: /search
+default_feature: demo_store_main
+_metadata:
+  generator: AutoSiteAdapterGenerator
+  auto_generated: true

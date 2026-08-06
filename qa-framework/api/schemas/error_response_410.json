@@ -1,0 +1,23 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Gone Error Response",
+    "description": "Schema for HTTP 410 Gone error responses, e.g., reservation expired.",
+    "type": "object",
+    "properties": {
+        "error_code": {
+            "type": "string",
+            "description": "A specific code identifying the type of error.",
+            "enum": [
+                "RESERVATION_EXPIRED"
+            ]
+        },
+        "message": {
+            "type": "string",
+            "description": "A human-readable error message."
+        }
+    },
+    "required": [
+        "error_code",
+        "message"
+    ]
+}

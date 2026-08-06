@@ -1,0 +1,4 @@
+[     169ms] [WARNING] Manifest: property 'start_url' ignored, should be same origin as document. @ https://cdn.evbstatic.com/s3-build/perm_001/befbf7/django/images/favicons/manifest.webmanifest:0
+[     169ms] [WARNING] Manifest: property 'scope' ignored. Start url should be within scope of scope URL. @ https://cdn.evbstatic.com/s3-build/perm_001/befbf7/django/images/favicons/manifest.webmanifest:0
+[    1643ms] [LOG] Regime detected is gdpr, loading transcend @ :3
+[   32799ms] [ERROR] Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID @ https://googleads.g.doubleclick.net/pagead/id:0

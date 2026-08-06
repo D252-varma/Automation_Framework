@@ -1,0 +1,462 @@
+- generic [ref=f17e3]:
+  - generic [ref=f17e5]:
+    - banner [ref=f17e6]:
+      - navigation "Main Navigation" [ref=f17e7]:
+        - generic [ref=f17e8]:
+          - link "Home" [ref=f17e11] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/
+            - generic "Eventbrite" [ref=f17e12]
+          - list [ref=f17e21]:
+            - listitem [ref=f17e22]:
+              - link "Updates" [ref=f17e23] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/product-updates
+            - listitem [ref=f17e25]:
+              - link "Contact Sales" [ref=f17e26] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=f17e28]:
+              - link "Create Events" [ref=f17e29] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f17e31]:
+              - button "Help Center" [ref=f17e33] [cursor=pointer]
+            - listitem [ref=f17e39]:
+              - link "Find my tickets" [ref=f17e40] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmytickets
+            - listitem [ref=f17e42]:
+              - link "Log In" [ref=f17e43] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+            - listitem [ref=f17e45]:
+              - link "Sign Up" [ref=f17e46] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+    - navigation "Secondary Organizer" [ref=f17e48]:
+      - generic [ref=f17e49]:
+        - link "Organizer" [ref=f17e50] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/overview/
+        - list [ref=f17e52]:
+          - listitem [ref=f17e53] [cursor=pointer]:
+            - generic [ref=f17e54]: Solutions
+          - listitem [ref=f17e59] [cursor=pointer]:
+            - generic [ref=f17e60]: Industry
+          - listitem [ref=f17e65] [cursor=pointer]:
+            - generic [ref=f17e66]: Event Types
+          - listitem [ref=f17e71] [cursor=pointer]:
+            - generic [ref=f17e72]: Blog
+          - listitem [ref=f17e77] [cursor=pointer]:
+            - link "Organizer Resource Hub" [ref=f17e78]:
+              - /url: https://www.eventbrite.com/resources/
+          - listitem [ref=f17e80] [cursor=pointer]:
+            - link "Pricing" [ref=f17e81]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+      - generic [ref=f17e83]:
+        - listitem [ref=f17e84] [cursor=pointer]:
+          - link "Contact Sales" [ref=f17e85]:
+            - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - link "get started" [ref=f17e87] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+  - generic [ref=f17e95]:
+    - main [ref=f17e96]:
+      - generic [ref=f17e100]:
+        - generic [ref=f17e102]:
+          - generic [ref=f17e103]:
+            - navigation "breadcrumbs" [ref=f17e105]:
+              - list [ref=f17e106]:
+                - listitem [ref=f17e107]:
+                  - link "Home" [ref=f17e108] [cursor=pointer]:
+                    - /url: /
+                  - generic [ref=f17e109]: /
+                - listitem [ref=f17e110]:
+                  - link "Create Events" [ref=f17e111] [cursor=pointer]:
+                    - /url: /organizer/overview/
+                  - generic [ref=f17e112]: /
+                - listitem [ref=f17e113]: Organize a Workshop
+            - generic [ref=f17e114]:
+              - heading "Organize a workshop using the leading events management platform" [level=1] [ref=f17e115]
+              - paragraph
+            - generic [ref=f17e116]: Whether you’re hosting a crafts workshop or a careers session, Eventbrite has all the tools — and tips — you need to organize a workshop your attendees will love.
+            - link [ref=f17e118] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+              - button "Create your event" [ref=f17e119]
+          - img "<h1>Organize a workshop using the leading events management platform</h1><p></p>" [ref=f17e121]
+        - generic [ref=f17e126]:
+          - heading "Create a workshop with Eventbrite" [level=2] [ref=f17e127]
+          - generic [ref=f17e128]:
+            - generic [ref=f17e129]:
+              - paragraph [ref=f17e130]: Eventbrite
+              - paragraph [ref=f17e131]: Other Platforms
+              - paragraph [ref=f17e133]:
+                - text: Consumer audience reach
+                - superscript [ref=f17e134]: "1"
+              - paragraph [ref=f17e136]: 90M
+              - paragraph [ref=f17e138]: <20M
+              - paragraph [ref=f17e140]: AI-powered tools
+              - paragraph [ref=f17e144]: Email and social media ad tools with smart audiences
+              - paragraph [ref=f17e148]: Advertise to ticket buyers on the platform
+              - paragraph [ref=f17e152]: Self-service + Create an event in seconds
+              - link "Get started" [ref=f17e155] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+            - paragraph [ref=f17e159]: 1. Number of unique ticket buyers on Eventbrite in FY22; Other platforms scaled using Similarweb’s global web and mobile traffic and internal assumptions of traffic to ticket buyers ratio
+        - generic [ref=f17e162]:
+          - heading "All the tools needed for organizing a workshop" [level=2] [ref=f17e164]
+          - generic [ref=f17e165]: Eventbrite’s industry-leading events platform powers in-person and virtual workshops of all shapes and sizes
+          - generic [ref=f17e166]:
+            - img "-" [ref=f17e167]
+            - generic [ref=f17e168]:
+              - generic [ref=f17e170]:
+                - paragraph [ref=f17e173]: Create your workshop
+                - paragraph [ref=f17e175]: Launch your workshop in minutes with our event creation tools. From pottery classes to creative writing workshops, our customizable templates make it easy to design a unique event page for free.
+              - generic [ref=f17e177]:
+                - paragraph [ref=f17e180]: Promote your workshop
+                - paragraph [ref=f17e182]:
+                  - text: Spread the word with our advanced
+                  - link "marketing tools" [ref=f17e183] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+                  - text: — and reach the people most likely to attend your workshop with smart targeting and personalized recommendations.
+              - generic [ref=f17e185]:
+                - paragraph [ref=f17e188]: Sell tickets
+                - paragraph [ref=f17e190]:
+                  - link "Sell more tickets" [ref=f17e191] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+                  - text: using our intuitive all-in-one platform. With seamless embedded checkout and easy mobile payments, attendees can buy tickets to your workshop in seconds.
+              - generic [ref=f17e193]:
+                - paragraph [ref=f17e196]: Simple payment solution
+                - paragraph [ref=f17e198]:
+                  - text: Simplify your
+                  - link "payment processing" [ref=f17e199] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/event-payment/
+                  - text: by selecting a customized payout schedule of your choice — whether that’s weekly, twice a month, or after the workshop — and streamline your revenue.
+              - generic [ref=f17e201]:
+                - paragraph [ref=f17e204]: Get data insights
+                - paragraph [ref=f17e206]: Boost your workshop attendance by discovering more about your guests — and where sales are coming from — using our real-time analytics, reporting tools, and exclusive data insights.
+          - link [ref=f17e208] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+            - button "Create your event" [ref=f17e209]
+        - generic [ref=f17e212]:
+          - heading "Tips on creating and running a workshop" [level=2] [ref=f17e214]
+          - generic [ref=f17e215]: Planning a workshop? Discover tips from our events experts on how to host a workshop successfully
+          - generic [ref=f17e216]:
+            - img "-" [ref=f17e217]
+            - generic [ref=f17e218]:
+              - generic [ref=f17e220]:
+                - paragraph [ref=f17e223]: Decide on your workshop activities
+                - paragraph [ref=f17e225]:
+                  - text: You might consider teaching graphic design in smaller groups, hosting a
+                  - link "virtual workshop" [ref=f17e226] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/how-to-host-virtual-workshop-ds00/
+                  - text: on coding with interactive tasks — or creating hands-on pottery sessions.
+              - generic [ref=f17e228]:
+                - paragraph [ref=f17e231]: Identify your audience
+                - paragraph [ref=f17e233]: Whether you’re targeting total beginners or seasoned experts, make sure to identify your workshop participants — as well as what they’re hoping to gain from your event.
+              - generic [ref=f17e235]:
+                - paragraph [ref=f17e238]: Find the perfect venue
+                - paragraph [ref=f17e240]: Choose the right venue for your workshop by considering its attendee capacity, room set-up, equipment, tech capabilities, and catering options.
+              - generic [ref=f17e242]:
+                - paragraph [ref=f17e245]: Structure your workshop
+                - paragraph [ref=f17e247]:
+                  - text: When creating your workshop, plan
+                  - link "fun and energizing activities" [ref=f17e248] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/9-ideas-to-spice-up-your-workshop-or-training-and-engage-your-audience-ds00/
+                  - text: . This might include interactive group activities, icebreakers, Q&A sessions, and instructive teaching.
+              - generic [ref=f17e250]:
+                - paragraph [ref=f17e253]: Create a marketing strategy
+                - paragraph [ref=f17e255]: Reach the right audience with effective marketing. Get your audience excited for the workshop by promoting its unique features.
+          - link [ref=f17e257] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/create-workshop-plan-ds00/
+            - button "See more workshop tips" [ref=f17e258]
+        - generic [ref=f17e261]:
+          - generic [ref=f17e262]:
+            - generic [ref=f17e263]:
+              - generic [ref=f17e264]:
+                - heading "Publish your events for free" [level=2] [ref=f17e266]
+                - paragraph [ref=f17e267]: Reach more people on the world's largest and most trusted events marketplace. Everything you need to host standout events and earn more.
+              - link [ref=f17e269] [cursor=pointer]:
+                - /url: /signin/signup/?referrer=/manage/events/create/
+                - button "Get started for free" [ref=f17e270]
+            - separator [ref=f17e272]
+            - generic [ref=f17e273]:
+              - generic [ref=f17e274]:
+                - heading "The all-in-one toolkit to grow your events" [level=3] [ref=f17e276]
+                - list [ref=f17e277]:
+                  - listitem [ref=f17e278]:
+                    - generic [ref=f17e281]: Flexible ticket types for in-person or online events
+                  - listitem [ref=f17e282]:
+                    - generic [ref=f17e285]: Integrated email and social media marketing tools
+                  - listitem [ref=f17e286]:
+                    - generic [ref=f17e289]: Secure and seamless attendee checkout
+                  - listitem [ref=f17e290]:
+                    - generic [ref=f17e293]: Payouts before your event
+                  - listitem [ref=f17e294]:
+                    - generic [ref=f17e297]: Detailed analytics and reporting
+              - separator [ref=f17e298]
+              - generic [ref=f17e299]:
+                - heading "Low fees for your attendees" [level=3] [ref=f17e301]
+                - generic [ref=f17e302]:
+                  - list [ref=f17e303]:
+                    - listitem [ref=f17e304]: No fees for free events
+                    - listitem [ref=f17e305]: 3.7% + $1.79 service fee per ticket
+                    - listitem [ref=f17e306]: 2.9% payment processing fee per order
+                    - listitem [ref=f17e307]: Ticketing Fees are paid by ticket buyers on paid tickets unless you choose to cover them
+                  - link "Find out more about how fees work" [ref=f17e308] [cursor=pointer]:
+                    - /url: /help/en-us/articles/755615/
+          - generic [ref=f17e310]:
+            - heading "Hosting a large or complex event?" [level=2] [ref=f17e311]
+            - paragraph [ref=f17e312]: We offer tailored plans for event pros with unique needs. Get personalized support, customized pricing, and more by partnering with our sales team.
+            - link [ref=f17e314] [cursor=pointer]:
+              - /url: /organizer/contact-sales/
+              - button "Contact sales" [ref=f17e315]
+        - generic [ref=f17e319]:
+          - heading "Frequently Asked Questions" [level=2] [ref=f17e322]
+          - generic [ref=f17e324]:
+            - generic [ref=f17e325]:
+              - button [ref=f17e327]:
+                - heading "How can I decide on a topic for my workshop?" [level=3] [ref=f17e330] [cursor=pointer]
+              - separator [ref=f17e334]
+            - generic [ref=f17e335]:
+              - button [ref=f17e337]:
+                - heading "What is the purpose of conducting a workshop?" [level=3] [ref=f17e340] [cursor=pointer]
+              - separator [ref=f17e344]
+            - generic [ref=f17e345]:
+              - button [ref=f17e347]:
+                - heading "How should I structure my workshop?" [level=3] [ref=f17e350] [cursor=pointer]
+              - separator [ref=f17e354]
+            - generic [ref=f17e355]:
+              - button [ref=f17e357]:
+                - heading "How can I organize a workshop to delight my attendees?" [level=3] [ref=f17e360] [cursor=pointer]
+              - separator [ref=f17e364]
+            - generic [ref=f17e365]:
+              - button [ref=f17e367]:
+                - heading "How do I choose the right venue for my workshop?" [level=3] [ref=f17e370] [cursor=pointer]
+              - separator [ref=f17e374]
+            - generic [ref=f17e375]:
+              - button [ref=f17e377]:
+                - heading "How do I use Eventbrite?" [level=3] [ref=f17e380] [cursor=pointer]
+              - separator [ref=f17e384]
+        - generic [ref=f17e388]:
+          - img "-" [ref=f17e390]
+          - generic [ref=f17e392]:
+            - heading "Start organizing your workshop" [level=2] [ref=f17e395]
+            - main [ref=f17e396]: Create, host, and manage your workshops all in one place with Eventbrite.
+            - generic [ref=f17e398]:
+              - link [ref=f17e399] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+                - button "Get started for free" [ref=f17e400]
+              - link [ref=f17e401] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+                - button "Contact Sales" [ref=f17e402]
+    - contentinfo [ref=f17e403]:
+      - heading "Site Navigation" [level=2]
+      - generic [ref=f17e404]:
+        - generic [ref=f17e405]:
+          - paragraph [ref=f17e406]: Use Eventbrite
+          - list [ref=f17e407]:
+            - listitem [ref=f17e408]:
+              - link "Create Events" [ref=f17e409] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f17e410]:
+              - link "Pricing" [ref=f17e411] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/pricing/
+            - listitem [ref=f17e412]:
+              - link "Event Marketing Platform" [ref=f17e413] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+            - listitem [ref=f17e414]:
+              - link "Eventbrite Mobile Ticket App" [ref=f17e415] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/eventbrite-app/
+            - listitem [ref=f17e416]:
+              - link "Eventbrite Check-In App" [ref=f17e417] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+            - listitem [ref=f17e418]:
+              - link "Eventbrite App Marketplace" [ref=f17e419] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/apps/
+            - listitem [ref=f17e420]:
+              - link "Event Registration Software" [ref=f17e421] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/registration-online/
+            - listitem [ref=f17e422]:
+              - link "Community Guidelines" [ref=f17e423] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/community-guidelines/
+            - listitem [ref=f17e424]:
+              - link "FAQs" [ref=f17e425] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+            - listitem [ref=f17e426]:
+              - link "Sitemap" [ref=f17e427] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/sitemap/
+        - generic [ref=f17e428]:
+          - paragraph [ref=f17e429]: Plan Events
+          - list [ref=f17e430]:
+            - listitem [ref=f17e431]:
+              - link "Sell Tickets Online" [ref=f17e432] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+            - listitem [ref=f17e433]:
+              - link "Performing Arts Ticketing Software" [ref=f17e434] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+            - listitem [ref=f17e435]:
+              - link "Sell Concert Tickets Online" [ref=f17e436] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+            - listitem [ref=f17e437]:
+              - link "Event Payment System" [ref=f17e438] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-payment/
+            - listitem [ref=f17e439]:
+              - link "Solutions for Professional Services" [ref=f17e440] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+            - listitem [ref=f17e441]:
+              - link "Event Management Software" [ref=f17e442] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+            - listitem [ref=f17e443]:
+              - link "Halloween Party Planning" [ref=f17e444] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+            - listitem [ref=f17e445]:
+              - link "Virtual Events Platform" [ref=f17e446] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+            - listitem [ref=f17e447]:
+              - link "QR Codes for Event Check-In" [ref=f17e448] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+            - listitem [ref=f17e449]:
+              - link "Post your event online" [ref=f17e450] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/post-events/
+        - generic [ref=f17e451]:
+          - paragraph [ref=f17e452]: Find Events
+          - list [ref=f17e453]:
+            - listitem [ref=f17e454]:
+              - link "New Orleans Food & Drink Events" [ref=f17e455] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+            - listitem [ref=f17e456]:
+              - link "San Francisco Holiday Events" [ref=f17e457] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+            - listitem [ref=f17e458]:
+              - link "Tulum Music Events" [ref=f17e459] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+            - listitem [ref=f17e460]:
+              - link "Denver Hobby Events" [ref=f17e461] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+            - listitem [ref=f17e462]:
+              - link "Atlanta Pop Music Events" [ref=f17e463] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+            - listitem [ref=f17e464]:
+              - link "New York Events" [ref=f17e465] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ny--new-york/events/
+            - listitem [ref=f17e466]:
+              - link "Chicago Events" [ref=f17e467] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/il--chicago/events/
+            - listitem [ref=f17e468]:
+              - link "Events in Dallas Today" [ref=f17e469] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+            - listitem [ref=f17e470]:
+              - link "Los Angeles Events" [ref=f17e471] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+            - listitem [ref=f17e472]:
+              - link "Washington Events" [ref=f17e473] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/dc--washington/events/
+        - generic [ref=f17e474]:
+          - paragraph [ref=f17e475]: Connect With Us
+          - list [ref=f17e476]:
+            - listitem [ref=f17e477]:
+              - link "Contact Support" [ref=f17e478] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/help/en-us/contact-us/
+            - listitem [ref=f17e479]:
+              - link "Contact Sales" [ref=f17e480] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=f17e481]:
+              - link "X" [ref=f17e482] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+            - listitem [ref=f17e483]:
+              - link "Facebook" [ref=f17e484] [cursor=pointer]:
+                - /url: https://www.facebook.com/Eventbrite
+            - listitem [ref=f17e485]:
+              - link "LinkedIn" [ref=f17e486] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+            - listitem [ref=f17e487]:
+              - link "Instagram" [ref=f17e488] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+            - listitem [ref=f17e489]:
+              - link "TikTok" [ref=f17e490] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+      - generic [ref=f17e491]:
+        - generic [ref=f17e492]: © 2026 Eventbrite
+        - list [ref=f17e494]:
+          - text: ● ● ●
+          - listitem [ref=f17e495]:
+            - link "About" [ref=f17e496] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/about/
+            - text: ●
+          - listitem [ref=f17e497]:
+            - link "Blog" [ref=f17e498] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/
+            - text: ●
+          - listitem [ref=f17e499]:
+            - link "Help" [ref=f17e500] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/
+            - text: ●
+          - listitem [ref=f17e501]:
+            - link "Careers" [ref=f17e502] [cursor=pointer]:
+              - /url: https://www.eventbritecareers.com/
+            - text: ●
+          - listitem [ref=f17e503]:
+            - link "Press" [ref=f17e504] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/press/
+            - text: ●
+          - listitem [ref=f17e505]:
+            - link "Impact" [ref=f17e506] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/impact/
+            - text: ●
+          - listitem [ref=f17e507]:
+            - link "Security" [ref=f17e508] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/security/
+            - text: ●
+          - listitem [ref=f17e509]:
+            - link "Developers" [ref=f17e510] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/platform/
+            - text: ●
+          - listitem [ref=f17e511]:
+            - link "Status" [ref=f17e512] [cursor=pointer]:
+              - /url: https://www.eventbritestatus.com/
+            - text: ●
+          - listitem [ref=f17e513]:
+            - link "Terms" [ref=f17e514] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/legalterms/
+            - text: ●
+          - listitem [ref=f17e515]:
+            - link "Privacy" [ref=f17e516] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/
+            - text: ●
+          - listitem [ref=f17e517]:
+            - link "Accessibility" [ref=f17e518] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/accessibility/
+            - text: ●
+          - listitem [ref=f17e519]:
+            - link "Cookies" [ref=f17e520] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/666792/eventbrite-cookie-policy/
+            - text: ●
+          - listitem [ref=f17e521]:
+            - link "Manage Cookie Preferences" [ref=f17e522] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f17e530]:
+          - generic: Locale
+          - generic [ref=f17e531]:
+            - generic [ref=f17e532]: United States
+            - combobox "Locale" [ref=f17e538] [cursor=pointer]:
+              - option "Argentina"
+              - option "Australia"
+              - option "België"
+              - option "Belgique"
+              - option "Brasil"
+              - option "Canada (EN)"
+              - option "Canada (FR)"
+              - option "Chile"
+              - option "Colombia"
+              - option "Denmark"
+              - option "Deutschland"
+              - option "España"
+              - option "Finland"
+              - option "France"
+              - option "Hong Kong"
+              - option "Ireland"
+              - option "Italia"
+              - option "México"
+              - option "Nederland"
+              - option "New Zealand"
+              - option "Österreich"
+              - option "Perú"
+              - option "Portugal"
+              - option "Schweiz"
+              - option "Singapore"
+              - option "Suisse"
+              - option "Sverige"
+              - option "United Kingdom"
+              - option "United States" [selected]

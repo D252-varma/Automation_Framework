@@ -1,0 +1,126 @@
+# Recovery profiles mapping trigger events to execution steps.
+# Used by the Execution Intelligence Layer (EIL) to recover dynamically from page failures.
+#
+# Gap 6 (pain-point.md): `popup_dismiss_selectors` below is genuinely generic (ARIA/attribute/
+# text-based, works on any site) and always active. The named entries under `profiles:`,
+# however, are a WORKED EXAMPLE written for a movie/ticket-booking domain (theatre/seat/showtime
+# selectors) — they are inert for any other domain by construction: `EIL.attempt_recovery(trigger,
+# ...)` is never called anywhere in this framework's own core code, only by generated/handwritten
+# test scripts that explicitly ask for a named trigger (e.g. `eil.attempt_recovery("seat_locked",
+# ...)`). A script generated for a non-booking site simply never invokes these trigger names, so
+# they sit unused rather than causing any harm — but they're not something to imitate as-is. See
+# `generic_example` below for a domain-agnostic pattern to start a new profile from; add/replace
+# profiles here per feature as needed.
+
+popup_dismiss_selectors:
+  - "button[aria-label='Close']"
+  - "button[class*='close']"
+  - ".modal-close"
+  - ".popup-close"
+  - "button:has-text('Skip')"
+  - "button:has-text('Dismiss')"
+  - "[data-testid='modalClose']"
+  - "button:has-text('Refresh')"
+
+profiles:
+  # Domain-agnostic starting point: a transient failure (e.g. a network hiccup or a stale page
+  # state) recovered by reloading and giving the page a moment to settle, then letting EIL's own
+  # generic popup_dismiss_selectors clear anything that appeared on reload. No site-specific
+  # selectors at all -- copy this shape for a new profile rather than the booking-domain ones
+  # below.
+  generic_example:
+    trigger: "generic_example"
+    steps:
+      - action: "refresh"
+      - action: "wait"
+        timeout: 1500
+      - action: "dismiss_popup"
+
+  movie_housefull:
+    trigger: "movie_housefull"
+    steps:
+      - action: "find_elements"
+        role: "button"
+        selectors:
+          - "button.theatre-card"
+          - ".theatre-selection button"
+        store_as: "theatre_alternatives"
+      - action: "iterate_alternatives"
+        elements: "theatre_alternatives"
+        sub_steps:
+          - action: "click"
+          - action: "wait"
+            timeout: 1000
+          - action: "click_first_visible"
+            selectors:
+              - "button.time-slot:not([disabled])"
+              - ".time-selection button:not([disabled])"
+            timeout: 1000
+          - action: "verify_enabled"
+            selectors:
+              - ".seat-grid"
+              - "#seat-layout-container"
+
+  # Alias of movie_housefull: the generated booking-flow template (agents/automation_agent.py)
+  # triggers "sold_out" when the ticket-quantity stepper is disabled/missing (no seats available
+  # for the selected date/showtime), which is the same "try another theatre/showtime" recovery.
+  sold_out:
+    trigger: "sold_out"
+    steps:
+      - action: "find_elements"
+        role: "button"
+        selectors:
+          - "button.theatre-card"
+          - ".theatre-selection button"
+        store_as: "theatre_alternatives"
+      - action: "iterate_alternatives"
+        elements: "theatre_alternatives"
+        sub_steps:
+          - action: "click"
+          - action: "wait"
+            timeout: 1000
+          - action: "click_first_visible"
+            selectors:
+              - "button.time-slot:not([disabled])"
+              - ".time-selection button:not([disabled])"
+            timeout: 1000
+          - action: "verify_enabled"
+            selectors:
+              - ".seat-grid"
+              - "#seat-layout-container"
+
+  seat_locked:
+    trigger: "seat_locked"
+    steps:
+      - action: "click_first_visible"
+        selectors:
+          - ".seat-grid .seat.available"
+          - "[data-testid*='seat-available']"
+
+  session_expired:
+    trigger: "session_expired"
+    steps:
+      - action: "fill"
+        selector: "input[type='email'], #email"
+        value_from_credential: "primary_email"
+        default_value: "user@example.com"
+      - action: "fill"
+        selector: "input[type='password'], #password"
+        value_from_credential: "primary_password"
+        default_value: "UserPassword123"
+      - action: "click"
+        selector: "button[type='submit'], button:has-text('Login')"
+      - action: "wait"
+        timeout: 2000
+
+  payment_timeout:
+    trigger: "payment_timeout"
+    steps:
+      - action: "click"
+        selector: "button:has-text('Retry Payment'), button.retry-payment"
+
+  offer_expired:
+    trigger: "offer_expired"
+    steps:
+      - action: "click"
+        selector: "button:has-text('Continue without Offer'), button.skip-offer"

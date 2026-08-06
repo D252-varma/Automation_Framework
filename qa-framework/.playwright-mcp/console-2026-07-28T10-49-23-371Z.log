@@ -1,0 +1,5 @@
+[     601ms] [WARNING] Manifest: property 'start_url' ignored, should be same origin as document. @ https://cdn.evbstatic.com/s3-build/prod/30243666922-rc2026-07-27_22.04-py27-1007995/django/images/favicons/manifest.webmanifest:0
+[     601ms] [WARNING] Manifest: property 'scope' ignored. Start url should be within scope of scope URL. @ https://cdn.evbstatic.com/s3-build/prod/30243666922-rc2026-07-27_22.04-py27-1007995/django/images/favicons/manifest.webmanifest:0
+[     631ms] [LOG] Regime detected is gdpr, loading transcend via core @ https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets:242
+[    1164ms] [LOG] Sync done: Show banner @ https://www.eventbrite.com/signin/signup?referrer=%2Fmytickets:250
+[    3856ms] [WARNING] loadable: `loadableReady()` requires state, please use `getScriptTags` or `getScriptElements` server-side @ https://cdn.evbstatic.com/s3-build/fe/build/vendor.2ceb8d900543b1ec0bb4.web.js:1

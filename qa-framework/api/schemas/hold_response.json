@@ -1,0 +1,10 @@
+{
+    "hold_id": {
+        "type": "str",
+        "required": true
+    },
+    "total_price": {
+        "type": "float",
+        "required": true
+    }
+}

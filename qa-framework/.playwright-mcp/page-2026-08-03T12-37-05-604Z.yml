@@ -1,0 +1,327 @@
+- generic [ref=f17e1]:
+  - banner [ref=f17e2]:
+    - link "Skip Main Navigation" [ref=f17e3] [cursor=pointer]:
+      - /url: "#skip-heading"
+    - generic [ref=f17e5]:
+      - generic [ref=f17e6]:
+        - link " Eventbrite" [ref=f17e7] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/
+          - generic [ref=f17e8]: 
+          - generic [ref=f17e9]: Eventbrite
+        - generic [ref=f17e12]:
+          - link " Search menu" [ref=f17e13] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=f17e14]: 
+            - generic [ref=f17e15]: Search menu
+          - generic [ref=f17e17]:
+            - generic [ref=f17e18]: Search for events
+            - generic [ref=f17e19]: 
+            - textbox "Search for events" [ref=f17e21]
+            - text:  
+      - navigation [ref=f17e22]:
+        - link "Browse Events" [ref=f17e24] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/d/local/events/
+        - link [ref=f17e26] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f17e31] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/support
+        - link "Create an event" [ref=f17e36] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/create/
+        - link "Log in" [ref=f17e37] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/?referrer=%2Forganizer%2Fevent-type%2Fhost-retail-events%2F
+        - link "Sign up" [ref=f17e38] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Forganizer%2Fevent-type%2Fhost-retail-events%2F
+    - generic [ref=f17e39] [cursor=pointer]: Page Content
+  - generic [ref=f17e42]:
+    - generic [ref=f17e43]: 
+    - heading "Whoops, the page or event you are looking for was not found." [level=1] [ref=f17e48]
+    - heading [level=2] [ref=f17e51]:
+      - text: If you feel this message is in error, please
+      - link "let us know" [ref=f17e52] [cursor=pointer]:
+        - /url: https://www.eventbrite.com/support/contact-us
+      - text: .
+    - generic [ref=f17e55]:
+      - link "Create an event" [ref=f17e56] [cursor=pointer]:
+        - /url: /create
+      - link "Find an event" [ref=f17e57] [cursor=pointer]:
+        - /url: /directory
+  - generic [ref=f17e59]:
+    - heading "Site Navigation" [level=2] [ref=f17e60]
+    - generic [ref=f17e61]:
+      - generic [ref=f17e62]:
+        - paragraph [ref=f17e63]: Use Eventbrite
+        - list [ref=f17e64]:
+          - listitem [ref=f17e65]:
+            - link "Create Events" [ref=f17e66] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/overview/
+          - listitem [ref=f17e67]:
+            - link "Pricing" [ref=f17e68] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+          - listitem [ref=f17e69]:
+            - link "Event Marketing Platform" [ref=f17e70] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+          - listitem [ref=f17e71]:
+            - link "Eventbrite Mobile Ticket App" [ref=f17e72] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/eventbrite-app/
+          - listitem [ref=f17e73]:
+            - link "Eventbrite Check-In App" [ref=f17e74] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+          - listitem [ref=f17e75]:
+            - link "Eventbrite App Marketplace" [ref=f17e76] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/apps/
+          - listitem [ref=f17e77]:
+            - link "Event Registration Software" [ref=f17e78] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/registration-online/
+          - listitem [ref=f17e79]:
+            - link "Community Guidelines" [ref=f17e80] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/community-guidelines/
+          - listitem [ref=f17e81]:
+            - link "FAQs" [ref=f17e82] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+          - listitem [ref=f17e83]:
+            - link "Sitemap" [ref=f17e84] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/sitemap/
+      - generic [ref=f17e85]:
+        - paragraph [ref=f17e86]: Plan Events
+        - list [ref=f17e87]:
+          - listitem [ref=f17e88]:
+            - link "Sell Tickets Online" [ref=f17e89] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+          - listitem [ref=f17e90]:
+            - link "Performing Arts Ticketing Software" [ref=f17e91] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+          - listitem [ref=f17e92]:
+            - link "Sell Concert Tickets Online" [ref=f17e93] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+          - listitem [ref=f17e94]:
+            - link "Event Payment System" [ref=f17e95] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-payment/
+          - listitem [ref=f17e96]:
+            - link "Solutions for Professional Services" [ref=f17e97] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+          - listitem [ref=f17e98]:
+            - link "Event Management Software" [ref=f17e99] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+          - listitem [ref=f17e100]:
+            - link "Halloween Party Planning" [ref=f17e101] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+          - listitem [ref=f17e102]:
+            - link "Virtual Events Platform" [ref=f17e103] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+          - listitem [ref=f17e104]:
+            - link "QR Codes for Event Check-In" [ref=f17e105] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+          - listitem [ref=f17e106]:
+            - link "Post your event online" [ref=f17e107] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/post-events/
+      - generic [ref=f17e108]:
+        - paragraph [ref=f17e109]: Find Events
+        - list [ref=f17e110]:
+          - listitem [ref=f17e111]:
+            - link "New Orleans Food & Drink Events" [ref=f17e112] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+          - listitem [ref=f17e113]:
+            - link "San Francisco Holiday Events" [ref=f17e114] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+          - listitem [ref=f17e115]:
+            - link "Tulum Music Events" [ref=f17e116] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+          - listitem [ref=f17e117]:
+            - link "Denver Hobby Events" [ref=f17e118] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+          - listitem [ref=f17e119]:
+            - link "Atlanta Pop Music Events" [ref=f17e120] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+          - listitem [ref=f17e121]:
+            - link "New York Events" [ref=f17e122] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/ny--new-york/events/
+          - listitem [ref=f17e123]:
+            - link "Chicago Events" [ref=f17e124] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/il--chicago/events/
+          - listitem [ref=f17e125]:
+            - link "Events in Dallas Today" [ref=f17e126] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+          - listitem [ref=f17e127]:
+            - link "Los Angeles Events" [ref=f17e128] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+          - listitem [ref=f17e129]:
+            - link "Washington Events" [ref=f17e130] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/d/dc--washington/events/
+      - generic [ref=f17e131]:
+        - paragraph [ref=f17e132]: Connect With Us
+        - list [ref=f17e133]:
+          - listitem [ref=f17e134]:
+            - list [ref=f17e135]:
+              - listitem [ref=f17e136]:
+                - generic [ref=f17e137]: 
+                - link "Contact Support" [ref=f17e138] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/help/en-us/contact-us/
+              - listitem [ref=f17e139]:
+                - generic [ref=f17e140]: 
+                - link "Contact Sales" [ref=f17e141] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/l/contact-eventbrite-sales/
+              - listitem [ref=f17e142]:
+                - generic [ref=f17e143]: 
+                - link "Eventbrite Twitter" [ref=f17e144] [cursor=pointer]:
+                  - /url: https://www.x.com/eventbritehelp
+                  - text: X
+              - listitem [ref=f17e145]:
+                - generic [ref=f17e146]: 
+                - link "Eventbrite Facebook" [ref=f17e147] [cursor=pointer]:
+                  - /url: https://www.facebook.com/Eventbrite
+                  - text: Facebook
+              - listitem [ref=f17e148]:
+                - generic [ref=f17e149]: 
+                - link "Eventbrite LinkedIn" [ref=f17e150] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/eventbrite
+                  - text: LinkedIn
+              - listitem [ref=f17e151]:
+                - generic [ref=f17e152]: 
+                - link "Eventbrite Instagram" [ref=f17e153] [cursor=pointer]:
+                  - /url: https://www.instagram.com/eventbrite
+                  - text: Instagram
+              - listitem [ref=f17e154]:
+                - link "Eventbrite TikTok" [ref=f17e158] [cursor=pointer]:
+                  - /url: https://www.tiktok.com/@eventbrite
+                  - text: TikTok
+    - generic [ref=f17e160]:
+      - heading "Country" [level=3] [ref=f17e162]
+      - list [ref=f17e163]:
+        - listitem [ref=f17e164]:
+          - link "Argentina" [ref=f17e165] [cursor=pointer]:
+            - /url: https://www.eventbrite.com.ar
+        - listitem [ref=f17e166]:
+          - link "Australia" [ref=f17e167] [cursor=pointer]:
+            - /url: https://www.eventbrite.com.au
+        - listitem [ref=f17e168]:
+          - link "België" [ref=f17e169] [cursor=pointer]:
+            - /url: https://www.eventbrite.be
+        - listitem [ref=f17e170]:
+          - link "Belgique" [ref=f17e171] [cursor=pointer]:
+            - /url: https://www.eventbrite.be/fr_BE/
+        - listitem [ref=f17e172]:
+          - link "Brasil" [ref=f17e173] [cursor=pointer]:
+            - /url: https://www.eventbrite.com.br
+        - listitem [ref=f17e174]:
+          - link "Canada (EN)" [ref=f17e175] [cursor=pointer]:
+            - /url: https://www.eventbrite.ca
+        - listitem [ref=f17e176]:
+          - link "Canada (FR)" [ref=f17e177] [cursor=pointer]:
+            - /url: https://www.eventbrite.ca/fr_CA/
+        - listitem [ref=f17e178]:
+          - link "Chile" [ref=f17e179] [cursor=pointer]:
+            - /url: https://www.eventbrite.cl
+        - listitem [ref=f17e180]:
+          - link "Colombia" [ref=f17e181] [cursor=pointer]:
+            - /url: https://www.eventbrite.co
+        - listitem [ref=f17e182]:
+          - link "Denmark" [ref=f17e183] [cursor=pointer]:
+            - /url: https://www.eventbrite.dk
+        - listitem [ref=f17e184]:
+          - link "Deutschland" [ref=f17e185] [cursor=pointer]:
+            - /url: https://www.eventbrite.de
+        - listitem [ref=f17e186]:
+          - link "España" [ref=f17e187] [cursor=pointer]:
+            - /url: https://www.eventbrite.es
+        - listitem [ref=f17e188]:
+          - link "Finland" [ref=f17e189] [cursor=pointer]:
+            - /url: https://www.eventbrite.fi
+        - listitem [ref=f17e190]:
+          - link "France" [ref=f17e191] [cursor=pointer]:
+            - /url: https://www.eventbrite.fr
+        - listitem [ref=f17e192]:
+          - link "Hong Kong" [ref=f17e193] [cursor=pointer]:
+            - /url: https://www.eventbrite.hk
+        - listitem [ref=f17e194]:
+          - link "Ireland" [ref=f17e195] [cursor=pointer]:
+            - /url: https://www.eventbrite.ie
+        - listitem [ref=f17e196]:
+          - link "Italia" [ref=f17e197] [cursor=pointer]:
+            - /url: https://www.eventbrite.it
+        - listitem [ref=f17e198]:
+          - link "México" [ref=f17e199] [cursor=pointer]:
+            - /url: https://www.eventbrite.com.mx
+        - listitem [ref=f17e200]:
+          - link "Nederland" [ref=f17e201] [cursor=pointer]:
+            - /url: https://www.eventbrite.nl
+        - listitem [ref=f17e202]:
+          - link "New Zealand" [ref=f17e203] [cursor=pointer]:
+            - /url: https://www.eventbrite.co.nz
+        - listitem [ref=f17e204]:
+          - link "Österreich" [ref=f17e205] [cursor=pointer]:
+            - /url: https://www.eventbrite.at
+        - listitem [ref=f17e206]:
+          - link "Perú" [ref=f17e207] [cursor=pointer]:
+            - /url: https://www.eventbrite.com.pe
+        - listitem [ref=f17e208]:
+          - link "Portugal" [ref=f17e209] [cursor=pointer]:
+            - /url: https://www.eventbrite.pt
+        - listitem [ref=f17e210]:
+          - link "Schweiz" [ref=f17e211] [cursor=pointer]:
+            - /url: https://www.eventbrite.ch
+        - listitem [ref=f17e212]:
+          - link "Singapore" [ref=f17e213] [cursor=pointer]:
+            - /url: https://www.eventbrite.sg
+        - listitem [ref=f17e214]:
+          - link "Suisse" [ref=f17e215] [cursor=pointer]:
+            - /url: https://www.eventbrite.ch/fr_CH/
+        - listitem [ref=f17e216]:
+          - link "Sverige" [ref=f17e217] [cursor=pointer]:
+            - /url: https://www.eventbrite.se
+        - listitem [ref=f17e218]:
+          - link "United Kingdom" [ref=f17e219] [cursor=pointer]:
+            - /url: https://www.eventbrite.co.uk
+        - listitem [ref=f17e220]:
+          - link "United States" [ref=f17e221] [cursor=pointer]:
+            - /url: https://www.eventbrite.com
+    - generic [ref=f17e222]:
+      - list [ref=f17e227]:
+        - listitem [ref=f17e228]:
+          - link "About" [ref=f17e229] [cursor=pointer]:
+            - /url: /about/
+        - listitem [ref=f17e230]:
+          - link "Blog" [ref=f17e231] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/
+        - listitem [ref=f17e232]:
+          - link "Help" [ref=f17e233] [cursor=pointer]:
+            - /url: /help/en-us/
+        - listitem [ref=f17e234]:
+          - link "Careers" [ref=f17e235] [cursor=pointer]:
+            - /url: https://www.eventbritecareers.com
+        - listitem [ref=f17e236]:
+          - link "Press" [ref=f17e237] [cursor=pointer]:
+            - /url: /blog/press/
+        - listitem [ref=f17e238]:
+          - link "Impact" [ref=f17e239] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/l/impact/
+        - listitem [ref=f17e240]:
+          - link "Security" [ref=f17e241] [cursor=pointer]:
+            - /url: /security/
+        - listitem [ref=f17e242]:
+          - link "Developers" [ref=f17e243] [cursor=pointer]:
+            - /url: /platform/
+        - listitem [ref=f17e244]:
+          - link "Status" [ref=f17e245] [cursor=pointer]:
+            - /url: https://www.eventbritestatus.com
+        - listitem [ref=f17e246]:
+          - link "Terms" [ref=f17e247] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/l/legalterms/
+        - listitem [ref=f17e248]:
+          - link "Privacy" [ref=f17e249] [cursor=pointer]:
+            - /url: /help/en-us/articles/460838/eventbrite-privacy-policy/
+        - listitem [ref=f17e250]:
+          - link "Accessibility" [ref=f17e251] [cursor=pointer]:
+            - /url: /l/accessibility/
+        - listitem [ref=f17e252]:
+          - link "Cookies" [ref=f17e253] [cursor=pointer]:
+            - /url: /help/en-us/articles/666792/eventbrite-cookie-policy/
+      - generic:
+        - generic [ref=f17e254] [cursor=pointer]:
+          - generic [ref=f17e255]: 
+          - 'link "Location: United States. Click to select a different one." [ref=f17e256]':
+            - /url: "#"
+            - text: United States
+          - generic [ref=f17e257]: 
+          - text: 
+        - text:  
+    - paragraph [ref=f17e263]: © 2026 Eventbrite

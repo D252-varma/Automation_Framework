@@ -1,0 +1,34 @@
+[     364ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://cdntranscend.eventbrite.com/cm/f2747157-cf59-4ef1-8703-018defe51764/airgap.js:0
+[     365ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://images.ctfassets.net/cocwkk0wzcrd/2wDky9hELE50gpvvJHko6O/ffbcc2f53a3ac1a076c4275bd020e506/FD_MLP_HeroImage__1_.png?w=648&fm=webp&fit=scale:0
+[     393ms] [LOG] Regime detected is CPRA, loading transcend @ :3
+[     540ms] TypeError: Cannot read properties of undefined (reading 'addEventListener')
+    at <anonymous>:7:35
+    at g (https://www.eventbrite.com/mlp-cms/_next/static/chunks/266e2jh3nq-p2.js:1:33265)
+    at https://www.eventbrite.com/mlp-cms/_next/static/chunks/266e2jh3nq-p2.js:1:34079
+    at oZ (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:95068)
+    at iw (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110956)
+    at iP (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110840)
+    at iw (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110936)
+    at iP (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110840)
+    at iw (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110936)
+    at iP (https://www.eventbrite.com/mlp-cms/_next/static/chunks/23g5dbf1r_35i.js:1:110840)
+[     397ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://images.ctfassets.net/cocwkk0wzcrd/2F99g42u11T2YcRggO2x0b/35523b4028439b0f19928bebeb946bd0/FD_MLP_UI-Reach.png?w=363&fm=webp&fit=fill:0
+[     397ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://images.ctfassets.net/cocwkk0wzcrd/5fPyQ7j9yfPSMY5cDNMbrX/6f66c9fc4030bdb4e38a280abce23dbc/FD_MLP_UI-DynamicEvent.png?w=363&fm=webp&fit=fill:0
+[     397ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://images.ctfassets.net/cocwkk0wzcrd/502zF4AtZGVk8ZC9zKDnTW/e290110d5095870fd07f1db64b97df17/FD_MLP_UI-Ads.png?w=363&fm=webp&fit=fill:0
+[     531ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://js.hs-scripts.com/8020908.js:0
+[     539ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/ccm/collect?rcb=8&frm=0&ae=g&auid=125063710.1785319231&dt=Food%20and%20Drink%20Event%20Ticketing%20to%20Delight%20Your%20Guests%20%7C%20Eventbrite&en=page_view&dl=https%3A%2F%2Fwww.eventbrite.com%2Forganizer%2Fevent-industry%2Ffood-drink-event-ticketing%2F&scrsrc=www.googletagmanager.com&rnd=272312775.1785319231&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He67r2v71492822za200zd71492822xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~118897920~118897930~119896803&apvc=1&tft=1785319230618&tfd=407&fmt=8:0
+[     540ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://ad.doubleclick.net/ccm/s/collect?auid=125063710.1785319231&gtm=45He67r2v71492822za200zd71492822xea:0
+[     545ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://www.google.com/ccm/collect?rcb=8&frm=0&ae=g&auid=125063710.1785319231&dt=Food%20and%20Drink%20Event%20Ticketing%20to%20Delight%20Your%20Guests%20%7C%20Eventbrite&en=page_view&dl=https%3A%2F%2Fwww.eventbrite.com%2Forganizer%2Fevent-industry%2Ffood-drink-event-ticketing%2F&scrsrc=www.googletagmanager.com&rnd=272312775.1785319231&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He67r2v71492822za200zd71492822xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~118395333~118897920~118897930~119896803&apvc=1&tft=1785319230618&tfd=407&fmt=3:0
+[     761ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/20ZGLhQBF5wG8wHwYNUncu/8280d69a7e46fec01a1b817877ef5d3f/FD_MLP_UI-TimedEntry.png?w=514&fm=webp&fit=fill:0
+[     863ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/25ZUx1j9E8URx0c5iTarZ7/b10f3becaff4387a23d5a30319ae1077/Food-_-Drink-Campaign_Dashboard-Gif_1200x776.gif?w=514&fm=webp&fit=fill:0
+[     983ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/70N7ysSEFnzXXugMYuQ8XW/83112523bb23785c383d0857948f8252/FD_MLP_Uncorked.png?w=363&fm=webp&fit=fill:0
+[     986ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/2OuP5C6AYIlpa3ktyZFz2m/5dd2c8cf2890fc7b12ee1f76c857a42e/FD_MLP_LinganoreWineCellars.png?w=363&fm=webp&fit=fill:0
+[     986ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/34QQIWG8BqQRGL6FKxLNM1/26a0472f9e85066a572b7cdac084f54e/FD_MLP_BlackFoodTruckFestival.png?w=363&fm=webp&fit=fill:0
+[    1032ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/26g75DZMH76fGT5w6FZdFL/bce2ba55af54e7ec4c9708a923d6788d/FD_MLP_Logos-Murrays.png:0
+[    1035ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/4UdM8vpQ51T7rnRpMnJifT/84e681704887fba882f51dd64bf3f1cd/FD_MLP_Logos-Lingamore.png:0
+[    1036ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/6x5Kvt3sXXjGNpqJ3XsKBL/e1917b77b0fe01197829b00ddc2e982d/FD_MLP_Logos-Uncorked.png:0
+[    1036ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/3p8J1OJdxU2XjYXTiPgIyZ/6bb065e231313cfc8a4ef5e7d8b3f016/FD_MLP_Logo-BFTF.png:0
+[    1095ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/7qX4KAmzTAhzlO4i5sBgk4/45bd1bf1232239a77bee13451308c2b1/Uncorked..png:0
+[    1113ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/5A36cDQ7rP7jLq86inkWrn/1bafcf54c50ee4bf0264b6848c7bd733/BFTF.png:0
+[    1113ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/4NDFPs0bDnViI9eWiz9VbI/f29734baa2df054127e261c06268a582/Linganore.png:0
+[    1164ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/4Iv0mWbnxqX3mcsgfqyx5k/5ba38e0df7f8c5249461507ee3c864da/FD_MLP_CTAImage.png?w=648&fm=webp&fit=fill:0

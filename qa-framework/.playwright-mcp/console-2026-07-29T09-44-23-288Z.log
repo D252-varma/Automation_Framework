@@ -1,0 +1,3 @@
+[     432ms] [LOG] Regime detected is gdpr, loading transcend @ :3
+[     496ms] [LOG] Sync done via valkriye: Show banner @ :10
+[   31101ms] [ERROR] Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID @ https://googleads.g.doubleclick.net/pagead/id:0

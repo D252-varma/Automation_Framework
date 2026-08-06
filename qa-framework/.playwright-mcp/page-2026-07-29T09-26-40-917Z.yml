@@ -1,0 +1,561 @@
+- generic [ref=f18e3]:
+  - generic [ref=f18e5]:
+    - banner [ref=f18e6]:
+      - navigation "Main Navigation" [ref=f18e7]:
+        - generic [ref=f18e8]:
+          - link "Home" [ref=f18e11] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/
+            - generic "Eventbrite" [ref=f18e12]
+          - list [ref=f18e21]:
+            - listitem [ref=f18e22]:
+              - link "Updates" [ref=f18e23] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/product-updates
+            - listitem [ref=f18e25]:
+              - link "Contact Sales" [ref=f18e26] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=f18e28]:
+              - link "Create Events" [ref=f18e29] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f18e31]:
+              - button "Help Center" [ref=f18e33] [cursor=pointer]
+            - listitem [ref=f18e39]:
+              - link "Find my tickets" [ref=f18e40] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmytickets
+            - listitem [ref=f18e42]:
+              - link "Log In" [ref=f18e43] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+            - listitem [ref=f18e45]:
+              - link "Sign Up" [ref=f18e46] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+    - navigation "Secondary Organizer" [ref=f18e48]:
+      - generic [ref=f18e49]:
+        - link "Organizer" [ref=f18e50] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/overview/
+        - list [ref=f18e52]:
+          - listitem [ref=f18e53] [cursor=pointer]:
+            - generic [ref=f18e54]: Solutions
+          - listitem [ref=f18e59] [cursor=pointer]:
+            - generic [ref=f18e60]: Industry
+          - listitem [ref=f18e65] [cursor=pointer]:
+            - generic [ref=f18e66]: Event Types
+          - listitem [ref=f18e71] [cursor=pointer]:
+            - generic [ref=f18e72]: Blog
+          - listitem [ref=f18e77] [cursor=pointer]:
+            - link "Organizer Resource Hub" [ref=f18e78]:
+              - /url: https://www.eventbrite.com/resources/
+          - listitem [ref=f18e80] [cursor=pointer]:
+            - link "Pricing" [ref=f18e81]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+      - generic [ref=f18e83]:
+        - listitem [ref=f18e84] [cursor=pointer]:
+          - link "Contact Sales" [ref=f18e85]:
+            - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - link "get started" [ref=f18e87] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmanage%2Fevents%2Fcreate%2F
+  - generic [ref=f18e95]:
+    - main [ref=f18e96]:
+      - generic [ref=f18e100]:
+        - generic [ref=f18e102]:
+          - generic [ref=f18e103]:
+            - navigation "breadcrumbs" [ref=f18e105]:
+              - list [ref=f18e106]:
+                - listitem [ref=f18e107]:
+                  - link "Home" [ref=f18e108] [cursor=pointer]:
+                    - /url: /
+                  - generic [ref=f18e109]: /
+                - listitem [ref=f18e110]:
+                  - link "Create Events" [ref=f18e111] [cursor=pointer]:
+                    - /url: /organizer/overview/
+                  - generic [ref=f18e112]: /
+                - listitem [ref=f18e113]: Festivals and Fairs
+            - heading "Sell festival tickets on the leading events platform" [level=1] [ref=f18e115]
+            - generic [ref=f18e116]: Eventbrite’s festival management software gives you the built-in tools to create, promote, and sell festival tickets online to your target audience
+            - generic [ref=f18e117]:
+              - link [ref=f18e118] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+                - button "Get started for free" [ref=f18e119]
+              - link [ref=f18e120] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+                - button "Contact Sales" [ref=f18e121]
+          - img "<h1>Sell festival tickets on the leading events platform</h1>" [ref=f18e123]
+        - generic [ref=f18e126]:
+          - heading "Hear from our creators" [level=2] [ref=f18e128]
+          - generic [ref=f18e129]:
+            - article [ref=f18e130]:
+              - generic [ref=f18e131]: "5"
+              - generic [ref=f18e144]: "Eventbrite is really easy to use for ticketing: we can create all of our discount codes and VIP complimentary tickets within the platform."
+              - generic [ref=f18e145]:
+                - img "Harpoon Brewery" [ref=f18e146]
+                - generic [ref=f18e147]:
+                  - generic [ref=f18e148]: Megan Wilson
+                  - generic [ref=f18e149]: Director of Digital Strategy, Harpoon Brewery
+            - article [ref=f18e150]:
+              - generic [ref=f18e151]: "4.5"
+              - generic [ref=f18e166]: Managing different concerts in Spain has been so successful with Eventbrite — and it's easy to sell band T-shirts and merchandise in just a few clicks.
+              - generic [ref=f18e167]:
+                - img "dod Magazine" [ref=f18e168]
+                - generic [ref=f18e169]:
+                  - generic [ref=f18e170]: Asier Lozano
+                  - generic [ref=f18e171]: Marketing Director, dod Magazine
+            - article [ref=f18e172]:
+              - generic [ref=f18e173]: "5"
+              - generic [ref=f18e186]: Promotion is vital to ticket sales — and Eventbrite's marketing tools are amazing for reaching the right audience.
+              - generic [ref=f18e187]:
+                - img "Whit B." [ref=f18e188]
+                - generic [ref=f18e189]:
+                  - generic [ref=f18e190]: Whit B.
+                  - generic [ref=f18e191]: Senior Marketing and Communications Professional
+        - generic [ref=f18e194]:
+          - heading "The trusted choice for festival and fair creators around the world" [level=2] [ref=f18e195]
+          - paragraph [ref=f18e197]: Powering millions of events in nearly 180 countries, Eventbrite is the industry-leading ticketing and marketing platform for festivals and fairs. Grow your audience on our marketplace where millions go to discover unique things to do.
+          - generic [ref=f18e199]:
+            - generic [ref=f18e200]:
+              - heading "Tools to create and manage your events" [level=4] [ref=f18e202]
+              - main [ref=f18e203]: ‎Easily plan, create, and manage festivals of any size on a trusted platform that delivers an unforgettable attendee experience.
+              - link "Power an event" [ref=f18e205] [cursor=pointer]:
+                - /url: "#Tools-to-sell-tickets"
+            - generic [ref=f18e206]:
+              - heading "Grow attendance with the leading event marketing platform" [level=4] [ref=f18e208]
+              - main [ref=f18e209]: ‎Tap into the world’s largest events marketplace and expand your reach with social marketing tools that leverage our exclusive data to reach more people.
+              - link "Sell more tickets" [ref=f18e211] [cursor=pointer]:
+                - /url: "#Grow-concert-attendance"
+            - generic [ref=f18e212]:
+              - heading "Engage and build your community" [level=4] [ref=f18e214]
+              - main [ref=f18e215]: Stay connected to your community and drive festival ticketing with email marketing tools, notifications, and real-time insights that get results.‎
+              - link "Engage your community" [ref=f18e217] [cursor=pointer]:
+                - /url: "#closer-connection-fans"
+        - generic [ref=f18e220]:
+          - heading "Tools to create and manage your events" [level=2] [ref=f18e222]
+          - generic [ref=f18e223]:
+            - img "festival ticketing" [ref=f18e224]
+            - generic [ref=f18e225]:
+              - generic [ref=f18e227]:
+                - paragraph [ref=f18e230]: Event creation, ticketing and promotion tools
+                - paragraph [ref=f18e232]:
+                  - link "Post your festival" [ref=f18e233] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/post-events/
+                  - text: for free and build your own professional
+                  - link "online ticketing system" [ref=f18e234] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/l/make-your-own-tickets/
+                  - text: in just minutes. Eventbrite’s
+                  - link "embedded checkout" [ref=f18e235] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/eventbrite-website-integration-ds00/
+                  - text: enables attendees to complete their online ticket purchase without having to leave your event website.
+              - generic [ref=f18e237]:
+                - paragraph [ref=f18e240]: Customizable event pages
+                - paragraph [ref=f18e242]:
+                  - text: Provide a seamless checkout experience for your attendees with customizable
+                  - link "event pages" [ref=f18e243] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/event-listing/
+                  - text: ", allowing quick and secure ways for attendees to"
+                  - link "buy festival tickets online." [ref=f18e244] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+          - link [ref=f18e246] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+            - button "Create your event" [ref=f18e247]
+        - generic [ref=f18e250]:
+          - heading "Grow attendance with the leading event marketing platform" [level=2] [ref=f18e252]
+          - generic [ref=f18e253]:
+            - img "festival ticketing" [ref=f18e254]
+            - generic [ref=f18e255]:
+              - generic [ref=f18e257]:
+                - paragraph [ref=f18e260]: Eventbrite Marketing Tools
+                - paragraph [ref=f18e262]:
+                  - text: Power your growth with our all-in-one marketing platform designed specifically for live events. Launch paid ads on
+                  - link "Facebook" [ref=f18e263] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/how-to-promote-event-pages-with-facebook-ads/
+                  - text: or
+                  - link "Instagram" [ref=f18e264] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/the-best-instagram-strategy-for-events/
+                  - text: in minutes and reach more people using our
+                  - link "Smart Audience" [ref=f18e265] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/sell-events-smart-audiences/
+                  - text: precision targeting technology.
+              - generic [ref=f18e267]:
+                - paragraph [ref=f18e270]: Attendee discovery
+                - paragraph [ref=f18e272]: Event-goers searching for unique experiences account for 1 out of 4 tickets sold on Eventbrite with personalized recommendations in our consumer app and newsletters.
+              - generic [ref=f18e274]:
+                - paragraph [ref=f18e277]: Share on social
+                - paragraph [ref=f18e279]:
+                  - text: Easily share your concert event pages and sell festival tickets on
+                  - link "Facebook" [ref=f18e280] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/promote/facebook/
+                  - text: directly from your Eventbrite account.
+          - link [ref=f18e282] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+            - button "Grow your events" [ref=f18e283]
+        - generic [ref=f18e286]:
+          - heading "Engage and build your community" [level=2] [ref=f18e288]
+          - generic [ref=f18e289]:
+            - img "festival ticketing" [ref=f18e290]
+            - generic [ref=f18e291]:
+              - generic [ref=f18e293]:
+                - paragraph [ref=f18e296]: Email marketing tools
+                - paragraph [ref=f18e298]:
+                  - text: Use our tools to quickly and easily
+                  - link "send emails to your community" [ref=f18e299] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/email-marketing/
+                  - text: with no contact limits and up to 10,000 daily sends. Our open rates are 59% higher than the industry average.
+              - generic [ref=f18e301]:
+                - paragraph [ref=f18e304]: Audience reports & insights
+                - paragraph [ref=f18e306]: Discover where your festival ticketing revenue is coming from, and get detailed information about your ticket buyers, event attendance, and more from automated reports.
+              - generic [ref=f18e308]:
+                - paragraph [ref=f18e311]: Automated event notifications
+                - paragraph [ref=f18e313]: Keep your music community engaged and your festivals top-of-mind with automated event reminders and updates when people attend, “Follow”, or “Like” your events.
+          - link [ref=f18e315] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+            - button "Engage your community" [ref=f18e316]
+        - generic [ref=f18e320]:
+          - img "festival ticketing" [ref=f18e322]
+          - generic [ref=f18e324]:
+            - heading "Easily manage your festival box office" [level=2] [ref=f18e327]
+            - main [ref=f18e328]: Sell and scan tickets, access your guest list and will-call, and view festival ticketing data in real-time from anywhere with the Eventbrite Organizer app.
+            - link [ref=f18e331] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+              - button "Download the Organizer app" [ref=f18e332]
+        - generic [ref=f18e335]:
+          - heading "More tools to grow your festivals and fairs" [level=2] [ref=f18e336]
+          - generic [ref=f18e337]:
+            - generic [ref=f18e339]:
+              - img "Festival ticketing" [ref=f18e341]
+              - paragraph [ref=f18e344]: Flexible ticket types
+              - generic [ref=f18e345]: Create your own ticket types, pricing tiers, and festival ticketing promo codes with our leading festival management software.
+            - generic [ref=f18e347]:
+              - img "festival awareness" [ref=f18e349]
+              - paragraph [ref=f18e352]: Collections
+              - generic [ref=f18e353]: Curate any group of your events by genre, location, or date onto a single page and make it easy for attendees to discover your festivals and fairs with Collections.
+            - generic [ref=f18e355]:
+              - img "festival payouts" [ref=f18e357]
+              - paragraph [ref=f18e360]: Scheduled payouts
+              - generic [ref=f18e361]: Easily set up payouts for your festival ticketing on a custom schedule of your choice and get paid quickly.
+          - link [ref=f18e363] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+            - button "Get started for free" [ref=f18e364]
+        - generic [ref=f18e367]:
+          - img "alt text" [ref=f18e369]
+          - article [ref=f18e370]:
+            - generic [ref=f18e371]: “ Eventbrite worked with a third-party company that provides the scheduling functions and built a great bridge between the two products. Using that, we launched a new and better experience for our customers.”
+            - generic [ref=f18e372]: Sean Hoess, CEO and co-founder, Wanderlust
+        - generic [ref=f18e374]:
+          - generic [ref=f18e379]:
+            - paragraph [ref=f18e380]: ‎
+            - heading "Discover how Eventbrite helps Wanderlust bring mindful adventure to festival-goers" [level=2] [ref=f18e381]
+            - paragraph [ref=f18e383]: ‎
+          - generic [ref=f18e389]:
+            - generic:
+              - img "-" [ref=f18e390]
+              - img "custom play button" [ref=f18e391]
+        - generic [ref=f18e394]:
+          - heading "Resources for festival and fair creators" [level=2] [ref=f18e395]
+          - generic [ref=f18e397]:
+            - generic [ref=f18e398]:
+              - heading "How LuminoCity Festival Illuminates Conversions with Eventbrite" [level=4] [ref=f18e400]
+              - main [ref=f18e401]: LuminoCity is enjoying incremental growth in conversions and ticket sales by reaching the right audience with data-driven campaigns powered by Eventbrite's marketing. For Wendy Yu, Marketing Coordinator for Luminosity Festival, Eventbrite has proven to be a game-changer.
+              - link "Read their success story" [ref=f18e403] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/blog/luminocity-boost-case-study/
+            - generic [ref=f18e404]:
+              - heading "The Anatomy of a Successful Festival Website" [level=4] [ref=f18e406]
+              - main [ref=f18e407]: You get just 10 seconds to gain a visitor’s attention before they leave. To attract and keep their attention, your festival website should have clear and catchy headlines, descriptions, and engaging visuals. Eventbrite can help you do so with a helpful guide that lays out the components of a successful festival website that minimizes bounces and maximizes conversions.
+              - link "Learn more" [ref=f18e409] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/blog/festival-website-ds00/
+            - generic [ref=f18e410]:
+              - heading "The Value of Social Media for Festivals and Consumer Events" [level=4] [ref=f18e412]
+              - main [ref=f18e413]: Grow your festival attendance with our Social Commerce Report for Festivals and Consumer Events. Learn more about using Eventbrite's social media tools to grow your following and promote your next festival or fair.
+              - link "Download the report" [ref=f18e415] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/blog/academy/value-of-social-media-for-festivals-and-consumer-events/
+            - generic [ref=f18e416]:
+              - heading "The Complete Guide to SEO for Festivals" [level=4] [ref=f18e418]
+              - main [ref=f18e419]: We’ve created a helpful SEO guide containing actionable SEO strategies to ensure your festival is easily discoverable — with a stronger earned search ranking.
+              - link "Download the guide" [ref=f18e421] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/blog/academy/seo-for-festivals/
+        - generic [ref=f18e424]:
+          - generic [ref=f18e425]:
+            - generic [ref=f18e426]:
+              - generic [ref=f18e427]:
+                - heading "Publish your events for free" [level=2] [ref=f18e429]
+                - paragraph [ref=f18e430]: Reach more people on the world's largest and most trusted events marketplace. Everything you need to host standout events and earn more.
+              - link [ref=f18e432] [cursor=pointer]:
+                - /url: /signin/signup/?referrer=/manage/events/create/
+                - button "Get started for free" [ref=f18e433]
+            - separator [ref=f18e435]
+            - generic [ref=f18e436]:
+              - generic [ref=f18e437]:
+                - heading "The all-in-one toolkit to grow your events" [level=3] [ref=f18e439]
+                - list [ref=f18e440]:
+                  - listitem [ref=f18e441]:
+                    - generic [ref=f18e444]: Flexible ticket types for in-person or online events
+                  - listitem [ref=f18e445]:
+                    - generic [ref=f18e448]: Integrated email and social media marketing tools
+                  - listitem [ref=f18e449]:
+                    - generic [ref=f18e452]: Secure and seamless attendee checkout
+                  - listitem [ref=f18e453]:
+                    - generic [ref=f18e456]: Payouts before your event
+                  - listitem [ref=f18e457]:
+                    - generic [ref=f18e460]: Detailed analytics and reporting
+              - separator [ref=f18e461]
+              - generic [ref=f18e462]:
+                - heading "Low fees for your attendees" [level=3] [ref=f18e464]
+                - generic [ref=f18e465]:
+                  - list [ref=f18e466]:
+                    - listitem [ref=f18e467]: No fees for free events
+                    - listitem [ref=f18e468]: 3.7% + $1.79 service fee per ticket
+                    - listitem [ref=f18e469]: 2.9% payment processing fee per order
+                    - listitem [ref=f18e470]: Ticketing Fees are paid by ticket buyers on paid tickets unless you choose to cover them
+                  - link "Find out more about how fees work" [ref=f18e471] [cursor=pointer]:
+                    - /url: /help/en-us/articles/755615/
+          - generic [ref=f18e473]:
+            - heading "Hosting a large or complex event?" [level=2] [ref=f18e474]
+            - paragraph [ref=f18e475]: We offer tailored plans for event pros with unique needs. Get personalized support, customized pricing, and more by partnering with our sales team.
+            - link [ref=f18e477] [cursor=pointer]:
+              - /url: /organizer/contact-sales/
+              - button "Contact sales" [ref=f18e478]
+        - generic [ref=f18e482]:
+          - heading "Frequently asked questions" [level=2] [ref=f18e485]
+          - generic [ref=f18e487]:
+            - generic [ref=f18e488]:
+              - button [ref=f18e490]:
+                - heading "How do I sell festival and fair tickets online on Eventbrite?" [level=3] [ref=f18e493] [cursor=pointer]
+              - separator [ref=f18e497]
+            - generic [ref=f18e498]:
+              - button [ref=f18e500]:
+                - heading "Can I offer festival and fair ticketing promo codes?" [level=3] [ref=f18e503] [cursor=pointer]
+              - separator [ref=f18e507]
+            - generic [ref=f18e508]:
+              - button [ref=f18e510]:
+                - heading "How do I create multiple ticket types for festivals and fairs on Eventbrite?" [level=3] [ref=f18e513] [cursor=pointer]
+              - separator [ref=f18e517]
+            - generic [ref=f18e518]:
+              - button [ref=f18e520]:
+                - heading "How do I use Eventbrite?" [level=3] [ref=f18e523] [cursor=pointer]
+              - separator [ref=f18e527]
+        - generic [ref=f18e531]:
+          - img "Try Eventbrite" [ref=f18e533]
+          - generic [ref=f18e535]:
+            - heading "Discover the best ticketing software for festivals and fairs" [level=2] [ref=f18e538]
+            - main [ref=f18e539]: Explore Eventbrite’s festival management software, powering unforgettable live experiences.
+            - generic [ref=f18e541]:
+              - link [ref=f18e542] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+                - button "Get started for free" [ref=f18e543]
+              - link [ref=f18e544] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+                - button "Contact Sales" [ref=f18e545]
+    - contentinfo [ref=f18e546]:
+      - heading "Site Navigation" [level=2]
+      - generic [ref=f18e547]:
+        - generic [ref=f18e548]:
+          - paragraph [ref=f18e549]: Use Eventbrite
+          - list [ref=f18e550]:
+            - listitem [ref=f18e551]:
+              - link "Create Events" [ref=f18e552] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f18e553]:
+              - link "Pricing" [ref=f18e554] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/pricing/
+            - listitem [ref=f18e555]:
+              - link "Event Marketing Platform" [ref=f18e556] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+            - listitem [ref=f18e557]:
+              - link "Eventbrite Mobile Ticket App" [ref=f18e558] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/eventbrite-app/
+            - listitem [ref=f18e559]:
+              - link "Eventbrite Check-In App" [ref=f18e560] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+            - listitem [ref=f18e561]:
+              - link "Eventbrite App Marketplace" [ref=f18e562] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/apps/
+            - listitem [ref=f18e563]:
+              - link "Event Registration Software" [ref=f18e564] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/registration-online/
+            - listitem [ref=f18e565]:
+              - link "Community Guidelines" [ref=f18e566] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/community-guidelines/
+            - listitem [ref=f18e567]:
+              - link "FAQs" [ref=f18e568] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+            - listitem [ref=f18e569]:
+              - link "Sitemap" [ref=f18e570] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/sitemap/
+        - generic [ref=f18e571]:
+          - paragraph [ref=f18e572]: Plan Events
+          - list [ref=f18e573]:
+            - listitem [ref=f18e574]:
+              - link "Sell Tickets Online" [ref=f18e575] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+            - listitem [ref=f18e576]:
+              - link "Performing Arts Ticketing Software" [ref=f18e577] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+            - listitem [ref=f18e578]:
+              - link "Sell Concert Tickets Online" [ref=f18e579] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+            - listitem [ref=f18e580]:
+              - link "Event Payment System" [ref=f18e581] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-payment/
+            - listitem [ref=f18e582]:
+              - link "Solutions for Professional Services" [ref=f18e583] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+            - listitem [ref=f18e584]:
+              - link "Event Management Software" [ref=f18e585] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+            - listitem [ref=f18e586]:
+              - link "Halloween Party Planning" [ref=f18e587] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+            - listitem [ref=f18e588]:
+              - link "Virtual Events Platform" [ref=f18e589] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+            - listitem [ref=f18e590]:
+              - link "QR Codes for Event Check-In" [ref=f18e591] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+            - listitem [ref=f18e592]:
+              - link "Post your event online" [ref=f18e593] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/post-events/
+        - generic [ref=f18e594]:
+          - paragraph [ref=f18e595]: Find Events
+          - list [ref=f18e596]:
+            - listitem [ref=f18e597]:
+              - link "New Orleans Food & Drink Events" [ref=f18e598] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+            - listitem [ref=f18e599]:
+              - link "San Francisco Holiday Events" [ref=f18e600] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+            - listitem [ref=f18e601]:
+              - link "Tulum Music Events" [ref=f18e602] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+            - listitem [ref=f18e603]:
+              - link "Denver Hobby Events" [ref=f18e604] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+            - listitem [ref=f18e605]:
+              - link "Atlanta Pop Music Events" [ref=f18e606] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+            - listitem [ref=f18e607]:
+              - link "New York Events" [ref=f18e608] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ny--new-york/events/
+            - listitem [ref=f18e609]:
+              - link "Chicago Events" [ref=f18e610] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/il--chicago/events/
+            - listitem [ref=f18e611]:
+              - link "Events in Dallas Today" [ref=f18e612] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+            - listitem [ref=f18e613]:
+              - link "Los Angeles Events" [ref=f18e614] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+            - listitem [ref=f18e615]:
+              - link "Washington Events" [ref=f18e616] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/dc--washington/events/
+        - generic [ref=f18e617]:
+          - paragraph [ref=f18e618]: Connect With Us
+          - list [ref=f18e619]:
+            - listitem [ref=f18e620]:
+              - link "Contact Support" [ref=f18e621] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/help/en-us/contact-us/
+            - listitem [ref=f18e622]:
+              - link "Contact Sales" [ref=f18e623] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=f18e624]:
+              - link "X" [ref=f18e625] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+            - listitem [ref=f18e626]:
+              - link "Facebook" [ref=f18e627] [cursor=pointer]:
+                - /url: https://www.facebook.com/Eventbrite
+            - listitem [ref=f18e628]:
+              - link "LinkedIn" [ref=f18e629] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+            - listitem [ref=f18e630]:
+              - link "Instagram" [ref=f18e631] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+            - listitem [ref=f18e632]:
+              - link "TikTok" [ref=f18e633] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+      - generic [ref=f18e634]:
+        - generic [ref=f18e635]: © 2026 Eventbrite
+        - list [ref=f18e637]:
+          - text: ● ● ●
+          - listitem [ref=f18e638]:
+            - link "About" [ref=f18e639] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/about/
+            - text: ●
+          - listitem [ref=f18e640]:
+            - link "Blog" [ref=f18e641] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/
+            - text: ●
+          - listitem [ref=f18e642]:
+            - link "Help" [ref=f18e643] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/
+            - text: ●
+          - listitem [ref=f18e644]:
+            - link "Careers" [ref=f18e645] [cursor=pointer]:
+              - /url: https://www.eventbritecareers.com/
+            - text: ●
+          - listitem [ref=f18e646]:
+            - link "Press" [ref=f18e647] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/press/
+            - text: ●
+          - listitem [ref=f18e648]:
+            - link "Impact" [ref=f18e649] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/impact/
+            - text: ●
+          - listitem [ref=f18e650]:
+            - link "Security" [ref=f18e651] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/security/
+            - text: ●
+          - listitem [ref=f18e652]:
+            - link "Developers" [ref=f18e653] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/platform/
+            - text: ●
+          - listitem [ref=f18e654]:
+            - link "Status" [ref=f18e655] [cursor=pointer]:
+              - /url: https://www.eventbritestatus.com/
+            - text: ●
+          - listitem [ref=f18e656]:
+            - link "Terms" [ref=f18e657] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/legalterms/
+            - text: ●
+          - listitem [ref=f18e658]:
+            - link "Privacy" [ref=f18e659] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/
+            - text: ●
+          - listitem [ref=f18e660]:
+            - link "Accessibility" [ref=f18e661] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/accessibility/
+            - text: ●
+          - listitem [ref=f18e662]:
+            - link "Cookies" [ref=f18e663] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/666792/eventbrite-cookie-policy/
+            - text: ●
+          - listitem [ref=f18e664]:
+            - link "Manage Cookie Preferences" [ref=f18e665] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f18e673]:
+          - generic: Locale
+          - generic [ref=f18e674]:
+            - generic [ref=f18e675]: United States
+            - combobox "Locale" [ref=f18e681] [cursor=pointer]:
+              - option "Argentina"
+              - option "Australia"
+              - option "België"
+              - option "Belgique"
+              - option "Brasil"
+              - option "Canada (EN)"
+              - option "Canada (FR)"
+              - option "Chile"
+              - option "Colombia"
+              - option "Denmark"
+              - option "Deutschland"
+              - option "España"
+              - option "Finland"
+              - option "France"
+              - option "Hong Kong"
+              - option "Ireland"
+              - option "Italia"
+              - option "México"
+              - option "Nederland"
+              - option "New Zealand"
+              - option "Österreich"
+              - option "Perú"
+              - option "Portugal"
+              - option "Schweiz"
+              - option "Singapore"
+              - option "Suisse"
+              - option "Sverige"
+              - option "United Kingdom"
+              - option "United States" [selected]

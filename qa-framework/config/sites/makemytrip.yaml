@@ -1,0 +1,23 @@
+# Site adapter for MakeMyTrip — the current validation/testing target for the
+# generic framework. Adding support for a new website should only ever require
+# a new file like this one, never a change to core/orchestrator/agent code.
+site_id: makemytrip
+display_name: MakeMyTrip Demo
+domain: travel_booking
+modules:
+  - authentication
+  - flight_search
+  - hotel_search
+  - booking
+  - payment
+default_feature: flight_search
+default_page_path: "/"
+base_urls:
+  qa: https://www.makemytrip.com
+  uat: https://www.makemytrip.com
+  prod: https://www.makemytrip.com
+credentials:
+  primary_email_key: makemytrip_email
+  primary_password_key: makemytrip_password
+known_error_patterns: []
+bot_challenge_indicators: []

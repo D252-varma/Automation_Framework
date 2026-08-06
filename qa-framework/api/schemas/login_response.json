@@ -1,0 +1,25 @@
+{
+    "type": "object",
+    "title": "LoginResponse",
+    "description": "Schema for successful user login response.",
+    "required": [
+        "access_token",
+        "refresh_token",
+        "expires_in"
+    ],
+    "properties": {
+        "access_token": {
+            "type": "string",
+            "description": "JWT access token for authorized requests."
+        },
+        "refresh_token": {
+            "type": "string",
+            "description": "JWT refresh token for obtaining new access tokens."
+        },
+        "expires_in": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Lifetime of the access token in seconds."
+        }
+    }
+}

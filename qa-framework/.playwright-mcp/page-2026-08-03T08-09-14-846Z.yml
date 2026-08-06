@@ -1,0 +1,835 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e5]:
+    - navigation "Main Navigation" [ref=f4e6]:
+      - generic [ref=f4e7]:
+        - link "Home" [ref=f4e10] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/
+          - generic "Eventbrite" [ref=f4e11]
+        - generic [ref=f4e21] [cursor=pointer]:
+          - generic [ref=f4e32]:
+            - generic: Search events
+            - searchbox "Search events" [ref=f4e33]
+          - generic [ref=f4e34]:
+            - separator [ref=f4e36]
+            - generic [ref=f4e46]:
+              - generic [ref=f4e47]: Choose a location
+              - generic [ref=f4e51]:
+                - generic: autocomplete
+                - combobox "Choose a location autocomplete" [ref=f4e52]
+                - text: xxxxxxxxxxxxxxxxx
+          - button [ref=f4e55]:
+            - img "search button" [ref=f4e56]
+        - list [ref=f4e60]:
+          - listitem [ref=f4e61]:
+            - link "Updates" [ref=f4e62] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/product-updates
+          - listitem [ref=f4e64]:
+            - link "Contact Sales" [ref=f4e65] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/contact-sales/
+          - listitem [ref=f4e67]:
+            - link "Create Events" [ref=f4e68] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/overview/
+          - listitem [ref=f4e70]:
+            - button "Help Center" [ref=f4e72] [cursor=pointer]
+          - listitem [ref=f4e78]:
+            - link "Find my tickets" [ref=f4e79] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fmytickets
+          - listitem [ref=f4e81]:
+            - link "Log In" [ref=f4e82] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/?referrer=%2Fd%2Findia--chennai%2Fevents%2F
+          - listitem [ref=f4e84]:
+            - link "Sign Up" [ref=f4e85] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/signup/?referrer=%2Fd%2Findia--chennai%2Fevents%2F
+  - generic [ref=f4e92]:
+    - main [ref=f4e93]:
+      - generic [ref=f4e97]:
+        - navigation "breadcrumbs" [ref=f4e98]:
+          - list [ref=f4e99]:
+            - listitem [ref=f4e100]:
+              - link "Home" [ref=f4e101] [cursor=pointer]:
+                - /url: /
+              - generic [ref=f4e102]: /
+            - listitem [ref=f4e103]:
+              - link "India" [ref=f4e104] [cursor=pointer]:
+                - /url: /ttd/india/
+              - generic [ref=f4e105]: /
+            - listitem [ref=f4e106]:
+              - link "Things to do in Tamizhagam" [ref=f4e107] [cursor=pointer]:
+                - /url: /ttd/india--chennai/
+              - generic [ref=f4e108]: /
+            - listitem [ref=f4e109]: Events in Tamizhagam
+        - generic [ref=f4e110]:
+          - img "Tamizhagam" [ref=f4e112]
+          - generic [ref=f4e113]:
+            - heading [level=1] [ref=f4e114]:
+              - paragraph [ref=f4e115]: Best events in
+              - paragraph [ref=f4e116]: Tamizhagam
+            - generic [ref=f4e117]: Check out the latest events in Tamizhagam. Whether you're a local, new to the area, or cruising through, there's no shortage of unique things to do.
+            - generic [ref=f4e130]:
+              - generic: autocomplete
+              - combobox "autocomplete autocomplete" [ref=f4e131]: Tamizhagam
+              - text: xxxxxxxxxx
+        - text: xxxxxxxxxx
+        - generic [ref=f4e136]:
+          - generic [ref=f4e141]:
+            - generic [ref=f4e142]:
+              - heading [level=2] [ref=f4e144]:
+                - link "See more Popular in Chennai" [ref=f4e145] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/d/india--chennai/all-events/
+                  - text: Popular in Chennai
+              - link "See more Popular in Chennai" [ref=f4e146] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/india--chennai/all-events/
+                - text: Explore more events
+            - generic [ref=f4e151]:
+              - generic [ref=f4e154]:
+                - link "View Cosmetics Ingredients Expo 2026" [ref=f4e155] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395?aff=ebdssbcitybrowse
+                  - img "Cosmetics Ingredients Expo 2026 primary image" [ref=f4e157]
+                - generic [ref=f4e159]:
+                  - complementary [ref=f4e160]:
+                    - paragraph [ref=f4e162]: Sales end soon
+                  - link "View Cosmetics Ingredients Expo 2026" [ref=f4e163] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395?aff=ebdssbcitybrowse
+                    - heading "Cosmetics Ingredients Expo 2026" [level=3] [ref=f4e164]
+                  - paragraph [ref=f4e165]: Friday • 10:00 AM
+                  - paragraph [ref=f4e166]: Chennai Trade Centre - Nandambakkam
+                  - paragraph [ref=f4e168]: Check ticket price on event
+                  - generic [ref=f4e169]:
+                    - button [ref=f4e171] [cursor=pointer]
+                    - button [ref=f4e176] [cursor=pointer]
+              - generic [ref=f4e183]:
+                - link "View Chennai Tech Mixer and Social (Tech / AI / Data / IT) ✨" [ref=f4e184] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-tech-mixer-and-social-tech-ai-data-it-tickets-1987417508267?aff=ebdssbcitybrowse
+                  - img "Chennai Tech Mixer and Social (Tech / AI / Data / IT) ✨ primary image" [ref=f4e186]
+                - generic [ref=f4e188]:
+                  - link "View Chennai Tech Mixer and Social (Tech / AI / Data / IT) ✨" [ref=f4e189] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-tech-mixer-and-social-tech-ai-data-it-tickets-1987417508267?aff=ebdssbcitybrowse
+                    - heading "Chennai Tech Mixer and Social (Tech / AI / Data / IT) ✨" [level=3] [ref=f4e190]
+                  - paragraph [ref=f4e191]: Friday • 7:00 PM + 20 more
+                  - paragraph [ref=f4e192]: Lord of the Drinks Chennai
+                  - paragraph [ref=f4e194]: Check ticket price on event
+                  - generic [ref=f4e195]:
+                    - button [ref=f4e197] [cursor=pointer]
+                    - button [ref=f4e202] [cursor=pointer]
+              - generic [ref=f4e209]:
+                - link "View Free Two-day training programme on Pranahuti Aided Meditation at Chennai" [ref=f4e210] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/free-two-day-training-programme-on-pranahuti-aided-meditation-at-chennai-tickets-1911128610119?aff=ebdssbcitybrowse
+                  - img "Free Two-day training programme on Pranahuti Aided Meditation at Chennai primary image" [ref=f4e212]
+                - generic [ref=f4e214]:
+                  - link "View Free Two-day training programme on Pranahuti Aided Meditation at Chennai" [ref=f4e215] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/free-two-day-training-programme-on-pranahuti-aided-meditation-at-chennai-tickets-1911128610119?aff=ebdssbcitybrowse
+                    - heading "Free Two-day training programme on Pranahuti Aided Meditation at Chennai" [level=3] [ref=f4e216]
+                  - paragraph [ref=f4e217]: Saturday • 9:00 AM + 4 more
+                  - paragraph [ref=f4e218]: Institute Of Sri Ramchandra Consciousness
+                  - paragraph [ref=f4e220]: Check ticket price on event
+                  - generic [ref=f4e221]:
+                    - button [ref=f4e223] [cursor=pointer]
+                    - button [ref=f4e228] [cursor=pointer]
+              - generic [ref=f4e235]:
+                - link "View Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [ref=f4e236] [cursor=pointer]:
+                  - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757?aff=ebdssbcitybrowse
+                  - img "Student Pre-departure Meet - Network and Connect - UK, Germany & more... primary image" [ref=f4e238]
+                - generic [ref=f4e240]:
+                  - link "View Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [ref=f4e241] [cursor=pointer]:
+                    - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757?aff=ebdssbcitybrowse
+                    - heading "Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [level=3] [ref=f4e242]
+                  - paragraph [ref=f4e243]: Thu, Aug 13 • 2:30 PM
+                  - paragraph [ref=f4e244]: D2R Study Abroad
+                  - paragraph [ref=f4e246]: Check ticket price on event
+                  - generic [ref=f4e247]:
+                    - button [ref=f4e249] [cursor=pointer]
+                    - button [ref=f4e254] [cursor=pointer]
+              - generic [ref=f4e261]:
+                - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e262] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                  - img "Chennai Writers Networking & Knowledge Sharing Community primary image" [ref=f4e264]
+                - generic [ref=f4e266]:
+                  - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e267] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                    - heading "Chennai Writers Networking & Knowledge Sharing Community" [level=3] [ref=f4e268]
+                  - paragraph [ref=f4e269]: Sat, Aug 15 • 10:00 AM
+                  - paragraph [ref=f4e270]: Texonsolutions
+                  - paragraph [ref=f4e272]: Check ticket price on event
+                  - generic [ref=f4e273]:
+                    - button [ref=f4e275] [cursor=pointer]
+                    - button [ref=f4e280] [cursor=pointer]
+              - generic [ref=f4e287]:
+                - link "View Chennai Dental Show 2026" [ref=f4e288] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056?aff=ebdssbcitybrowse
+                  - img "Chennai Dental Show 2026 primary image" [ref=f4e290]
+                - generic [ref=f4e292]:
+                  - complementary [ref=f4e293]:
+                    - paragraph [ref=f4e295]: Just added
+                  - link "View Chennai Dental Show 2026" [ref=f4e296] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056?aff=ebdssbcitybrowse
+                    - heading "Chennai Dental Show 2026" [level=3] [ref=f4e297]
+                  - paragraph [ref=f4e298]: Sat, Aug 15 • 8:30 AM
+                  - paragraph [ref=f4e299]: Chennai Trade Centre - Nandambakkam
+                  - paragraph [ref=f4e301]: Check ticket price on event
+                  - generic [ref=f4e302]:
+                    - button [ref=f4e304] [cursor=pointer]
+                    - button [ref=f4e309] [cursor=pointer]
+              - generic [ref=f4e316]:
+                - link "View ABI EXPO 2026 – Architecture | Building | Interior" [ref=f4e317] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/abi-expo-2026-architecture-building-interior-tickets-1990950524614?aff=ebdssbcitybrowse
+                  - img "ABI EXPO 2026 – Architecture | Building | Interior primary image" [ref=f4e319]
+                - generic [ref=f4e321]:
+                  - link "View ABI EXPO 2026 – Architecture | Building | Interior" [ref=f4e322] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/abi-expo-2026-architecture-building-interior-tickets-1990950524614?aff=ebdssbcitybrowse
+                    - heading "ABI EXPO 2026 – Architecture | Building | Interior" [level=3] [ref=f4e323]
+                  - paragraph [ref=f4e324]: Fri, Aug 21 • 10:30 AM
+                  - paragraph [ref=f4e325]: Chennai Trade Centre,
+                  - paragraph [ref=f4e327]: Check ticket price on event
+                  - generic [ref=f4e328]:
+                    - button [ref=f4e330] [cursor=pointer]
+                    - button [ref=f4e335] [cursor=pointer]
+              - generic [ref=f4e342]:
+                - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e343] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                  - img "Women in Tech Chennai - OutGeekWomen primary image" [ref=f4e345]
+                - generic [ref=f4e347]:
+                  - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e348] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                    - heading "Women in Tech Chennai - OutGeekWomen" [level=3] [ref=f4e349]
+                  - paragraph [ref=f4e350]: Thu, Nov 19 • 6:00 PM
+                  - paragraph [ref=f4e351]: Chennai
+                  - paragraph [ref=f4e353]: Check ticket price on event
+                  - generic [ref=f4e354]:
+                    - button [ref=f4e356] [cursor=pointer]
+                    - button [ref=f4e361] [cursor=pointer]
+          - generic [ref=f4e370]:
+            - generic [ref=f4e371]:
+              - heading [level=2] [ref=f4e373]:
+                - link "See more Online Events" [ref=f4e374] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/d/online/all-events/
+                  - text: Online Events
+              - link "See more Online Events" [ref=f4e375] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/online/all-events/
+                - text: Explore more events
+            - generic [ref=f4e380]:
+              - generic [ref=f4e383]:
+                - 'link "View From Start to Submit: Master the IE Application Process" [ref=f4e384] [cursor=pointer]':
+                  - /url: https://www.eventbrite.es/e/from-start-to-submit-master-the-ie-application-process-tickets-1991987809160?aff=ebdssbcitybrowse
+                  - 'img "From Start to Submit: Master the IE Application Process primary image" [ref=f4e386]'
+                - generic [ref=f4e388]:
+                  - complementary [ref=f4e389]:
+                    - paragraph [ref=f4e391]: Almost full
+                  - 'link "View From Start to Submit: Master the IE Application Process" [ref=f4e392] [cursor=pointer]':
+                    - /url: https://www.eventbrite.es/e/from-start-to-submit-master-the-ie-application-process-tickets-1991987809160?aff=ebdssbcitybrowse
+                    - 'heading "From Start to Submit: Master the IE Application Process" [level=3] [ref=f4e393]'
+                  - paragraph [ref=f4e394]: Today • 6:00 PM GMT+8
+                  - paragraph [ref=f4e396]: Check ticket price on event
+                  - generic [ref=f4e397]:
+                    - button [ref=f4e399] [cursor=pointer]
+                    - button [ref=f4e404] [cursor=pointer]
+              - generic [ref=f4e411]:
+                - 'link "View Housing Rights Explained: A Practical Guide" [ref=f4e412] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/housing-rights-explained-a-practical-guide-tickets-1990780350619?aff=ebdssbcitybrowse
+                  - 'img "Housing Rights Explained: A Practical Guide primary image" [ref=f4e414]'
+                - generic [ref=f4e416]:
+                  - complementary [ref=f4e417]:
+                    - paragraph [ref=f4e419]: Almost full
+                  - 'link "View Housing Rights Explained: A Practical Guide" [ref=f4e420] [cursor=pointer]':
+                    - /url: https://www.eventbrite.co.uk/e/housing-rights-explained-a-practical-guide-tickets-1990780350619?aff=ebdssbcitybrowse
+                    - 'heading "Housing Rights Explained: A Practical Guide" [level=3] [ref=f4e421]'
+                  - paragraph [ref=f4e422]: Tue, Aug 11 • 10:00 AM GMT+1
+                  - paragraph [ref=f4e424]: Check ticket price on event
+                  - generic [ref=f4e425]:
+                    - button [ref=f4e427] [cursor=pointer]
+                    - button [ref=f4e432] [cursor=pointer]
+              - generic [ref=f4e439]:
+                - 'link "View Fetal Cardiac Anomalies: Early Detection in Singleton and Twin Pregnancies" [ref=f4e440] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/fetal-cardiac-anomalies-early-detection-in-singleton-and-twin-pregnancies-tickets-1995327005787?aff=ebdssbcitybrowse
+                  - 'img "Fetal Cardiac Anomalies: Early Detection in Singleton and Twin Pregnancies primary image" [ref=f4e442]'
+                - generic [ref=f4e444]:
+                  - complementary [ref=f4e445]:
+                    - paragraph [ref=f4e447]: Almost full
+                  - 'link "View Fetal Cardiac Anomalies: Early Detection in Singleton and Twin Pregnancies" [ref=f4e448] [cursor=pointer]':
+                    - /url: https://www.eventbrite.co.uk/e/fetal-cardiac-anomalies-early-detection-in-singleton-and-twin-pregnancies-tickets-1995327005787?aff=ebdssbcitybrowse
+                    - 'heading "Fetal Cardiac Anomalies: Early Detection in Singleton and Twin Pregnancies" [level=3] [ref=f4e449]'
+                  - paragraph [ref=f4e450]: Sat, Aug 22 • 11:00 AM GMT+1
+                  - paragraph [ref=f4e452]: Check ticket price on event
+                  - generic [ref=f4e453]:
+                    - button [ref=f4e455] [cursor=pointer]
+                    - button [ref=f4e460] [cursor=pointer]
+              - generic [ref=f4e467]:
+                - link "View NASA's Nancy Grace Roman Space Telescope Launch" [ref=f4e468] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/nasas-nancy-grace-roman-space-telescope-launch-tickets-1983457247019?aff=ebdssbcitybrowse
+                  - img "NASA's Nancy Grace Roman Space Telescope Launch primary image" [ref=f4e470]
+                - generic [ref=f4e472]:
+                  - link "View NASA's Nancy Grace Roman Space Telescope Launch" [ref=f4e473] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/nasas-nancy-grace-roman-space-telescope-launch-tickets-1983457247019?aff=ebdssbcitybrowse
+                    - heading "NASA's Nancy Grace Roman Space Telescope Launch" [level=3] [ref=f4e474]
+                  - paragraph [ref=f4e475]: Sun, Aug 30 • 7:20 AM EDT
+                  - paragraph [ref=f4e477]: Check ticket price on event
+                  - generic [ref=f4e478]:
+                    - button [ref=f4e480] [cursor=pointer]
+                    - button [ref=f4e485] [cursor=pointer]
+              - generic [ref=f4e492]:
+                - 'link "View Catheters: Improving Safety and Dignity" [ref=f4e493] [cursor=pointer]':
+                  - /url: https://www.eventbrite.co.uk/e/catheters-improving-safety-and-dignity-tickets-1991550152116?aff=ebdssbcitybrowse
+                  - 'img "Catheters: Improving Safety and Dignity primary image" [ref=f4e495]'
+                - generic [ref=f4e497]:
+                  - 'link "View Catheters: Improving Safety and Dignity" [ref=f4e498] [cursor=pointer]':
+                    - /url: https://www.eventbrite.co.uk/e/catheters-improving-safety-and-dignity-tickets-1991550152116?aff=ebdssbcitybrowse
+                    - 'heading "Catheters: Improving Safety and Dignity" [level=3] [ref=f4e499]'
+                  - paragraph [ref=f4e500]: Tue, Sep 8 • 12:00 PM GMT+1
+                  - paragraph [ref=f4e502]: Check ticket price on event
+                  - generic [ref=f4e503]:
+                    - button [ref=f4e505] [cursor=pointer]
+                    - button [ref=f4e510] [cursor=pointer]
+              - generic [ref=f4e517]:
+                - link "View London Career Fair" [ref=f4e518] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/london-career-fair-tickets-238771741707?aff=ebdssbcitybrowse
+                  - img "London Career Fair primary image" [ref=f4e520]
+                - generic [ref=f4e522]:
+                  - complementary [ref=f4e523]:
+                    - paragraph [ref=f4e525]: Almost full
+                  - link "View London Career Fair" [ref=f4e526] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/london-career-fair-tickets-238771741707?aff=ebdssbcitybrowse
+                    - heading "London Career Fair" [level=3] [ref=f4e527]
+                  - paragraph [ref=f4e528]: Wed, Sep 16 • 9:30 AM GMT+1
+                  - paragraph [ref=f4e530]: Check ticket price on event
+                  - generic [ref=f4e531]:
+                    - button [ref=f4e533] [cursor=pointer]
+                    - button [ref=f4e538] [cursor=pointer]
+              - generic [ref=f4e545]:
+                - link "View London Professional Hiring Event." [ref=f4e546] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/london-professional-hiring-event-tickets-41241689002?aff=ebdssbcitybrowse
+                  - img "London Professional Hiring Event. primary image" [ref=f4e548]
+                - generic [ref=f4e550]:
+                  - complementary [ref=f4e551]:
+                    - paragraph [ref=f4e553]: Going fast
+                  - link "View London Professional Hiring Event." [ref=f4e554] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/london-professional-hiring-event-tickets-41241689002?aff=ebdssbcitybrowse
+                    - heading "London Professional Hiring Event." [level=3] [ref=f4e555]
+                  - paragraph [ref=f4e556]: Wed, Sep 16 • 9:30 AM GMT+1
+                  - paragraph [ref=f4e558]: Check ticket price on event
+                  - generic [ref=f4e559]:
+                    - button [ref=f4e561] [cursor=pointer]
+                    - button [ref=f4e566] [cursor=pointer]
+              - generic [ref=f4e573]:
+                - link "View Black Girl Book Fair! Spooky Edition" [ref=f4e574] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/black-girl-book-fair-spooky-edition-tickets-1990268350212?aff=ebdssbcitybrowse
+                  - img "Black Girl Book Fair! Spooky Edition primary image" [ref=f4e576]
+                - generic [ref=f4e578]:
+                  - link "View Black Girl Book Fair! Spooky Edition" [ref=f4e579] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/black-girl-book-fair-spooky-edition-tickets-1990268350212?aff=ebdssbcitybrowse
+                    - heading "Black Girl Book Fair! Spooky Edition" [level=3] [ref=f4e580]
+                  - paragraph [ref=f4e581]: Sat, Oct 3 • 12:00 AM CDT
+                  - paragraph [ref=f4e583]: Check ticket price on event
+                  - generic [ref=f4e584]:
+                    - button [ref=f4e586] [cursor=pointer]
+                    - button [ref=f4e591] [cursor=pointer]
+          - generic [ref=f4e600]:
+            - generic [ref=f4e601]:
+              - heading [level=2] [ref=f4e603]:
+                - link "View more Business & Professional events" [ref=f4e604] [cursor=pointer]:
+                  - /url: /b/india--chennai/business/
+                  - text: Business & Professional events
+              - link "View more Business & Professional events" [ref=f4e605] [cursor=pointer]:
+                - /url: /b/india--chennai/business/
+                - text: Explore more events
+            - generic [ref=f4e610]:
+              - generic [ref=f4e613]:
+                - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e614] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                  - img "Chennai Writers Networking & Knowledge Sharing Community primary image" [ref=f4e616]
+                - generic [ref=f4e618]:
+                  - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e619] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                    - heading "Chennai Writers Networking & Knowledge Sharing Community" [level=3] [ref=f4e620]
+                  - paragraph [ref=f4e621]: Sat, Aug 15 • 10:00 AM
+                  - paragraph [ref=f4e622]: Texonsolutions
+                  - paragraph [ref=f4e624]: Check ticket price on event
+                  - generic [ref=f4e625]:
+                    - button [ref=f4e627] [cursor=pointer]
+                    - button [ref=f4e632] [cursor=pointer]
+              - generic [ref=f4e639]:
+                - 'link "View Talent Meet: Internship Fair - Independence Day Edition" [ref=f4e640] [cursor=pointer]':
+                  - /url: https://www.eventbrite.fr/e/talent-meet-internship-fair-independence-day-edition-tickets-1995614259972?aff=ebdssbcitybrowse
+                  - 'img "Talent Meet: Internship Fair - Independence Day Edition primary image" [ref=f4e642]'
+                - generic [ref=f4e644]:
+                  - 'link "View Talent Meet: Internship Fair - Independence Day Edition" [ref=f4e645] [cursor=pointer]':
+                    - /url: https://www.eventbrite.fr/e/talent-meet-internship-fair-independence-day-edition-tickets-1995614259972?aff=ebdssbcitybrowse
+                    - 'heading "Talent Meet: Internship Fair - Independence Day Edition" [level=3] [ref=f4e646]'
+                  - paragraph [ref=f4e647]: Sat, Aug 15 • 9:00 AM
+                  - paragraph [ref=f4e648]: Bloom Hub | Guindy
+                  - paragraph [ref=f4e650]: Check ticket price on event
+                  - generic [ref=f4e651]:
+                    - button [ref=f4e653] [cursor=pointer]
+                    - button [ref=f4e658] [cursor=pointer]
+              - generic [ref=f4e665]:
+                - link "View Property Expo 2026" [ref=f4e666] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330?aff=ebdssbcitybrowse
+                  - img "Property Expo 2026 primary image" [ref=f4e668]
+                - generic [ref=f4e670]:
+                  - link "View Property Expo 2026" [ref=f4e671] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330?aff=ebdssbcitybrowse
+                    - heading "Property Expo 2026" [level=3] [ref=f4e672]
+                  - paragraph [ref=f4e673]: Fri, Aug 21 • 10:30 AM
+                  - paragraph [ref=f4e674]: Chennai Trade Centre
+                  - paragraph [ref=f4e676]: Check ticket price on event
+                  - generic [ref=f4e677]:
+                    - button [ref=f4e679] [cursor=pointer]
+                    - button [ref=f4e684] [cursor=pointer]
+              - generic [ref=f4e691]:
+                - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e692] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                  - img "Women in Tech Chennai - OutGeekWomen primary image" [ref=f4e694]
+                - generic [ref=f4e696]:
+                  - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e697] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                    - heading "Women in Tech Chennai - OutGeekWomen" [level=3] [ref=f4e698]
+                  - paragraph [ref=f4e699]: Thu, Nov 19 • 6:00 PM
+                  - paragraph [ref=f4e700]: Chennai
+                  - paragraph [ref=f4e702]: Check ticket price on event
+                  - generic [ref=f4e703]:
+                    - button [ref=f4e705] [cursor=pointer]
+                    - button [ref=f4e710] [cursor=pointer]
+          - generic [ref=f4e722]:
+            - heading "From nearby cities" [level=2] [ref=f4e725]
+            - generic [ref=f4e727]:
+              - generic [ref=f4e730]:
+                - link "View Cosmetics Ingredients Expo 2026" [ref=f4e731] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395?aff=ebdssbcitybrowse
+                  - img "Cosmetics Ingredients Expo 2026 primary image" [ref=f4e733]
+                - generic [ref=f4e735]:
+                  - complementary [ref=f4e736]:
+                    - paragraph [ref=f4e738]: Sales end soon
+                  - link "View Cosmetics Ingredients Expo 2026" [ref=f4e739] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/cosmetics-ingredients-expo-2026-tickets-1991041724395?aff=ebdssbcitybrowse
+                    - heading "Cosmetics Ingredients Expo 2026" [level=3] [ref=f4e740]
+                  - paragraph [ref=f4e741]: Friday • 10:00 AM
+                  - paragraph [ref=f4e742]: Chennai Trade Centre - Nandambakkam
+                  - paragraph [ref=f4e744]: Check ticket price on event
+                  - generic [ref=f4e745]:
+                    - button [ref=f4e747] [cursor=pointer]
+                    - button [ref=f4e752] [cursor=pointer]
+              - generic [ref=f4e759]:
+                - link "View August 9th" [ref=f4e760] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/august-9th-registration-1995059533771?aff=ebdssbcitybrowse
+                  - img "August 9th primary image" [ref=f4e762]
+                - generic [ref=f4e764]:
+                  - link "View August 9th" [ref=f4e765] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/august-9th-registration-1995059533771?aff=ebdssbcitybrowse
+                    - heading "August 9th" [level=3] [ref=f4e766]
+                  - paragraph [ref=f4e767]: Sun, Aug 9 • 8:00 AM
+                  - paragraph [ref=f4e768]: ACA
+                  - paragraph [ref=f4e770]: Check ticket price on event
+                  - generic [ref=f4e771]:
+                    - button [ref=f4e773] [cursor=pointer]
+                    - button [ref=f4e778] [cursor=pointer]
+              - generic [ref=f4e785]:
+                - link "View Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [ref=f4e786] [cursor=pointer]:
+                  - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757?aff=ebdssbcitybrowse
+                  - img "Student Pre-departure Meet - Network and Connect - UK, Germany & more... primary image" [ref=f4e788]
+                - generic [ref=f4e790]:
+                  - link "View Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [ref=f4e791] [cursor=pointer]:
+                    - /url: https://www.eventbrite.fr/e/student-pre-departure-meet-network-and-connect-uk-germany-more-tickets-1989772381757?aff=ebdssbcitybrowse
+                    - heading "Student Pre-departure Meet - Network and Connect - UK, Germany & more..." [level=3] [ref=f4e792]
+                  - paragraph [ref=f4e793]: Thu, Aug 13 • 2:30 PM
+                  - paragraph [ref=f4e794]: D2R Study Abroad
+                  - paragraph [ref=f4e796]: Check ticket price on event
+                  - generic [ref=f4e797]:
+                    - button [ref=f4e799] [cursor=pointer]
+                    - button [ref=f4e804] [cursor=pointer]
+              - generic [ref=f4e811]:
+                - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e812] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                  - img "Chennai Writers Networking & Knowledge Sharing Community primary image" [ref=f4e814]
+                - generic [ref=f4e816]:
+                  - link "View Chennai Writers Networking & Knowledge Sharing Community" [ref=f4e817] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-writers-networking-knowledge-sharing-community-tickets-1993024795815?aff=ebdssbcitybrowse
+                    - heading "Chennai Writers Networking & Knowledge Sharing Community" [level=3] [ref=f4e818]
+                  - paragraph [ref=f4e819]: Sat, Aug 15 • 10:00 AM
+                  - paragraph [ref=f4e820]: Texonsolutions
+                  - paragraph [ref=f4e822]: Check ticket price on event
+                  - generic [ref=f4e823]:
+                    - button [ref=f4e825] [cursor=pointer]
+                    - button [ref=f4e830] [cursor=pointer]
+              - generic [ref=f4e837]:
+                - link "View Chennai Dental Show 2026" [ref=f4e838] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056?aff=ebdssbcitybrowse
+                  - img "Chennai Dental Show 2026 primary image" [ref=f4e840]
+                - generic [ref=f4e842]:
+                  - complementary [ref=f4e843]:
+                    - paragraph [ref=f4e845]: Just added
+                  - link "View Chennai Dental Show 2026" [ref=f4e846] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/chennai-dental-show-2026-tickets-1996217091056?aff=ebdssbcitybrowse
+                    - heading "Chennai Dental Show 2026" [level=3] [ref=f4e847]
+                  - paragraph [ref=f4e848]: Sat, Aug 15 • 8:30 AM
+                  - paragraph [ref=f4e849]: Chennai Trade Centre - Nandambakkam
+                  - paragraph [ref=f4e851]: Check ticket price on event
+                  - generic [ref=f4e852]:
+                    - button [ref=f4e854] [cursor=pointer]
+                    - button [ref=f4e859] [cursor=pointer]
+              - generic [ref=f4e866]:
+                - link "View Property Expo 2026" [ref=f4e867] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330?aff=ebdssbcitybrowse
+                  - img "Property Expo 2026 primary image" [ref=f4e869]
+                - generic [ref=f4e871]:
+                  - link "View Property Expo 2026" [ref=f4e872] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/property-expo-2026-tickets-1991045380330?aff=ebdssbcitybrowse
+                    - heading "Property Expo 2026" [level=3] [ref=f4e873]
+                  - paragraph [ref=f4e874]: Fri, Aug 21 • 10:30 AM
+                  - paragraph [ref=f4e875]: Chennai Trade Centre
+                  - paragraph [ref=f4e877]: Check ticket price on event
+                  - generic [ref=f4e878]:
+                    - button [ref=f4e880] [cursor=pointer]
+                    - button [ref=f4e885] [cursor=pointer]
+              - generic [ref=f4e892]:
+                - link "View Scientific Meditation Workshop @ Chennai" [ref=f4e893] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/scientific-meditation-workshop-chennai-tickets-1993755463261?aff=ebdssbcitybrowse
+                  - img "Scientific Meditation Workshop @ Chennai primary image" [ref=f4e895]
+                - generic [ref=f4e897]:
+                  - link "View Scientific Meditation Workshop @ Chennai" [ref=f4e898] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/scientific-meditation-workshop-chennai-tickets-1993755463261?aff=ebdssbcitybrowse
+                    - heading "Scientific Meditation Workshop @ Chennai" [level=3] [ref=f4e899]
+                  - paragraph [ref=f4e900]: Sat, Aug 22 • 2:45 PM
+                  - paragraph [ref=f4e901]: The Pride Hotel, Chennai
+                  - paragraph [ref=f4e903]: Check ticket price on event
+                  - generic [ref=f4e904]:
+                    - button [ref=f4e906] [cursor=pointer]
+                    - button [ref=f4e911] [cursor=pointer]
+              - generic [ref=f4e918]:
+                - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e919] [cursor=pointer]:
+                  - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                  - img "Women in Tech Chennai - OutGeekWomen primary image" [ref=f4e921]
+                - generic [ref=f4e923]:
+                  - link "View Women in Tech Chennai - OutGeekWomen" [ref=f4e924] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/e/women-in-tech-chennai-outgeekwomen-tickets-1330299414359?aff=ebdssbcitybrowse
+                    - heading "Women in Tech Chennai - OutGeekWomen" [level=3] [ref=f4e925]
+                  - paragraph [ref=f4e926]: Thu, Nov 19 • 6:00 PM
+                  - paragraph [ref=f4e927]: Chennai
+                  - paragraph [ref=f4e929]: Check ticket price on event
+                  - generic [ref=f4e930]:
+                    - button [ref=f4e932] [cursor=pointer]
+                    - button [ref=f4e937] [cursor=pointer]
+          - generic [ref=f4e954]:
+            - heading "Points of Interest near Tamizhagam" [level=2] [ref=f4e955]
+            - generic [ref=f4e956]:
+              - generic [ref=f4e957]:
+                - generic [ref=f4e959] [cursor=pointer]:
+                  - link "Guindy National Park" [ref=f4e960]:
+                    - /url: /poi/india--chennai/guindy-national-park--zitbs/
+                  - link "Explore Guindy National Park" [ref=f4e961]:
+                    - /url: /poi/india--chennai/guindy-national-park--zitbs/
+                - generic [ref=f4e965] [cursor=pointer]:
+                  - link "Semmozhi Poonga" [ref=f4e966]:
+                    - /url: /poi/india--chennai/semmozhi-poonga--fvdPT/
+                  - link "Explore Semmozhi Poonga" [ref=f4e967]:
+                    - /url: /poi/india--chennai/semmozhi-poonga--fvdPT/
+                - generic [ref=f4e971] [cursor=pointer]:
+                  - link "Perarignar Anna Memorial" [ref=f4e972]:
+                    - /url: /poi/india--chennai/perarignar-anna-memorial--Kx4cb/
+                  - link "Explore Perarignar Anna Memorial" [ref=f4e973]:
+                    - /url: /poi/india--chennai/perarignar-anna-memorial--Kx4cb/
+                - generic [ref=f4e977] [cursor=pointer]:
+                  - link "Tree Monument" [ref=f4e978]:
+                    - /url: /poi/india--chennai/tree-monument--wKOsr/
+                  - link "Explore Tree Monument" [ref=f4e979]:
+                    - /url: /poi/india--chennai/tree-monument--wKOsr/
+              - generic [ref=f4e982]:
+                - generic [ref=f4e984] [cursor=pointer]:
+                  - link "Worlds Second Longest Beach Marina Beach Point" [ref=f4e985]:
+                    - /url: /poi/india--chennai/worlds-second-longest-beach-marina-beach-point--xOKGi/
+                  - link "Explore Worlds Second Longest Beach Marina Beach Point" [ref=f4e986]:
+                    - /url: /poi/india--chennai/worlds-second-longest-beach-marina-beach-point--xOKGi/
+                - generic [ref=f4e990] [cursor=pointer]:
+                  - link "Kannagi Statue" [ref=f4e991]:
+                    - /url: /poi/india--chennai/kannagi-statue--9lQtw/
+                  - link "Explore Kannagi Statue" [ref=f4e992]:
+                    - /url: /poi/india--chennai/kannagi-statue--9lQtw/
+                - generic [ref=f4e996] [cursor=pointer]:
+                  - link "Gandhi Mandapam Chennai Tamilnadu" [ref=f4e997]:
+                    - /url: /poi/india--chennai/gandhi-mandapam-chennai-tamilnadu--2aWeJ/
+                  - link "Explore Gandhi Mandapam Chennai Tamilnadu" [ref=f4e998]:
+                    - /url: /poi/india--chennai/gandhi-mandapam-chennai-tamilnadu--2aWeJ/
+                - generic [ref=f4e1002] [cursor=pointer]:
+                  - link "Thiruvanmiyur Beach View" [ref=f4e1003]:
+                    - /url: /poi/india--chennai/thiruvanmiyur-beach-view--Y4jhe/
+                  - link "Explore Thiruvanmiyur Beach View" [ref=f4e1004]:
+                    - /url: /poi/india--chennai/thiruvanmiyur-beach-view--Y4jhe/
+              - generic [ref=f4e1007]:
+                - generic [ref=f4e1009] [cursor=pointer]:
+                  - link "Victory War Memorial" [ref=f4e1010]:
+                    - /url: /poi/india--chennai/victory-war-memorial--3jTDa/
+                  - link "Explore Victory War Memorial" [ref=f4e1011]:
+                    - /url: /poi/india--chennai/victory-war-memorial--3jTDa/
+                - generic [ref=f4e1015] [cursor=pointer]:
+                  - link "Victoria Public Hall" [ref=f4e1016]:
+                    - /url: /poi/india--chennai/victoria-public-hall--bfSVQ/
+                  - link "Explore Victoria Public Hall" [ref=f4e1017]:
+                    - /url: /poi/india--chennai/victoria-public-hall--bfSVQ/
+                - generic [ref=f4e1021] [cursor=pointer]:
+                  - link "Dr Mgr Memorial" [ref=f4e1022]:
+                    - /url: /poi/india--chennai/dr-mgr-memorial--nM4lB/
+                  - link "Explore Dr Mgr Memorial" [ref=f4e1023]:
+                    - /url: /poi/india--chennai/dr-mgr-memorial--nM4lB/
+                - generic [ref=f4e1027] [cursor=pointer]:
+                  - link "Thangal Park" [ref=f4e1028]:
+                    - /url: /poi/india--chennai/thangal-park--Xh0bi/
+                  - link "Explore Thangal Park" [ref=f4e1029]:
+                    - /url: /poi/india--chennai/thangal-park--Xh0bi/
+              - generic [ref=f4e1032]:
+                - generic [ref=f4e1034] [cursor=pointer]:
+                  - link "Dakshinachitra Heritage Museum" [ref=f4e1035]:
+                    - /url: /poi/india--chennai/dakshinachitra-heritage-museum--cQSlL/
+                  - link "Explore Dakshinachitra Heritage Museum" [ref=f4e1036]:
+                    - /url: /poi/india--chennai/dakshinachitra-heritage-museum--cQSlL/
+                - generic [ref=f4e1040] [cursor=pointer]:
+                  - link "Marina Beach" [ref=f4e1041]:
+                    - /url: /poi/india--chennai/marina-beach--PIEef/
+                  - link "Explore Marina Beach" [ref=f4e1042]:
+                    - /url: /poi/india--chennai/marina-beach--PIEef/
+                - generic [ref=f4e1046] [cursor=pointer]:
+                  - link "Copper Beach Sunrise View Point" [ref=f4e1047]:
+                    - /url: /poi/india--chennai/copper-beach-sunrise-view-point--nm09Z/
+                  - link "Explore Copper Beach Sunrise View Point" [ref=f4e1048]:
+                    - /url: /poi/india--chennai/copper-beach-sunrise-view-point--nm09Z/
+                - generic [ref=f4e1052] [cursor=pointer]:
+                  - link "Madras War Cemetery" [ref=f4e1053]:
+                    - /url: /poi/india--chennai/madras-war-cemetery--EPe13/
+                  - link "Explore Madras War Cemetery" [ref=f4e1054]:
+                    - /url: /poi/india--chennai/madras-war-cemetery--EPe13/
+              - generic [ref=f4e1057]:
+                - generic [ref=f4e1059] [cursor=pointer]:
+                  - link "Chennai Rail Museum" [ref=f4e1060]:
+                    - /url: /poi/india--chennai/chennai-rail-museum--OFDkf/
+                  - link "Explore Chennai Rail Museum" [ref=f4e1061]:
+                    - /url: /poi/india--chennai/chennai-rail-museum--OFDkf/
+                - generic [ref=f4e1065] [cursor=pointer]:
+                  - link "Prestige Bella Vista Children Play Area" [ref=f4e1066]:
+                    - /url: /poi/india--chennai/prestige-bella-vista-children-play-area--EQ6iN/
+                  - link "Explore Prestige Bella Vista Children Play Area" [ref=f4e1067]:
+                    - /url: /poi/india--chennai/prestige-bella-vista-children-play-area--EQ6iN/
+                - generic [ref=f4e1071] [cursor=pointer]:
+                  - link "Iskcon Chennai" [ref=f4e1072]:
+                    - /url: /poi/india--chennai/iskcon-chennai--CvgRk/
+                  - link "Explore Iskcon Chennai" [ref=f4e1073]:
+                    - /url: /poi/india--chennai/iskcon-chennai--CvgRk/
+                - generic [ref=f4e1077] [cursor=pointer]:
+                  - link "Ayappakkam Park" [ref=f4e1078]:
+                    - /url: /poi/india--chennai/ayappakkam-park--MH6Uy/
+                  - link "Explore Ayappakkam Park" [ref=f4e1079]:
+                    - /url: /poi/india--chennai/ayappakkam-park--MH6Uy/
+    - contentinfo [ref=f4e1082]:
+      - heading "Site Navigation" [level=2]
+      - generic [ref=f4e1083]:
+        - generic [ref=f4e1084]:
+          - paragraph [ref=f4e1085]: Use Eventbrite
+          - list [ref=f4e1086]:
+            - listitem [ref=f4e1087]:
+              - link "Create Events" [ref=f4e1088] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f4e1089]:
+              - link "Pricing" [ref=f4e1090] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/pricing/
+            - listitem [ref=f4e1091]:
+              - link "Event Marketing Platform" [ref=f4e1092] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-marketing-platform/
+            - listitem [ref=f4e1093]:
+              - link "Eventbrite Mobile Ticket App" [ref=f4e1094] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/eventbrite-app/
+            - listitem [ref=f4e1095]:
+              - link "Eventbrite Check-In App" [ref=f4e1096] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+            - listitem [ref=f4e1097]:
+              - link "Eventbrite App Marketplace" [ref=f4e1098] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/apps/
+            - listitem [ref=f4e1099]:
+              - link "Event Registration Software" [ref=f4e1100] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/registration-online/
+            - listitem [ref=f4e1101]:
+              - link "Community Guidelines" [ref=f4e1102] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/community-guidelines/
+            - listitem [ref=f4e1103]:
+              - link "FAQs" [ref=f4e1104] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/l/frequently-asked-questions/
+            - listitem [ref=f4e1105]:
+              - link "Sitemap" [ref=f4e1106] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/sitemap/
+        - generic [ref=f4e1107]:
+          - paragraph [ref=f4e1108]: Plan Events
+          - list [ref=f4e1109]:
+            - listitem [ref=f4e1110]:
+              - link "Sell Tickets Online" [ref=f4e1111] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+            - listitem [ref=f4e1112]:
+              - link "Performing Arts Ticketing Software" [ref=f4e1113] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+            - listitem [ref=f4e1114]:
+              - link "Sell Concert Tickets Online" [ref=f4e1115] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+            - listitem [ref=f4e1116]:
+              - link "Event Payment System" [ref=f4e1117] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-payment/
+            - listitem [ref=f4e1118]:
+              - link "Solutions for Professional Services" [ref=f4e1119] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-industry/professional-services/
+            - listitem [ref=f4e1120]:
+              - link "Event Management Software" [ref=f4e1121] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-management-software/
+            - listitem [ref=f4e1122]:
+              - link "Halloween Party Planning" [ref=f4e1123] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+            - listitem [ref=f4e1124]:
+              - link "Virtual Events Platform" [ref=f4e1125] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/event-type/virtual-events-platform/
+            - listitem [ref=f4e1126]:
+              - link "QR Codes for Event Check-In" [ref=f4e1127] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/how-to-use-qr-codes-for-events/
+            - listitem [ref=f4e1128]:
+              - link "Post your event online" [ref=f4e1129] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/post-events/
+        - generic [ref=f4e1130]:
+          - paragraph [ref=f4e1131]: Find Events
+          - list [ref=f4e1132]:
+            - listitem [ref=f4e1133]:
+              - link "New Orleans Food & Drink Events" [ref=f4e1134] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/la--new-orleans/food-and-drink/
+            - listitem [ref=f4e1135]:
+              - link "San Francisco Holiday Events" [ref=f4e1136] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ca--san-francisco/holiday/
+            - listitem [ref=f4e1137]:
+              - link "Tulum Music Events" [ref=f4e1138] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/mexico--tulum/music/
+            - listitem [ref=f4e1139]:
+              - link "Denver Hobby Events" [ref=f4e1140] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/co--denver/hobbies/
+            - listitem [ref=f4e1141]:
+              - link "Atlanta Pop Music Events" [ref=f4e1142] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/b/ga--atlanta/music/pop/
+            - listitem [ref=f4e1143]:
+              - link "New York Events" [ref=f4e1144] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ny--new-york/events/
+            - listitem [ref=f4e1145]:
+              - link "Chicago Events" [ref=f4e1146] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/il--chicago/events/
+            - listitem [ref=f4e1147]:
+              - link "Events in Dallas Today" [ref=f4e1148] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/tx--dallas/events--today/
+            - listitem [ref=f4e1149]:
+              - link "Los Angeles Events" [ref=f4e1150] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/ca--los-angeles/events/
+            - listitem [ref=f4e1151]:
+              - link "Washington Events" [ref=f4e1152] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/d/dc--washington/events/
+        - generic [ref=f4e1153]:
+          - paragraph [ref=f4e1154]: Connect With Us
+          - list [ref=f4e1155]:
+            - listitem [ref=f4e1156]:
+              - link "Contact Support" [ref=f4e1157] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/help/en-us/contact-us/
+            - listitem [ref=f4e1158]:
+              - link "Contact Sales" [ref=f4e1159] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - listitem [ref=f4e1160]:
+              - link "X" [ref=f4e1161] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+            - listitem [ref=f4e1162]:
+              - link "Facebook" [ref=f4e1163] [cursor=pointer]:
+                - /url: https://www.facebook.com/Eventbrite
+            - listitem [ref=f4e1164]:
+              - link "LinkedIn" [ref=f4e1165] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+            - listitem [ref=f4e1166]:
+              - link "Instagram" [ref=f4e1167] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+            - listitem [ref=f4e1168]:
+              - link "TikTok" [ref=f4e1169] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+      - generic [ref=f4e1170]:
+        - generic [ref=f4e1171]: © 2026 Eventbrite
+        - list [ref=f4e1173]:
+          - text: ● ● ●
+          - listitem [ref=f4e1174]:
+            - link "About" [ref=f4e1175] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/about/
+            - text: ●
+          - listitem [ref=f4e1176]:
+            - link "Blog" [ref=f4e1177] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/
+            - text: ●
+          - listitem [ref=f4e1178]:
+            - link "Help" [ref=f4e1179] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/
+            - text: ●
+          - listitem [ref=f4e1180]:
+            - link "Careers" [ref=f4e1181] [cursor=pointer]:
+              - /url: https://www.eventbritecareers.com/
+            - text: ●
+          - listitem [ref=f4e1182]:
+            - link "Press" [ref=f4e1183] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/press/
+            - text: ●
+          - listitem [ref=f4e1184]:
+            - link "Impact" [ref=f4e1185] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/impact/
+            - text: ●
+          - listitem [ref=f4e1186]:
+            - link "Security" [ref=f4e1187] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/security/
+            - text: ●
+          - listitem [ref=f4e1188]:
+            - link "Developers" [ref=f4e1189] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/platform/
+            - text: ●
+          - listitem [ref=f4e1190]:
+            - link "Status" [ref=f4e1191] [cursor=pointer]:
+              - /url: https://www.eventbritestatus.com/
+            - text: ●
+          - listitem [ref=f4e1192]:
+            - link "Terms" [ref=f4e1193] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/legalterms/
+            - text: ●
+          - listitem [ref=f4e1194]:
+            - link "Privacy" [ref=f4e1195] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/
+            - text: ●
+          - listitem [ref=f4e1196]:
+            - link "Accessibility" [ref=f4e1197] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/l/accessibility/
+            - text: ●
+          - listitem [ref=f4e1198]:
+            - link "Cookies" [ref=f4e1199] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/666792/eventbrite-cookie-policy/
+            - text: ●
+          - listitem [ref=f4e1200]:
+            - link "Manage Cookie Preferences" [ref=f4e1201] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f4e1209]:
+          - generic: Locale
+          - generic [ref=f4e1210]:
+            - generic [ref=f4e1211]: United States
+            - combobox "Locale" [ref=f4e1217] [cursor=pointer]:
+              - option "Argentina"
+              - option "Australia"
+              - option "België"
+              - option "Belgique"
+              - option "Brasil"
+              - option "Canada (EN)"
+              - option "Canada (FR)"
+              - option "Chile"
+              - option "Colombia"
+              - option "Denmark"
+              - option "Deutschland"
+              - option "España"
+              - option "Finland"
+              - option "France"
+              - option "Hong Kong"
+              - option "Ireland"
+              - option "Italia"
+              - option "México"
+              - option "Nederland"
+              - option "New Zealand"
+              - option "Österreich"
+              - option "Perú"
+              - option "Portugal"
+              - option "Schweiz"
+              - option "Singapore"
+              - option "Suisse"
+              - option "Sverige"
+              - option "United Kingdom"
+              - option "United States" [selected]

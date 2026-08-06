@@ -1,0 +1,10 @@
+{
+  "valid": false,
+  "errors": [
+    "References element 'auth_login_email_input' via get_element()/click()/fill() etc., but 'auth_login_email_input' is not a key in element_repository/eventbrite_web_automation_suite.json \u2014 this will raise KeyError at runtime.",
+    "Calls `click_auth_login_submit_button()`, but no page object method or repository entry for 'auth_login_submit_button' exists \u2014 this will raise AttributeError at runtime.",
+    "Calls `fill_auth_login_email_input()`, but no page object method or repository entry for 'auth_login_email_input' exists \u2014 this will raise AttributeError at runtime.",
+    "Calls `fill_auth_login_password_input()`, but no page object method or repository entry for 'auth_login_password_input' exists \u2014 this will raise AttributeError at runtime."
+  ],
+  "warnings": []
+}

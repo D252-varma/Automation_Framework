@@ -1,0 +1,4 @@
+from pages.eventbrite_web_automation_suite_generated import EventbriteWebAutomationSuiteGeneratedPage
+
+class EventbriteWebAutomationSuiteCustomPage(EventbriteWebAutomationSuiteGeneratedPage):
+    pass

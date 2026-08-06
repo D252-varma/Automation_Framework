@@ -1,0 +1,25 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Bad Request Error Response",
+    "description": "Schema for HTTP 400 Bad Request error responses, e.g., invalid quantity.",
+    "type": "object",
+    "properties": {
+        "error_code": {
+            "type": "string",
+            "description": "A specific code identifying the type of error.",
+            "enum": [
+                "QUANTITY_LIMIT_EXCEEDED",
+                "INVALID_QUANTITY",
+                "INSUFFICIENT_AVAILABILITY"
+            ]
+        },
+        "message": {
+            "type": "string",
+            "description": "A human-readable error message."
+        }
+    },
+    "required": [
+        "error_code",
+        "message"
+    ]
+}

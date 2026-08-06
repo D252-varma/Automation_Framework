@@ -1,0 +1,15 @@
+{
+    "type": "object",
+    "title": "CancelBookingRequest",
+    "description": "Schema for canceling an existing ticket booking.",
+    "required": [
+        "booking_id"
+    ],
+    "properties": {
+        "booking_id": {
+            "type": "string",
+            "pattern": "^BK-[A-Z0-9]{4}-[A-Z0-9]{3}$",
+            "description": "Unique identifier for the booking to be cancelled."
+        }
+    }
+}

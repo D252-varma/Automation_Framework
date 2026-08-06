@@ -1,0 +1,43 @@
+{
+    "type": "object",
+    "title": "CheckoutResponse",
+    "description": "Schema for successful payment checkout response.",
+    "required": [
+        "booking_id",
+        "status",
+        "event",
+        "quantity",
+        "total_paid"
+    ],
+    "properties": {
+        "booking_id": {
+            "type": "string",
+            "pattern": "^BK-[A-Z0-9]{4}-[A-Z0-9]{3}$",
+            "description": "Unique identifier for the completed booking."
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "completed",
+                "failed",
+                "pending"
+            ],
+            "description": "Status of the booking."
+        },
+        "event": {
+            "type": "string",
+            "description": "Name of the event booked."
+        },
+        "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Number of tickets booked."
+        },
+        "total_paid": {
+            "type": "number",
+            "format": "float",
+            "minimum": 0,
+            "description": "Total amount paid for the booking."
+        }
+    }
+}

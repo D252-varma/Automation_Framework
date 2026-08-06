@@ -1,0 +1,4 @@
+Case ID,Method,Endpoint,Payload,Expected Status
+TC_API_001,POST,/api/v1/auth/login,"{"email":"user@bookmyshow.com","password":"UserPassword123"}",200
+TC_API_002,POST,/api/v1/seat-lock,"{"showId":"SH-001","seatIds":["A1","A2"]}",201
+TC_API_003,POST,/api/v1/payment,"{"bookingId":"BK-9988-XYZ","paymentMethod":"Visa","amount":300.0}",200

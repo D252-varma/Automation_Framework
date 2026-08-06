@@ -1,0 +1,17 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Book Tickets Request",
+    "description": "Schema for initiating a ticket reservation hold.",
+    "type": "object",
+    "properties": {
+        "quantity": {
+            "type": "integer",
+            "description": "The number of tickets to reserve.",
+            "minimum": 1,
+            "maximum": 5
+        }
+    },
+    "required": [
+        "quantity"
+    ]
+}

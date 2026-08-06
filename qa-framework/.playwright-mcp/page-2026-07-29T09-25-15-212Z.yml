@@ -1,0 +1,381 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - banner "Desktop Site header" [ref=f8e4]:
+      - generic [ref=f8e5]:
+        - link "Eventbrite Homepage" [ref=f8e6] [cursor=pointer]:
+          - /url: /
+        - link "MLP Homepage" [ref=f8e9] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/overview/
+          - img "MLP Logo" [ref=f8e10]
+      - navigation "Main navigation" [ref=f8e11]:
+        - list [ref=f8e12]:
+          - listitem [ref=f8e13]:
+            - button "Features" [ref=f8e14]
+          - listitem [ref=f8e15]:
+            - button "Event Types" [ref=f8e16]
+          - listitem [ref=f8e17]:
+            - button "Resources" [ref=f8e18]
+          - listitem [ref=f8e19]:
+            - link "Pricing" [ref=f8e20] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+      - generic [ref=f8e22]:
+        - link "Contact Sales" [ref=f8e23] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - link "Get Started" [ref=f8e24] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+    - main [ref=f8e25]:
+      - generic [ref=f8e26]:
+        - navigation "Breadcrumb navigation" [ref=f8e27]:
+          - list [ref=f8e28]:
+            - listitem [ref=f8e29]:
+              - link "Home" [ref=f8e30] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/
+            - listitem [ref=f8e34]:
+              - link "Create Events" [ref=f8e35] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f8e39]:
+              - link "Eventbrite Ads" [ref=f8e40] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/eventbrite-ads/
+        - generic [ref=f8e42]:
+          - generic [ref=f8e43]:
+            - generic [ref=f8e44]:
+              - heading "Reach new audiences with Eventbrite Ads" [level=1] [ref=f8e45]
+              - paragraph [ref=f8e47]: Boost your visibility across Eventbrite and attract more people to your event.
+            - generic [ref=f8e49]:
+              - link "Get started" [ref=f8e50] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizations/marketing/eventbrite-ads
+              - link "Contact Sales" [ref=f8e51] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+          - img "Eventbrite Ads - Hero" [ref=f8e53]
+      - generic [ref=f8e55]:
+        - generic [ref=f8e57]:
+          - heading "Show up where it matters" [level=2] [ref=f8e58]
+          - paragraph [ref=f8e60]: Your ads appear across Eventbrite’s most visible placements — in search results, category pages, the homepage, the app, and beyond — reaching people already looking for events like yours. On average, events promoted with Eventbrite Ads sell 4× more tickets than those that aren’t.¹
+        - img "Maximize visibility" [ref=f8e62]
+      - generic [ref=f8e64]:
+        - generic [ref=f8e66]:
+          - heading "Choose your ad objective" [level=2] [ref=f8e67]
+          - paragraph [ref=f8e69]: Select the goal that fits your needs and we’ll automatically optimize your campaign to deliver the best results for your event.
+        - generic [ref=f8e70]:
+          - img "Choose ad objective" [ref=f8e72]
+          - generic [ref=f8e73]:
+            - generic [ref=f8e74]:
+              - generic [ref=f8e75]:
+                - heading "Increase awareness" [level=3] [ref=f8e76]
+                - paragraph [ref=f8e78]: Reach more people with up to 9× more impressions compared to non-promoted events.²
+              - separator [ref=f8e79]
+            - generic [ref=f8e80]:
+              - generic [ref=f8e81]:
+                - heading "Drive traffic" [level=3] [ref=f8e82]
+                - paragraph [ref=f8e84]: Get more people to click on your event. In fact, Eventbrite Ads campaigns see 30% higher CTR than Facebook Ads.³
+              - separator [ref=f8e85]
+            - generic [ref=f8e87]:
+              - heading "Boost attendance (Beta)" [level=3] [ref=f8e88]
+              - paragraph [ref=f8e90]: Drive more attendance by optimizing delivery to people most likely to register. Currently available for Free events within 30 days of their start date. Paid events coming soon.
+      - generic [ref=f8e92]:
+        - generic [ref=f8e93]:
+          - generic [ref=f8e94]:
+            - heading "Strengthen your ad with your listing" [level=2] [ref=f8e95]
+            - paragraph [ref=f8e97]: Your ad’s performance starts with your event listing. Eventbrite Ads pulls in your event’s title, image, video, and description — so a strong listing helps you stand out and drive more engagement.
+          - link "Read our full guide for more tips" [ref=f8e100] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/eventbrite-listing-marketing-tools-tips/
+        - generic [ref=f8e101]:
+          - img "Strengthen your ad" [ref=f8e103]
+          - generic [ref=f8e104]:
+            - generic [ref=f8e105]:
+              - generic [ref=f8e106]:
+                - heading "1. Use a clear, engaging title" [level=3] [ref=f8e107]
+                - paragraph [ref=f8e109]: Highlight what your event is and who it’s for — keep it short and searchable.
+              - separator [ref=f8e110]
+            - generic [ref=f8e111]:
+              - generic [ref=f8e112]:
+                - heading "2. Add a standout image" [level=3] [ref=f8e113]
+                - paragraph [ref=f8e115]: Choose a bright, high-quality photo that captures the spirit of your event. Avoid stock photography.
+              - separator [ref=f8e116]
+            - generic [ref=f8e118]:
+              - heading "3. Write a detailed description" [level=3] [ref=f8e119]
+              - paragraph [ref=f8e121]: Share what makes your event special and include key details, such as who should attend, what the event is about, where it’s located, when it’s happening, and why people should attend.
+      - generic [ref=f8e123]:
+        - generic [ref=f8e125]:
+          - heading "Discover Eventbrite Ads" [level=2] [ref=f8e126]
+          - paragraph [ref=f8e128]: Our simple, easy-to-use ad platform is designed to help your event reach more people on Eventbrite.
+        - iframe [ref=f8e130]
+      - generic [ref=f8e132]:
+        - generic [ref=f8e133]:
+          - generic [ref=f8e134]:
+            - heading "Aykut Events Reaches New Audiences After Using Eventbrite Ads, With 488% ROAS" [level=2] [ref=f8e135]
+            - paragraph [ref=f8e137]: Aykut Akcaoglu, DJ and Aykut Events Founder
+          - link "Read the Aykut Events case study" [ref=f8e140] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/blog/aykut-events/
+        - img "Aykut Events" [ref=f8e142]
+      - generic [ref=f8e144]:
+        - generic [ref=f8e145]:
+          - generic [ref=f8e146]:
+            - heading "Start advertising with ease" [level=2] [ref=f8e147]
+            - paragraph [ref=f8e149]: Launch your campaign in just a few clicks. Setup is fast, simple, and fully integrated with your event.
+          - link "Get started" [ref=f8e152] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/organizations/marketing/eventbrite-ads
+        - generic [ref=f8e153]:
+          - generic [ref=f8e154]:
+            - img "Select" [ref=f8e156]
+            - generic [ref=f8e158]:
+              - generic [ref=f8e159]: "1"
+              - heading "Choose your event" [level=3] [ref=f8e160]
+              - paragraph [ref=f8e161]: Pick the event or series you want to promote on Eventbrite.
+          - generic [ref=f8e162]:
+            - img "Target" [ref=f8e164]
+            - generic [ref=f8e166]:
+              - generic [ref=f8e167]: "2"
+              - heading "Set your goal" [level=3] [ref=f8e168]
+              - paragraph [ref=f8e169]: Select your ad objective — awareness, traffic, or attendance (beta) — and we’ll optimize your campaign for the best performance.
+          - generic [ref=f8e170]:
+            - img "Launch" [ref=f8e172]
+            - generic [ref=f8e174]:
+              - generic [ref=f8e175]: "3"
+              - heading "Launch" [level=3] [ref=f8e176]
+              - paragraph [ref=f8e177]: Choose your budget and duration, then publish your campaign. We’ll handle placement and delivery across Eventbrite and show your results in real-time on your dashboard.
+      - generic [ref=f8e179]:
+        - heading "Frequently Asked Questions" [level=2] [ref=f8e182]
+        - generic [ref=f8e183]:
+          - button [ref=f8e186]:
+            - separator [ref=f8e191]
+          - button [ref=f8e194]:
+            - separator [ref=f8e199]
+          - button [ref=f8e202]:
+            - separator [ref=f8e207]
+      - generic [ref=f8e209]:
+        - generic [ref=f8e210]:
+          - generic [ref=f8e211]:
+            - heading "Grow eventfully" [level=2] [ref=f8e212]
+            - paragraph [ref=f8e214]: Explore all the built-in tools and technology you need to start, run, and grow your business with events.
+          - generic [ref=f8e216]:
+            - link "Get started" [ref=f8e217] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizations/marketing/eventbrite-ads
+            - link "Contact Sales" [ref=f8e218] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - img "Grow eventfully" [ref=f8e220]
+      - generic [ref=f8e222]:
+        - paragraph [ref=f8e223]: ¹ EB data FY 2024. Compares average performance of events promoted with Eventbrite Ads versus those that were not.
+        - paragraph [ref=f8e224]: ² EB data FY 2024. Compares average performance of events promoted with Eventbrite Ads versus those that were not.
+        - paragraph [ref=f8e225]:
+          - text: "³ Source:"
+          - link "Wordstream" [ref=f8e226] [cursor=pointer]:
+            - /url: https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks
+          - text: . Based on creators who used Eventbrite Ads to promote their events from 9/1/22 to 10/23/23.
+    - contentinfo [ref=f8e227]:
+      - generic [ref=f8e228]:
+        - generic [ref=f8e229]:
+          - generic [ref=f8e230]:
+            - generic [ref=f8e231]:
+              - paragraph [ref=f8e232]: Event Creation
+              - list [ref=f8e233]:
+                - listitem [ref=f8e234]:
+                  - link "Sell Tickets Online" [ref=f8e235] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+                - listitem [ref=f8e236]:
+                  - link "Event Registration Software" [ref=f8e237] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/registration-online/
+                - listitem [ref=f8e238]:
+                  - link "Event Payment System" [ref=f8e239] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/event-payment/
+                - listitem [ref=f8e240]:
+                  - link "Reserved Seating Ticketing" [ref=f8e241] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/reserved-seating/
+                - listitem [ref=f8e242]:
+                  - link "Timed Entry Ticketing" [ref=f8e243] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/timed-entry/
+            - generic [ref=f8e244]:
+              - paragraph [ref=f8e245]: Event Promotion
+              - list [ref=f8e246]:
+                - listitem [ref=f8e247]:
+                  - link "Eventbrite Ads" [ref=f8e248] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/eventbrite-ads/
+                - listitem [ref=f8e249]:
+                  - link "Email Marketing For Events" [ref=f8e250] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/email-marketing/
+                - listitem [ref=f8e251]:
+                  - link "TikTok Promotion" [ref=f8e252] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/tiktok/
+            - generic [ref=f8e253]:
+              - paragraph [ref=f8e254]: Event Hosting
+              - list [ref=f8e255]:
+                - listitem [ref=f8e256]:
+                  - link "Eventbrite Check-In App" [ref=f8e257] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+                - listitem [ref=f8e258]:
+                  - link "Contactless Payments" [ref=f8e259] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/tap-to-pay/
+            - generic [ref=f8e260]:
+              - paragraph [ref=f8e261]: All Features
+              - list [ref=f8e262]:
+                - listitem [ref=f8e263]:
+                  - link "All Eventbrite Features" [ref=f8e264] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/all-features/
+            - generic [ref=f8e265]:
+              - paragraph [ref=f8e266]: By Industry
+              - list [ref=f8e267]:
+                - listitem [ref=f8e268]:
+                  - link "Sell Music Tickets" [ref=f8e269] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/music/
+                - listitem [ref=f8e270]:
+                  - link "Nightclub Management Software" [ref=f8e271] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/nightlife-events-management-software/
+                - listitem [ref=f8e272]:
+                  - link "Food & Drink Event Ticketing" [ref=f8e273] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/food-drink-event-ticketing/
+                - listitem [ref=f8e274]:
+                  - link "Performing Arts Ticketing Software" [ref=f8e275] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+                - listitem [ref=f8e276]:
+                  - link "Corporate Ticketing" [ref=f8e277] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/eventbrite-for-business/
+            - generic [ref=f8e278]:
+              - paragraph [ref=f8e279]: By Use Case
+              - list [ref=f8e280]:
+                - listitem [ref=f8e281]:
+                  - link "Sell Concert Tickets Online" [ref=f8e282] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+                - listitem [ref=f8e283]:
+                  - link "Sell Music Festival Tickets" [ref=f8e284] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/music-festivals/
+                - listitem [ref=f8e285]:
+                  - link "Nonprofit Event Registration" [ref=f8e286] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/npo/
+                - listitem [ref=f8e287]:
+                  - link "Party Ticketing Software" [ref=f8e288] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/plan-a-party/
+            - generic [ref=f8e289]:
+              - paragraph [ref=f8e290]: By Seasonal Moments
+              - list [ref=f8e291]:
+                - listitem [ref=f8e292]:
+                  - link "Halloween Party Planning" [ref=f8e293] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+                - listitem [ref=f8e294]:
+                  - link "St. Patrick's Day Party Planning" [ref=f8e295] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/st-patricks-day/
+                - listitem [ref=f8e296]:
+                  - link "Christmas Party Planning" [ref=f8e297] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/christmas-party/
+                - listitem [ref=f8e298]:
+                  - link "Valentine's Party Planning" [ref=f8e299] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/valentines-day/
+            - generic [ref=f8e300]:
+              - paragraph [ref=f8e301]: Learn
+              - list [ref=f8e302]:
+                - listitem [ref=f8e303]:
+                  - link "Blog" [ref=f8e304] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/
+                - listitem [ref=f8e305]:
+                  - link "Resources for Event Organizers" [ref=f8e306] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/resources/
+                - listitem [ref=f8e307]:
+                  - link "How to Use Eventbrite" [ref=f8e308] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/hub/learn/how-to-use-eventbrite/
+                - listitem [ref=f8e309]:
+                  - link "App Marketplace" [ref=f8e310] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/apps/
+            - generic [ref=f8e311]:
+              - paragraph [ref=f8e312]: Connect
+              - list [ref=f8e313]:
+                - listitem [ref=f8e314]:
+                  - link "Community" [ref=f8e315] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/category/community/
+                - listitem [ref=f8e316]:
+                  - link "Webinars" [ref=f8e317] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/o/eventbrite-webinars-30396073460
+                - listitem [ref=f8e318]:
+                  - link "Developers" [ref=f8e319] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/platform/
+            - generic [ref=f8e320]:
+              - paragraph [ref=f8e321]: Help & Support
+              - list [ref=f8e322]:
+                - listitem [ref=f8e323]:
+                  - link "Help" [ref=f8e324] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/help/en-us/
+                - listitem [ref=f8e325]:
+                  - link "Contact Support" [ref=f8e326] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/help/en-us/contact-us/
+          - generic [ref=f8e327]:
+            - generic [ref=f8e328]:
+              - link "Get Started" [ref=f8e329] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+              - link "Contact Sales" [ref=f8e330] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - generic [ref=f8e331]:
+              - link [ref=f8e332] [cursor=pointer]:
+                - /url: https://www.facebook.com/eventbrite
+                - generic [ref=f8e333]:
+                  - img "https://www.facebook.com/eventbrite"
+              - link [ref=f8e334] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+                - generic [ref=f8e335]:
+                  - img "https://www.x.com/eventbritehelp"
+              - link [ref=f8e336] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+                - generic [ref=f8e337]:
+                  - img "https://www.instagram.com/eventbrite"
+              - link [ref=f8e338] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+                - generic [ref=f8e339]:
+                  - img "https://www.linkedin.com/company/eventbrite"
+              - link [ref=f8e340] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+                - generic [ref=f8e341]:
+                  - img "https://www.tiktok.com/@eventbrite"
+        - separator [ref=f8e342]
+        - generic [ref=f8e343]:
+          - generic [ref=f8e344]:
+            - list [ref=f8e345]:
+              - listitem [ref=f8e346]:
+                - link "Status" [ref=f8e347] [cursor=pointer]:
+                  - /url: https://www.eventbritestatus.com/
+              - listitem [ref=f8e348]:
+                - link "Terms" [ref=f8e349] [cursor=pointer]:
+                  - /url: /l/legalterms/
+              - listitem [ref=f8e350]:
+                - link "Privacy" [ref=f8e351] [cursor=pointer]:
+                  - /url: /help/en-us/articles/460838/eventbrite-privacy-policy/
+              - listitem [ref=f8e352]:
+                - link "Accessibility" [ref=f8e353] [cursor=pointer]:
+                  - /url: /l/accessibility/
+              - listitem [ref=f8e354]:
+                - link "Cookies" [ref=f8e355] [cursor=pointer]:
+                  - /url: /help/en-us/articles/666792/eventbrite-cookie-policy/
+              - listitem [ref=f8e356]:
+                - link "Manage Cookie Preferences" [ref=f8e357] [cursor=pointer]:
+                  - /url: ""
+              - listitem [ref=f8e358]:
+                - link "Do Not Sell or Share My Personal Information" [ref=f8e359] [cursor=pointer]:
+                  - /url: ""
+            - generic [ref=f8e360]: © 2026 Eventbrite
+          - combobox "Select country or region" [ref=f8e376]:
+            - option "Argentina"
+            - option "Australia"
+            - option "België"
+            - option "Belgique"
+            - option "Brasil"
+            - option "Canada (EN)"
+            - option "Canada (FR)"
+            - option "Chile"
+            - option "Colombia"
+            - option "Denmark"
+            - option "Deutschland"
+            - option "España"
+            - option "Finland"
+            - option "France"
+            - option "Hong Kong"
+            - option "Ireland"
+            - option "Italia"
+            - option "México"
+            - option "Nederland"
+            - option "New Zealand"
+            - option "Österreich"
+            - option "Perú"
+            - option "Portugal"
+            - option "Schweiz"
+            - option "Singapore"
+            - option "Suisse"
+            - option "Sverige"
+            - option "United Kingdom"
+            - option "United States" [selected]
+  - alert [ref=f8e377]

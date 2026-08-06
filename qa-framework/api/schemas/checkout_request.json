@@ -1,0 +1,31 @@
+{
+    "type": "object",
+    "title": "CheckoutPaymentRequest",
+    "description": "Schema for completing payment for a ticket hold.",
+    "required": [
+        "hold_id",
+        "payment_method",
+        "payment_token"
+    ],
+    "properties": {
+        "hold_id": {
+            "type": "string",
+            "pattern": "^HLD-[A-Z0-9]{4}-[A-Z0-9]{4}$",
+            "description": "Unique identifier for the ticket hold."
+        },
+        "payment_method": {
+            "type": "string",
+            "enum": [
+                "Visa",
+                "Mastercard",
+                "Amex",
+                "PayPal"
+            ],
+            "description": "Payment method used (e.g., Visa).\n      "
+        },
+        "payment_token": {
+            "type": "string",
+            "description": "Token representing the payment details, from a payment gateway."
+        }
+    }
+}

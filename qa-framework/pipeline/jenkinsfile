@@ -1,0 +1,54 @@
+pipeline {
+    agent any
+
+    parameters {
+        choice(name: 'ENVIRONMENT', choices: ['qa', 'uat', 'prod'], description: 'Environment to run tests against')
+    }
+
+    environment {
+        PLAYWRIGHT_BROWSERS_PATH = "${WORKSPACE}/.playwright-browsers"
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                sh '''
+                    python3 -m venv .venv
+                    . .venv/bin/activate
+                    pip install --upgrade pip
+                    pip install -r qa-framework/requirements.txt
+                    playwright install --with-deps
+                '''
+            }
+        }
+
+        stage('Execute Tests') {
+            steps {
+                sh """
+                    . .venv/bin/activate
+                    cd qa-framework
+                    python -m pytest --env=${params.ENVIRONMENT} --alluredir=reports/allure-results
+                """
+            }
+        }
+    }
+
+    post {
+        always {
+            script {
+                // Generate and publish Allure report
+                allure includeProperties: false, jdk: '', results: [[path: 'qa-framework/reports/allure-results']]
+            }
+        }
+        failure {
+            // Archive screenshots, videos, and traces
+            archiveArtifacts artifacts: 'qa-framework/artifacts/**', allowEmptyArchive: true
+        }
+    }
+}

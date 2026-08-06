@@ -1,0 +1,7 @@
+users:
+  - username: "test.user+admin@example.com"
+    password: "TestPass@0987"
+    role: "admin"
+  - username: "test.user+guest@example.com"
+    password: "TestPass@0987"
+    role: "guest"

@@ -1,0 +1,18 @@
+[     345ms] [LOG] Regime detected is gdpr, loading transcend @ :3
+[    3042ms] [ERROR] Failed to load resource: net::ERR_ADDRESS_INVALID @ https://bzr.openai.com/v1/sdk/events?pid=P9iBCnQySRfyj1qFkATrzs&st=oaiq-web&sv=0.1.18&t=1785318325994&ec=2:0
+[    3421ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://images.ctfassets.net/cocwkk0wzcrd/5ZfWGLWrNbgZ4tO6gJtNG2/3819d2d0ecab7a0fc33c96c381fdd5ac/Performing_arts_-_Performing_arts_ticketing_software_to_delight_your_audience_-_Hero_CTA_-_1068px_%C3%83__1068.png?w=648&fm=webp&fit=scale:0
+[    3421ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://images.ctfassets.net/cocwkk0wzcrd/4Ojp2xFOJsxC1TCmZFwfhf/3dac4af65cb1e5458009ab5c185e614c/Performing_Arts_-_Reach_the_right_crowd_-_Resource_module_-_1660px_%C3%83__1660px.png?w=514&fm=webp&fit=fill:0
+[    3423ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ https://cdntranscend.eventbrite.com/cm/f2747157-cf59-4ef1-8703-018defe51764/cm.css:0
+[    3439ms] [LOG] Sync done via valkriye: Show banner @ :10
+[    3621ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://js.zi-scripts.com/unified/v1/master/getSubscriptions:0
+[    4005ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://js.zi-scripts.com/unified/v1/master/logError:0
+[    4012ms] Uncaught (in promise) TypeError: Failed to fetch
+    at p (https://cdntranscend.eventbrite.com/cm/f2747157-cf59-4ef1-8703-018defe51764/airgap.js:6:4930)
+    at d (https://cdntranscend.eventbrite.com/cm/f2747157-cf59-4ef1-8703-018defe51764/airgap.js:6:5217)
+    at e.<computed> (https://cdntranscend.eventbrite.com/cm/f2747157-cf59-4ef1-8703-018defe51764/airgap.js:6:5241)
+[    4015ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/7ecy9q0Yv0NplEFc7WDnJ8/fe61f84455c4067b46357c690657b610/Tap_to_Pay_-_Image_3__3-_reporting.png?w=363&fm=webp&fit=fill:0
+[    4023ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/4isfjJ1yjnyJ995ogJqgl9/0f1421e0bba80cab8fee6171ec2cfdd1/Check-in_app_-_The_tools_you_need_to_host_events_with_ease_-_Product_Highlight_Module_-_454px_%C3%83__454px-2.png?w=363&fm=webp&fit=fill:0
+[    4023ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/2eoIQpTt8V8gTSPZXBl4t3/502a3e34368018ce03b1947c389b2398/Contact-sales_Get-paid-hd.jpg?w=514&fm=webp&fit=fill:0
+[    4023ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/5jB9oddMORZKnsPVHoETx6/3fa16714c35bac0ab4446cc934cf7810/a--creator-home__event-hosting-03.jpg?w=363&fm=webp&fit=fill:0
+[    4082ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://images.ctfassets.net/cocwkk0wzcrd/3BP8SKqqP9WN5o8rj4eisF/7d0e57272cb4fc7be14e384927700109/Performing_arts_-_Let_your_performing_arts_event_steal_the_show_-_Standard_CTA_-_1068px_%C3%83__1068px.png?w=648&fm=webp&fit=fill:0
+[    6599ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://dataplane.rum.us-east-1.amazonaws.com/appmonitors/1b530b33-016e-4f67-b830-94670ff65ac2:0

@@ -1,0 +1,29 @@
+# Ignore heavy directories
+.venv/
+venv/
+node_modules/
+.git/
+.github/
+
+# Ignore test results and logs
+reports/
+logs/
+artifacts/
+execution/
+.pytest_cache/
+.state/
+__pycache__/
+
+# Ignore media files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webm
+*.mp4
+*.zip
+*.tar.gz
+
+# Ignore system files
+.DS_Store
+Thumbs.db

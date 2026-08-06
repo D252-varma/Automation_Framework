@@ -1,0 +1,18 @@
+{
+    "event_id": {
+        "type": "str",
+        "required": true
+    },
+    "event_name": {
+        "type": "str",
+        "required": true
+    },
+    "date": {
+        "type": "str",
+        "required": true
+    },
+    "time": {
+        "type": "str",
+        "required": true
+    }
+}

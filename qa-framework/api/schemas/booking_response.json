@@ -1,0 +1,10 @@
+{
+    "booking_id": {
+        "type": "str",
+        "required": true
+    },
+    "status": {
+        "type": "str",
+        "required": true
+    }
+}

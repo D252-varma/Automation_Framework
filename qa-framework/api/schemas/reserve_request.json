@@ -1,0 +1,33 @@
+{
+    "type": "object",
+    "title": "ReserveTicketRequest",
+    "description": "Schema for reserving tickets for an event.",
+    "required": [
+        "event_id",
+        "date",
+        "time",
+        "quantity"
+    ],
+    "properties": {
+        "event_id": {
+            "type": "string",
+            "pattern": "^EVT-[A-Z0-9]{6}-[0-9]{4}$",
+            "description": "Unique identifier for the event."
+        },
+        "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date of the event in YYYY-MM-DD format."
+        },
+        "time": {
+            "type": "string",
+            "format": "time",
+            "description": "Time of the event in HH:MM format."
+        },
+        "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Number of tickets to reserve."
+        }
+    }
+}

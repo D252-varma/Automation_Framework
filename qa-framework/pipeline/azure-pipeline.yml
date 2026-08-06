@@ -1,0 +1,74 @@
+trigger:
+  - main
+  - master
+
+pr:
+  - main
+  - master
+
+schedules:
+  - cron: "0 2 * * *"
+    displayName: Nightly Regression Run
+    branches:
+      include:
+        - main
+
+parameters:
+  - name: environment
+    displayName: Target Environment
+    type: string
+    default: qa
+    values:
+      - qa
+      - uat
+      - prod
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  pythonVersion: '3.11'
+
+steps:
+  - task: UsePythonVersion@0
+    inputs:
+      versionSpec: '$(pythonVersion)'
+    displayName: 'Use Python $(pythonVersion)'
+
+  - script: |
+      python -m pip install --upgrade pip
+      pip install -r qa-framework/requirements.txt
+    displayName: 'Install Dependencies'
+
+  - script: |
+      npx playwright install --with-deps
+    displayName: 'Install Playwright Browsers'
+
+  - script: |
+      cd qa-framework
+      python -m pytest --env=${{ parameters.environment }} --alluredir=reports/allure-results
+    displayName: 'Execute Pytest Suite'
+    env:
+      EXECUTION_ENV: ${{ parameters.environment }}
+
+  - task: PublishPipelineArtifact@1
+    condition: failed()
+    inputs:
+      targetPath: '$(System.DefaultWorkingDirectory)/qa-framework/artifacts'
+      artifact: 'execution-failure-evidence'
+      publishLocation: 'pipeline'
+    displayName: 'Publish Failure Artifacts (Screenshots, Videos, Traces)'
+
+  - script: |
+      npm install -g allure-commandline
+      allure generate $(System.DefaultWorkingDirectory)/qa-framework/reports/allure-results --clean -o $(System.DefaultWorkingDirectory)/qa-framework/reports/allure-report
+    condition: always()
+    displayName: 'Generate Allure Report HTML'
+
+  - task: PublishPipelineArtifact@1
+    condition: always()
+    inputs:
+      targetPath: '$(System.DefaultWorkingDirectory)/qa-framework/reports/allure-report'
+      artifact: 'allure-report-html'
+      publishLocation: 'pipeline'
+    displayName: 'Publish Allure Report Artifact'

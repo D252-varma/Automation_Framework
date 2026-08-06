@@ -1,0 +1,6 @@
+[    1360ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.eventbrite.com/organizer/event-type/host-retail-events/:0
+[    1394ms] [LOG] Regime detected is gdpr, loading transcend via core @ https://www.eventbrite.com/organizer/event-type/host-retail-events/:245
+[    1438ms] TypeError: Sentry.Integrations.ExtraErrorData is not a constructor
+    at initErrorLogging (https://www.eventbrite.com/organizer/event-type/host-retail-events/:1299:17)
+    at HTMLScriptElement.onload (https://www.eventbrite.com/organizer/event-type/host-retail-events/:1330:2)
+[    2103ms] [LOG] Sync done: Show banner @ https://www.eventbrite.com/organizer/event-type/host-retail-events/:253

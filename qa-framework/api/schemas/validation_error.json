@@ -1,0 +1,58 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Validation Error Response",
+    "description": "Schema for a validation error response, extending the generic error schema with specific details.",
+    "type": "object",
+    "allOf": [
+        {
+            "$ref": "#/definitions/GenericError"
+        }
+    ],
+    "properties": {
+        "details": {
+            "type": "array",
+            "description": "An array of specific validation error details.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "field": {
+                        "type": "string",
+                        "description": "The name of the field that failed validation."
+                    },
+                    "error": {
+                        "type": "string",
+                        "description": "The specific validation error message for the field."
+                    }
+                },
+                "required": [
+                    "field",
+                    "error"
+                ]
+            }
+        }
+    },
+    "required": [
+        "errorCode",
+        "message",
+        "details"
+    ],
+    "definitions": {
+        "GenericError": {
+            "type": "object",
+            "properties": {
+                "errorCode": {
+                    "type": "string",
+                    "description": "A unique code identifying the type of error."
+                },
+                "message": {
+                    "type": "string",
+                    "description": "A human-readable error message."
+                }
+            },
+            "required": [
+                "errorCode",
+                "message"
+            ]
+        }
+    }
+}

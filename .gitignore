@@ -1,0 +1,46 @@
+# Caches and temporary directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.state/
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Project generated artifacts
+artifacts/
+execution/
+reports/
+logs/
+Web_context_files/
+element_repository/
+pages/*_generated.py
+tests/ui/test_*.py
+tests/api/test_*.py
+tests/performance/test_*.py
+
+# Environment/credentials files
+.env
+.env.*
+*.local
+qa-framework/.env
+
+# Saved browser session state (cookies/localStorage) — see core/session_manager.py
+.auth/
+qa-framework/.auth/
+
+# Persistent browser profile (cookies/localStorage/IndexedDB/disk cache) — see
+# browser_profile.persistent in core/browser_manager.py
+.browser_profile/
+qa-framework/.browser_profile/
+
+# Per-website browser profiles captured by Stage 2's environment fallback workflow — see
+# core/browser_profile_manager.py / core/environment_fallback_manager.py
+.browser_profiles/
+qa-framework/.browser_profiles/

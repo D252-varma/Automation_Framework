@@ -1,0 +1,405 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - banner "Desktop Site header" [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - link "Eventbrite Homepage" [ref=f10e6] [cursor=pointer]:
+          - /url: /
+        - link "MLP Homepage" [ref=f10e9] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/overview/
+          - img "MLP Logo" [ref=f10e10]
+      - navigation "Main navigation" [ref=f10e11]:
+        - list [ref=f10e12]:
+          - listitem [ref=f10e13]:
+            - button "Features" [ref=f10e14]
+          - listitem [ref=f10e15]:
+            - button "Event Types" [ref=f10e16]
+          - listitem [ref=f10e17]:
+            - button "Resources" [ref=f10e18]
+          - listitem [ref=f10e19]:
+            - link "Pricing" [ref=f10e20] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/pricing/
+      - generic [ref=f10e22]:
+        - link "Contact Sales" [ref=f10e23] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - link "Get Started" [ref=f10e24] [cursor=pointer]:
+          - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+    - main [ref=f10e25]:
+      - generic [ref=f10e26]:
+        - navigation "Breadcrumb navigation" [ref=f10e27]:
+          - list [ref=f10e28]:
+            - listitem [ref=f10e29]:
+              - link "Home" [ref=f10e30] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/
+            - listitem [ref=f10e34]:
+              - link "Create Events" [ref=f10e35] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/overview/
+            - listitem [ref=f10e39]:
+              - link "Event Payment System" [ref=f10e40] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/features/event-payment/
+        - generic [ref=f10e42]:
+          - generic [ref=f10e43]:
+            - generic [ref=f10e44]:
+              - heading "The best event payment processing system" [level=1] [ref=f10e45]
+              - paragraph [ref=f10e47]: Take the guesswork out of accepting payments and receiving payouts with tools available for all organizers.
+            - generic [ref=f10e49]:
+              - link "Get started for free" [ref=f10e50] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+              - link "Contact Sales" [ref=f10e51] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+          - img "Event payment" [ref=f10e53]
+      - generic [ref=f10e55]:
+        - generic [ref=f10e56]:
+          - heading "Event payments made simple" [level=2] [ref=f10e58]
+          - link "Create your event" [ref=f10e61] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+        - generic [ref=f10e62]:
+          - img "Event payments made simple" [ref=f10e64]
+          - generic [ref=f10e65]:
+            - generic [ref=f10e66]:
+              - generic [ref=f10e67]:
+                - heading "Eventbrite payment processing" [level=3] [ref=f10e68]
+                - paragraph [ref=f10e70]: Accept payments for your events both online and in-person in a few clicks with Eventbrite Payment Processing.
+              - separator [ref=f10e71]
+            - generic [ref=f10e72]:
+              - generic [ref=f10e73]:
+                - heading "Flexible payment methods" [level=3] [ref=f10e74]
+                - paragraph [ref=f10e76]: Boost your ticket sales by enabling popular payment methods like Apple Pay and Google for a faster and easier checkout experience both online and at-the-door.
+              - separator [ref=f10e77]
+            - generic [ref=f10e79]:
+              - heading "Eventbrite Organizer App" [level=3] [ref=f10e80]
+              - paragraph [ref=f10e82]: Maximize your revenue with more ways to sell tickets, accepting payments with Tap to Pay, registrations, and merchandise on-site.
+      - generic [ref=f10e84]:
+        - generic [ref=f10e85]:
+          - generic [ref=f10e86]:
+            - heading "Manage your ticket revenue and event payouts in one place" [level=2] [ref=f10e87]
+            - paragraph [ref=f10e89]: Streamline your operations with powerful financial tools and insights to grow your business and save more time.
+          - link "Grow your events" [ref=f10e92] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+        - generic [ref=f10e93]:
+          - img "Manage your ticket revenue" [ref=f10e95]
+          - generic [ref=f10e96]:
+            - generic [ref=f10e97]:
+              - generic [ref=f10e98]:
+                - heading "Flexible payout options" [level=3] [ref=f10e99]
+                - paragraph [ref=f10e101]: You decide when you get your payouts, with Instant Payouts have funds deposited into your account in minutes, or have your payouts scheduled.
+              - separator [ref=f10e102]
+            - generic [ref=f10e103]:
+              - generic [ref=f10e104]:
+                - heading "Sales reports and insights" [level=3] [ref=f10e105]
+                - paragraph [ref=f10e107]: Get real-time access to detailed sales reports, fees, charges, credits, and past payout information to help you understand your ticketing revenue.
+              - separator [ref=f10e108]
+            - generic [ref=f10e110]:
+              - heading "Automated refunds" [level=3] [ref=f10e111]
+              - paragraph [ref=f10e113]: With Eventbrite Payment Processing, customize a refund policy that best suits your events and manage refunds with no hassle.
+      - generic [ref=f10e115]:
+        - generic [ref=f10e116]:
+          - heading "Secure payment processing you can count on" [level=2] [ref=f10e118]
+          - link "Engage your community" [ref=f10e121] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create
+        - generic [ref=f10e122]:
+          - img "Secure payment processing" [ref=f10e124]
+          - generic [ref=f10e125]:
+            - generic [ref=f10e126]:
+              - generic [ref=f10e127]:
+                - heading "Security you can count on" [level=3] [ref=f10e128]
+                - paragraph [ref=f10e130]: PCI-compliant, so you know you’re secure with the highest data security standards for all payments and transactions.
+              - separator [ref=f10e131]
+            - generic [ref=f10e133]:
+              - heading "No hidden fees, ever" [level=3] [ref=f10e134]
+              - paragraph [ref=f10e136]: All fees are collected automatically, so you don't have to worry about monthly or annual invoices. You can choose to absorb or pass on all fees to ticket buyers. Service fees vary per package, country, and currency.
+      - generic [ref=f10e138]:
+        - heading "Best practices for collecting event ticket payments" [level=2] [ref=f10e141]
+        - generic [ref=f10e142]:
+          - generic [ref=f10e144]:
+            - generic [ref=f10e145]:
+              - heading "Full-service payment processing for your events" [level=3] [ref=f10e146]
+              - paragraph [ref=f10e147]: Easily manage your event payments, improve sales by up to 20%, and get access to exclusive benefits with Eventbrite Payment Processing.
+            - link "See payment processing" [ref=f10e148] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=fM8b3ZO6ptc
+          - generic [ref=f10e150]:
+            - generic [ref=f10e151]:
+              - heading "Discover Instant Payouts and Tap to Pay" [level=3] [ref=f10e152]
+              - paragraph [ref=f10e153]: Eventbrite introduces a transformative duo aimed at providing event organizers with enhanced financial flexibility and operational efficiency.
+            - link "Explore payment tools" [ref=f10e154] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/blog/press/newsroom/eventbrite-introduces-instant-payouts-and-tap-to-pay-a-transformative-duo-that-delivers-a-win-win-experience-for-event-creators-and-attendees/
+          - generic [ref=f10e156]:
+            - generic [ref=f10e157]:
+              - heading "See Eventbrite in action" [level=3] [ref=f10e158]
+              - paragraph [ref=f10e159]: Check out all the ways we’re making it easier for you to create, promote, manage, and do more with your events — from event creation to event marketing.
+            - link "Watch demo videos" [ref=f10e160] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/hub/learn/how-to-use-eventbrite/
+          - generic [ref=f10e162]:
+            - generic [ref=f10e163]:
+              - heading "Getting started with Eventbrite Payment Processing" [level=3] [ref=f10e164]
+              - paragraph [ref=f10e165]: If you're hosting a paid event, Eventbrite Payment Processing is the easiest method for accepting payments online.
+            - link "Get started now" [ref=f10e166] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/help/en-us/articles/426093/getting-started-with-eventbrite-payment-processing/
+      - generic [ref=f10e168]:
+        - generic [ref=f10e169]:
+          - generic [ref=f10e170]:
+            - heading "Publish your events for free" [level=2] [ref=f10e171]
+            - paragraph [ref=f10e173]: Reach more people on the world's largest and most trusted events marketplace. Everything you need to host standout events and earn more.
+          - generic [ref=f10e175]:
+            - link "Get started for free" [ref=f10e176] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+            - link "Contact Sales" [ref=f10e177] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - generic [ref=f10e179]:
+          - heading "The all-in-one toolkit to grow your events" [level=3] [ref=f10e180]
+          - list [ref=f10e181]:
+            - listitem [ref=f10e182]:
+              - generic [ref=f10e187]: Flexible ticket types for in-person or online events
+            - listitem [ref=f10e188]:
+              - generic [ref=f10e193]: Integrated email and social media marketing tools
+            - listitem [ref=f10e194]:
+              - generic [ref=f10e199]: Secure and seamless attendee checkout
+            - listitem [ref=f10e200]:
+              - generic [ref=f10e205]: Payouts before your event
+            - listitem [ref=f10e206]:
+              - generic [ref=f10e211]: Detailed analytics and reporting
+      - generic [ref=f10e213]:
+        - generic [ref=f10e214]:
+          - generic [ref=f10e215]:
+            - heading "Hosting a large or complex event?" [level=2] [ref=f10e216]
+            - paragraph [ref=f10e218]: We offer tailored plans for event pros with unique needs. Get personalized support, customized pricing, and more by partnering with our sales team.
+          - link "Contact Sales" [ref=f10e221] [cursor=pointer]:
+            - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - img "Hosting a large or complex event?" [ref=f10e223]
+      - generic [ref=f10e225]:
+        - heading "Frequently Asked Questions" [level=2] [ref=f10e228]
+        - generic [ref=f10e229]:
+          - button [ref=f10e232]:
+            - separator [ref=f10e237]
+          - button [ref=f10e240]:
+            - separator [ref=f10e245]
+          - button [ref=f10e248]:
+            - separator [ref=f10e253]
+          - button [ref=f10e256]:
+            - separator [ref=f10e261]
+          - button [ref=f10e264]:
+            - separator [ref=f10e269]
+          - button [ref=f10e272]:
+            - separator [ref=f10e277]
+      - generic [ref=f10e279]:
+        - generic [ref=f10e280]:
+          - generic [ref=f10e281]:
+            - heading "Grow eventfully" [level=2] [ref=f10e282]
+            - paragraph [ref=f10e284]: Explore all the built-in tools and technology you need to start, run, and grow your business with events.
+          - generic [ref=f10e286]:
+            - link "Get started for free" [ref=f10e287] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+            - link "Contact Sales" [ref=f10e288] [cursor=pointer]:
+              - /url: https://www.eventbrite.com/organizer/contact-sales/
+        - img "Grow eventfully" [ref=f10e290]
+    - contentinfo [ref=f10e291]:
+      - generic [ref=f10e292]:
+        - generic [ref=f10e293]:
+          - generic [ref=f10e294]:
+            - generic [ref=f10e295]:
+              - paragraph [ref=f10e296]: Event Creation
+              - list [ref=f10e297]:
+                - listitem [ref=f10e298]:
+                  - link "Sell Tickets Online" [ref=f10e299] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/sell-tickets/
+                - listitem [ref=f10e300]:
+                  - link "Event Registration Software" [ref=f10e301] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/registration-online/
+                - listitem [ref=f10e302]:
+                  - link "Event Payment System" [ref=f10e303] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/event-payment/
+                - listitem [ref=f10e304]:
+                  - link "Reserved Seating Ticketing" [ref=f10e305] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/reserved-seating/
+                - listitem [ref=f10e306]:
+                  - link "Timed Entry Ticketing" [ref=f10e307] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/timed-entry/
+            - generic [ref=f10e308]:
+              - paragraph [ref=f10e309]: Event Promotion
+              - list [ref=f10e310]:
+                - listitem [ref=f10e311]:
+                  - link "Eventbrite Ads" [ref=f10e312] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/eventbrite-ads/
+                - listitem [ref=f10e313]:
+                  - link "Email Marketing For Events" [ref=f10e314] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/email-marketing/
+                - listitem [ref=f10e315]:
+                  - link "TikTok Promotion" [ref=f10e316] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/tiktok/
+            - generic [ref=f10e317]:
+              - paragraph [ref=f10e318]: Event Hosting
+              - list [ref=f10e319]:
+                - listitem [ref=f10e320]:
+                  - link "Eventbrite Check-In App" [ref=f10e321] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/organizer-check-in-app/
+                - listitem [ref=f10e322]:
+                  - link "Contactless Payments" [ref=f10e323] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/tap-to-pay/
+            - generic [ref=f10e324]:
+              - paragraph [ref=f10e325]: All Features
+              - list [ref=f10e326]:
+                - listitem [ref=f10e327]:
+                  - link "All Eventbrite Features" [ref=f10e328] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/features/all-features/
+            - generic [ref=f10e329]:
+              - paragraph [ref=f10e330]: By Industry
+              - list [ref=f10e331]:
+                - listitem [ref=f10e332]:
+                  - link "Sell Music Tickets" [ref=f10e333] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/music/
+                - listitem [ref=f10e334]:
+                  - link "Nightclub Management Software" [ref=f10e335] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/nightlife-events-management-software/
+                - listitem [ref=f10e336]:
+                  - link "Food & Drink Event Ticketing" [ref=f10e337] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/food-drink-event-ticketing/
+                - listitem [ref=f10e338]:
+                  - link "Performing Arts Ticketing Software" [ref=f10e339] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-industry/performing-arts/
+                - listitem [ref=f10e340]:
+                  - link "Corporate Ticketing" [ref=f10e341] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/eventbrite-for-business/
+            - generic [ref=f10e342]:
+              - paragraph [ref=f10e343]: By Use Case
+              - list [ref=f10e344]:
+                - listitem [ref=f10e345]:
+                  - link "Sell Concert Tickets Online" [ref=f10e346] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/music-venues/
+                - listitem [ref=f10e347]:
+                  - link "Sell Music Festival Tickets" [ref=f10e348] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/music-festivals/
+                - listitem [ref=f10e349]:
+                  - link "Nonprofit Event Registration" [ref=f10e350] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/npo/
+                - listitem [ref=f10e351]:
+                  - link "Party Ticketing Software" [ref=f10e352] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/plan-a-party/
+            - generic [ref=f10e353]:
+              - paragraph [ref=f10e354]: By Seasonal Moments
+              - list [ref=f10e355]:
+                - listitem [ref=f10e356]:
+                  - link "Halloween Party Planning" [ref=f10e357] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/halloween-event/
+                - listitem [ref=f10e358]:
+                  - link "St. Patrick's Day Party Planning" [ref=f10e359] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/st-patricks-day/
+                - listitem [ref=f10e360]:
+                  - link "Christmas Party Planning" [ref=f10e361] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/christmas-party/
+                - listitem [ref=f10e362]:
+                  - link "Valentine's Party Planning" [ref=f10e363] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/event-type/valentines-day/
+            - generic [ref=f10e364]:
+              - paragraph [ref=f10e365]: Learn
+              - list [ref=f10e366]:
+                - listitem [ref=f10e367]:
+                  - link "Blog" [ref=f10e368] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/
+                - listitem [ref=f10e369]:
+                  - link "Resources for Event Organizers" [ref=f10e370] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/resources/
+                - listitem [ref=f10e371]:
+                  - link "How to Use Eventbrite" [ref=f10e372] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/organizer/hub/learn/how-to-use-eventbrite/
+                - listitem [ref=f10e373]:
+                  - link "App Marketplace" [ref=f10e374] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/apps/
+            - generic [ref=f10e375]:
+              - paragraph [ref=f10e376]: Connect
+              - list [ref=f10e377]:
+                - listitem [ref=f10e378]:
+                  - link "Community" [ref=f10e379] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/blog/category/community/
+                - listitem [ref=f10e380]:
+                  - link "Webinars" [ref=f10e381] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/o/eventbrite-webinars-30396073460
+                - listitem [ref=f10e382]:
+                  - link "Developers" [ref=f10e383] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/platform/
+            - generic [ref=f10e384]:
+              - paragraph [ref=f10e385]: Help & Support
+              - list [ref=f10e386]:
+                - listitem [ref=f10e387]:
+                  - link "Help" [ref=f10e388] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/help/en-us/
+                - listitem [ref=f10e389]:
+                  - link "Contact Support" [ref=f10e390] [cursor=pointer]:
+                    - /url: https://www.eventbrite.com/help/en-us/contact-us/
+          - generic [ref=f10e391]:
+            - generic [ref=f10e392]:
+              - link "Get Started" [ref=f10e393] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/signin/signup/?referrer=/manage/events/create/
+              - link "Contact Sales" [ref=f10e394] [cursor=pointer]:
+                - /url: https://www.eventbrite.com/organizer/contact-sales/
+            - generic [ref=f10e395]:
+              - link [ref=f10e396] [cursor=pointer]:
+                - /url: https://www.facebook.com/eventbrite
+                - img "https://www.facebook.com/eventbrite" [ref=f10e398]
+              - link [ref=f10e399] [cursor=pointer]:
+                - /url: https://www.x.com/eventbritehelp
+                - img "https://www.x.com/eventbritehelp" [ref=f10e401]
+              - link [ref=f10e402] [cursor=pointer]:
+                - /url: https://www.instagram.com/eventbrite
+                - img "https://www.instagram.com/eventbrite" [ref=f10e404]
+              - link [ref=f10e405] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/eventbrite
+                - img "https://www.linkedin.com/company/eventbrite" [ref=f10e407]
+              - link [ref=f10e408] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@eventbrite
+                - img "https://www.tiktok.com/@eventbrite" [ref=f10e410]
+        - separator [ref=f10e411]
+        - generic [ref=f10e412]:
+          - generic [ref=f10e413]:
+            - list [ref=f10e414]:
+              - listitem [ref=f10e415]:
+                - link "Status" [ref=f10e416] [cursor=pointer]:
+                  - /url: https://www.eventbritestatus.com/
+              - listitem [ref=f10e417]:
+                - link "Terms" [ref=f10e418] [cursor=pointer]:
+                  - /url: /l/legalterms/
+              - listitem [ref=f10e419]:
+                - link "Privacy" [ref=f10e420] [cursor=pointer]:
+                  - /url: /help/en-us/articles/460838/eventbrite-privacy-policy/
+              - listitem [ref=f10e421]:
+                - link "Accessibility" [ref=f10e422] [cursor=pointer]:
+                  - /url: /l/accessibility/
+              - listitem [ref=f10e423]:
+                - link "Cookies" [ref=f10e424] [cursor=pointer]:
+                  - /url: /help/en-us/articles/666792/eventbrite-cookie-policy/
+              - listitem [ref=f10e425]:
+                - link "Manage Cookie Preferences" [ref=f10e426] [cursor=pointer]:
+                  - /url: ""
+              - listitem [ref=f10e427]:
+                - link "Do Not Sell or Share My Personal Information" [ref=f10e428] [cursor=pointer]:
+                  - /url: ""
+            - generic [ref=f10e429]: © 2026 Eventbrite
+          - combobox "Select country or region" [ref=f10e445]:
+            - option "Argentina"
+            - option "Australia"
+            - option "België"
+            - option "Belgique"
+            - option "Brasil"
+            - option "Canada (EN)"
+            - option "Canada (FR)"
+            - option "Chile"
+            - option "Colombia"
+            - option "Denmark"
+            - option "Deutschland"
+            - option "España"
+            - option "Finland"
+            - option "France"
+            - option "Hong Kong"
+            - option "Ireland"
+            - option "Italia"
+            - option "México"
+            - option "Nederland"
+            - option "New Zealand"
+            - option "Österreich"
+            - option "Perú"
+            - option "Portugal"
+            - option "Schweiz"
+            - option "Singapore"
+            - option "Suisse"
+            - option "Sverige"
+            - option "United Kingdom"
+            - option "United States" [selected]
+  - alert [ref=f10e446]

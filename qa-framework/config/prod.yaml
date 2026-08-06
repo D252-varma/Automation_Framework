@@ -1,0 +1,56 @@
+environment: prod
+# Active website adapter (config/sites/<site>.yaml). base_url, application.name,
+# domain, and modules are resolved from this adapter unless explicitly overridden below.
+site: makemytrip
+human_behavior:
+  enabled: true
+  profile: fast
+browser_profile:
+  locale: en-US
+  timezone_id: Asia/Kolkata
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  permissions: []
+  extra_http_headers: {}
+  persistent: false
+  user_data_dir: ".browser_profile"
+browser: chromium
+headless: true
+parallel_workers: 1
+retry_count: 1
+timeout: 15000 # milliseconds
+viewport:
+  width: 1280
+  height: 720
+screenshot:
+  enabled: true
+  strategy:
+    - failure
+  attach_to_allure: true
+  full_page: true
+video_on_failure: false
+trace_on_failure: false
+api_mode: real
+api_response_timeout_threshold: 2000
+
+credentials:
+  eventbrite_email: "PLACEHOLDER_PROD_EVENTBRITE_EMAIL"
+  eventbrite_password: "PLACEHOLDER_PROD_EVENTBRITE_PASSWORD"
+  makemytrip_email: "PLACEHOLDER_PROD_MAKEMYTRIP_EMAIL"
+  makemytrip_password: "PLACEHOLDER_PROD_MAKEMYTRIP_PASSWORD"
+  webook_email: "PLACEHOLDER_PROD_WEBOOK_EMAIL"
+  webook_password: "PLACEHOLDER_PROD_WEBOOK_PASSWORD"
+
+defect_management:
+  enabled: true
+  auto_create: true
+  auto_classify: true
+  auto_root_cause: true
+  auto_priority: true
+  auto_severity: true
+  auto_duplicate_detection: true
+  html_report: true
+  markdown_report: true
+  excel_report: true
+  knowledge_base: true
+  hitl:
+    enabled: false

@@ -1,0 +1,9 @@
+{
+  "status": "APPROVED",
+  "score": 100,
+  "violations": [],
+  "comments": [
+    "No raw locators detected outside the Page Object layer.",
+    "No hardcoded sleeps found."
+  ]
+}

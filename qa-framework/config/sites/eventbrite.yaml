@@ -1,0 +1,25 @@
+# Site adapter for Eventbrite — the current validation/testing target for the generic
+# framework (switched from MakeMyTrip per changes2.md: fewer bot-detection restrictions, better
+# suited to validating the pipeline end-to-end). Adding support for a new website should only
+# ever require a new file like this one, never a change to core/orchestrator/agent code.
+site_id: eventbrite
+display_name: Eventbrite
+domain: event_ticketing
+modules:
+  - authentication
+  - event_discovery
+  - event_details
+  - ticket_booking
+  - checkout
+  - organizer
+default_feature: event_discovery
+default_page_path: "/"
+base_urls:
+  qa: https://www.eventbrite.com
+  uat: https://www.eventbrite.com
+  prod: https://www.eventbrite.com
+credentials:
+  primary_email_key: eventbrite_email
+  primary_password_key: eventbrite_password
+known_error_patterns: []
+bot_challenge_indicators: []

@@ -1,0 +1,36 @@
+# Human Behaviour Engine profiles (core/human_behavior_engine.py).
+# Mirrors the config/recovery_profiles.yaml convention: profile name -> timing knobs.
+# Selected via human_behavior.profile in config/qa.yaml (or uat.yaml/prod.yaml).
+
+profiles:
+  fast:
+    mouse_move_steps: 2
+    mouse_speed_ms_per_step: 5
+    pre_click_hesitation_ms: [20, 60]
+    typing_delay_ms: [10, 30]
+    typing_correction_probability: 0.02
+    reading_pause_ms: [100, 300]
+
+  average:
+    mouse_move_steps: 6
+    mouse_speed_ms_per_step: 20
+    pre_click_hesitation_ms: [100, 250]
+    typing_delay_ms: [60, 140]
+    typing_correction_probability: 0.06
+    reading_pause_ms: [400, 1200]
+
+  slow:
+    mouse_move_steps: 10
+    mouse_speed_ms_per_step: 35
+    pre_click_hesitation_ms: [250, 600]
+    typing_delay_ms: [120, 260]
+    typing_correction_probability: 0.10
+    reading_pause_ms: [800, 2200]
+
+  power_user:
+    mouse_move_steps: 3
+    mouse_speed_ms_per_step: 8
+    pre_click_hesitation_ms: [10, 40]
+    typing_delay_ms: [30, 70]
+    typing_correction_probability: 0.01
+    reading_pause_ms: [50, 150]

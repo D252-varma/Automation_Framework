@@ -1,0 +1,85 @@
+environment: qa
+# Active website adapter (config/sites/<site>.yaml). base_url, application.name,
+# domain, and modules are resolved from this adapter unless explicitly overridden below.
+site: eventbrite
+execution:
+  headed: true
+  slow_mo: 700
+  highlight_actions: true
+  pause_on_failure: true
+human_behavior:
+  enabled: true
+  profile: average
+browser_profile:
+  locale: en-US
+  timezone_id: Asia/Kolkata
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  permissions: []
+  extra_http_headers: {}
+  # Persistent Browser Profile (changes2.md): when true, cookies/localStorage/IndexedDB/disk
+  # cache persist across runs in user_data_dir instead of a fresh in-memory context each time.
+  persistent: false
+  user_data_dir: ".browser_profile"
+browser: chromium
+headless: false
+parallel_workers: 2
+retry_count: 1
+timeout: 30000 # milliseconds
+viewport:
+  width: 1440
+  height: 900
+screenshot:
+  enabled: true
+  strategy:
+    - failure
+  attach_to_allure: true
+  full_page: true
+video_on_failure: true
+trace_on_failure: true
+# Set api_mode to 'mock' for local mock server execution or 'real' for live environment endpoints
+api_mode: mock
+api_response_timeout_threshold: 2000
+
+# Reuses a saved Playwright storage_state (cookies + localStorage) across test runs instead of
+# repeating a full login every time, via core/session_manager.py. Disabled by default — opt in
+# once a login flow in this framework calls SessionManager.save_state() after signing in.
+session:
+  reuse_enabled: false
+  max_age_seconds: 21600
+
+credentials:
+  eventbrite_email: "PLACEHOLDER_EVENTBRITE_EMAIL"
+  eventbrite_password: "PLACEHOLDER_EVENTBRITE_PASSWORD"
+  makemytrip_email: "PLACEHOLDER_MAKEMYTRIP_EMAIL"
+  makemytrip_password: "PLACEHOLDER_MAKEMYTRIP_PASSWORD"
+  webook_email: "PLACEHOLDER_WEBOOK_EMAIL"
+  webook_password: "PLACEHOLDER_WEBOOK_PASSWORD"
+
+defect_management:
+  enabled: true
+  auto_create: true
+  auto_classify: true
+  auto_root_cause: true
+  auto_priority: true
+  auto_severity: true
+  auto_duplicate_detection: true
+  html_report: true
+  markdown_report: true
+  excel_report: true
+  knowledge_base: true
+  hitl:
+    enabled: false
+
+test_case_generation:
+  minimum_requirement_coverage: 95
+  minimum_page_coverage: 95
+  minimum_business_rule_coverage: 95
+  minimum_boundary_coverage: 100
+  minimum_negative_coverage: 95
+  minimum_security_coverage: 90
+  enable_parallel_ai_agents: true
+  max_parallel_agents: 8
+  duplicate_similarity_threshold: 0.90
+  review_before_finalize: true
+  auto_regenerate_if_coverage_low: true
+  coverage_iterations: 3

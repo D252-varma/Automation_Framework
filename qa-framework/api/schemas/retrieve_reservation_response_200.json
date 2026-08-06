@@ -1,0 +1,88 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Retrieve Reservation Success Response",
+    "description": "Schema for a successful reservation retrieval response (HTTP 200 OK).",
+    "type": "object",
+    "properties": {
+        "reservation_id": {
+            "type": "string",
+            "format": "uuid",
+            "description": "The unique identifier for the reservation."
+        },
+        "status": {
+            "type": "string",
+            "description": "The current status of the reservation.",
+            "enum": [
+                "HELD",
+                "CONFIRMED",
+                "CANCELLED"
+            ]
+        },
+        "event_details": {
+            "type": "object",
+            "description": "Details about the event.",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "The name of the event."
+                },
+                "date": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "The date and time of the event (ISO 8601 format)."
+                },
+                "location": {
+                    "type": "string",
+                    "description": "The venue or location of the event."
+                }
+            },
+            "required": [
+                "name",
+                "date"
+            ]
+        },
+        "ticket_details": {
+            "type": "object",
+            "description": "Details about the reserved tickets.",
+            "properties": {
+                "quantity": {
+                    "type": "integer",
+                    "description": "The number of tickets reserved."
+                },
+                "unit_price": {
+                    "type": "number",
+                    "format": "float",
+                    "description": "The price of a single ticket."
+                },
+                "total_cost": {
+                    "type": "number",
+                    "format": "float",
+                    "description": "The total cost for the reserved tickets."
+                }
+            },
+            "required": [
+                "quantity",
+                "unit_price",
+                "total_cost"
+            ]
+        },
+        "hold_expiry_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Timestamp indicating when the ticket hold will expire (ISO 8601 format)."
+        },
+        "hold_remaining_seconds": {
+            "type": "integer",
+            "description": "The time remaining on the hold in seconds. This value will be 0 or negative if expired.",
+            "minimum": 0
+        }
+    },
+    "required": [
+        "reservation_id",
+        "status",
+        "event_details",
+        "ticket_details",
+        "hold_expiry_at",
+        "hold_remaining_seconds"
+    ]
+}

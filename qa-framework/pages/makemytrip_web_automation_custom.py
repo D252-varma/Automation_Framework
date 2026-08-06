@@ -1,0 +1,4 @@
+from pages.makemytrip_web_automation_generated import MakemytripWebAutomationGeneratedPage
+
+class MakemytripWebAutomationCustomPage(MakemytripWebAutomationGeneratedPage):
+    pass
